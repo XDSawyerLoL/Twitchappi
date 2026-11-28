@@ -89,7 +89,6 @@ function createEditorialRadarService({getTrends, loadPublished, now = Date.now, 
     throw new TypeError('Invalid editorial radar dependencies');
   let cached = null, inFlight = null;
   async function getPublished() {
-    // Cached CMS links can become stale after a withdrawal. Bound their age.
     if (cached && now() < cached.until) return cached;
     if (inFlight) return inFlight;
     inFlight = (async () => {

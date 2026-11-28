@@ -2,8 +2,292 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-11-21T10:56:55Z",
+  "updatedAt": "2026-11-28T04:47:37Z",
   "items": [
+    {
+      "id": "subnautica-2-leap-forward-showcase-20261123",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Subnautica 2 : rendez-vous le 28 novembre à 17 h pour Tar Trek",
+      "fact": "Unknown Worlds annonce le showcase Leap Forward le 28 novembre à 8 h PST, soit 17 h à Paris. Il doit présenter la bande-annonce et du gameplay de Tar Trek, dont la sortie est prévue le 1er décembre.",
+      "impact": "La présentation officielle doit permettre de découvrir la bande-annonce et du gameplay avant la prochaine mise à jour de Subnautica 2.",
+      "caveat": "Le rendez-vous a été annoncé dès le 23 novembre. Le contenu présenté et les modalités de la mise à jour restent à vérifier après la diffusion ; Tar Trek n'est pas annoncé comme déjà disponible.",
+      "sourceName": "Unknown Worlds — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/1962700/view/670634371777037443",
+      "sourceDate": "2026-11-23",
+      "reviewedAt": "2026-11-28T04:47:37Z",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/45259627/f17eb9f9b632e5900c528cc7dcd524de0cd8634a.jpg",
+      "imageCredit": "Unknown Worlds Entertainment — visuel officiel Leap Forward / Tar Trek publié sur Steam"
+    },
+    {
+      "id": "second-front-reforged-presentation-detaillee-20261127",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Second Front : Reforged revoit l’IA et détaille chaque combat",
+      "fact": "MicroProse et Hexdraw confirment la disponibilité de Reforged depuis le 27 novembre, gratuitement pour les propriétaires de Second Front sur Steam : IA remaniée, règles d'infanterie et de blindés, journal détaillé des jets de dés et outils d'édition enrichis.",
+      "impact": "Le journal de bataille aide à comprendre les résultats des affrontements ; les nouvelles règles peuvent renouveler les scénarios déjà connus.",
+      "caveat": "Le développeur prévient que l’équilibre de certains scénarios peut changer. Le multijoueur reste un prochain chantier ; le DLC Regio Esercito est annoncé sans date vérifiée ici.",
+      "sourceName": "Hexdraw / MicroProse — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/1148490/view/713419201980663386",
+      "sourceDate": "2026-11-27",
+      "reviewedAt": "2026-11-28T04:47:37Z",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/37041279/92591ce79132ae2007430bcba0e1437da815d4a4.png",
+      "imageCredit": "Hexdraw / MicroProse — visuel officiel Reforged publié sur Steam",
+      "articleSlug": "second-front-reforged-mise-a-jour-ia-journal-combat"
+    },
+    {
+      "id": "space-marine-2-decimation-patch16-20261126",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Space Marine 2 : Decimation ajoute Weekly Clash et refond le Vanguard",
+      "fact": "Focus et Saber ont lancé le patch 16.0 le 26 novembre sur PC, PS5 et Xbox Series X|S. Il ajoute des règles PvP variables, un secteur de Chaos Siege et de nouvelles possibilités pour le grappin du Vanguard.",
+      "impact": "Les propriétaires du jeu peuvent découvrir les nouveautés de gameplay sans acheter le Season Pass III.",
+      "caveat": "Les packs cosmétiques Deathwatch et Mortifactors sont distincts du contenu gratuit. Certains équipements nécessitent des Accolades ; les difficultés Absolute imposent une progression minimale.",
+      "sourceName": "Saber Interactive / Focus Entertainment — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/2183900/view/678515036155545434",
+      "sourceDate": "2026-11-26",
+      "reviewedAt": "2026-11-27T23:13:41Z",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/43315296/f5adad1db768377c72409f7fa7d4ef8ad045d4df.jpg",
+      "imageCredit": "Focus Entertainment / Saber Interactive — visuel officiel Decimation publié sur Steam",
+      "articleSlug": "space-marine-2-decimation-patch-16-weekly-clash-vanguard"
+    },
+    {
+      "id": "silksong-sea-of-sorrow-date-gratuite-20261127",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Silksong : Sea of Sorrow arrive gratuitement le 11 décembre",
+      "fact": "Team Cherry annonce le 27 novembre la sortie de l’extension Sea of Sorrow pour le 11 décembre 2026. L’aventure maritime ajoute des lieux, personnages, boss et musiques à Hollow Knight: Silksong.",
+      "impact": "Les joueurs pourront prolonger Silksong sans achat supplémentaire pour cette extension.",
+      "caveat": "Le jeu de base reste nécessaire. L’annonce ne précise ni l’heure de déploiement en France ni les conditions exactes d’accès depuis une sauvegarde.",
+      "sourceName": "Team Cherry — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/1030300/view/687523504123283104",
+      "sourceDate": "2026-11-27",
+      "reviewedAt": "2026-11-27T17:12:57Z",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/34523478/1dd285331e6891497f51e0e6c6e9988c49628888.png",
+      "imageCredit": "Team Cherry — visuel officiel Sea of Sorrow publié sur Steam",
+      "articleSlug": "hollow-knight-silksong-sea-of-sorrow-date-extension-gratuite-decembre-2026"
+    },
+    {
+      "id": "infinity-nikki-version-30-cicia-ceremius-20261126",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Infinity Nikki 3.0 ouvre les portes de Cicia et Ceremius",
+      "fact": "Infold annonce pour le 26 novembre la version 3.0 « Of Yesterday and Tomorrow » sur PS5 : deux villes à explorer, de nouvelles capacités et des combats utilisant armes à feu et magie.",
+      "impact": "Les nouveaux joueurs comme les habitués peuvent rejoindre directement Cicia. Un tutoriel de transition et le choix du chapitre doivent faciliter la reprise.",
+      "caveat": "Les annonces de récompenses restent soumises aux conditions des événements ; certaines tenues relèvent des achats ou tirages. La disponibilité sur les autres plateformes n’est pas vérifiée ici.",
+      "sourceName": "Infold Games / PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/",
+      "sourceDate": "2026-11-26",
+      "reviewedAt": "2026-11-27T04:59:43Z",
+      "imageUrl": "https://blog.playstation.com/tachyon/2048/11/2a1b04b0d0c0589134242513d7310e67844936c9-scaled.jpeg",
+      "imageCredit": "© Infold Games — visuel officiel de la version 3.0, PlayStation Blog"
+    },
+    {
+      "id": "xenoblade-chronicles-3-switch-2-overview-heroes-vault-20261125",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Xenoblade Chronicles 3 sur Switch 2 : Nintendo présente Heroes’ Vault",
+      "fact": "La présentation officielle du 25 novembre détaille Heroes’ Vault, un mode de combats par vagues où les victoires alimentent une jauge d’améliorations et de renforts. Nintendo annonce la Switch 2 Edition pour le 3 décembre, avec le héros Shimmer et de nouvelles scènes doublées.",
+      "impact": "Les propriétaires du jeu Switch pourront acheter un pack de mise à niveau séparé ; les autres joueurs disposeront d’une édition complète. Le nouveau mode ajoute des défis distincts à l’aventure de Noah et Mio.",
+      "caveat": "Il s’agit d’un aperçu avant sortie, pas d’un test. Les performances sont celles annoncées par Nintendo ; les tarifs américains ne sont pas transposés en euros. Le relais asiatique du 27 novembre reprend une annonce du 25.",
+      "sourceName": "Nintendo — présentation officielle américaine",
+      "sourceUrl": "https://www.nintendo.com/us/whatsnew/watch-the-xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer-ahead-of-the-game-launch-on-dec-3/",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-27T11:02:03Z",
+      "imageUrl": "https://images.ctfassets.net/pkeegl0voupm/3go5strGGGcDfEzuVTHrFb/71253727e2217cd29511ac16100638b3/xc3_bnr.jpg",
+      "imageCredit": "© Nintendo / MONOLITHSOFT — visuel officiel Nintendo Switch 2 Edition",
+      "imageSourceUrl": "https://www.nintendo.com/ph/news/article/5KOvdG1RBDP6fPRRs3udIN"
+    },
+    {
+      "id": "hera-dimorphos-cratere-dart-premieres-images-20261125",
+      "topics": [
+        "FUTURE"
+      ],
+      "title": "Hera montre le cratère laissé par DART sur Dimorphos",
+      "fact": "L’ESA a publié le 25 novembre ses premières images rapprochées du cratère formé par DART sur Dimorphos. La mission observe aussi une rotation chaotique et des centaines de blocs autour du système.",
+      "impact": "Ces observations doivent aider à comprendre la réaction d’un astéroïde à un impact volontaire et à améliorer les modèles de déviation.",
+      "caveat": "Premiers résultats : la masse et la structure interne restent à préciser. Un succès sur Dimorphos ne garantit pas une efficacité identique sur d’autres astéroïdes.",
+      "sourceName": "Agence spatiale européenne (ESA)",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-26T05:14:20Z",
+      "articleSlug": "hera-dimorphos-cratere-dart-premieres-images-2026",
+      "imageUrl": "https://media.esa.int/global/public/common/misc/2026/11/402774/image-thumb__402774__social_share/hera-afc-dimorphos-crater-261107crop.b92d07c6.jpg",
+      "imageCredit": "©ESA — Dimorphos photographié par Hera/AFC, image présentée le 25 novembre 2026"
+    },
+    {
+      "id": "company-of-heroes-3-operation-torch-sortie-20261125",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Company of Heroes 3 : Operation Torch est disponible sur PC",
+      "fact": "Relic annonce le 25 novembre la sortie d’Operation Torch, une campagne solo de quinze missions en Afrique du Nord, avec une armée dont les choix de progression persistent entre les batailles.",
+      "impact": "Les joueurs de Company of Heroes 3 disposent d’un nouveau parcours scénarisé consacré aux forces américaines, accompagné du patch 3.0.3.",
+      "caveat": "DLC payant nécessitant le jeu de base sur Steam. La fiche française affiche 18,99 € au contrôle ; aucune disponibilité console de cette extension n’est confirmée par les sources consultées.",
+      "sourceName": "Relic Entertainment — Company of Heroes",
+      "sourceUrl": "https://steamcommunity.com/games/1677280/announcements/detail/674012071495468206",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T22:49:05Z",
+      "articleSlug": "company-of-heroes-3-operation-torch-sortie-campagne-pc",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/40883127/a0b05f63fa33c45c27866f16d3ddf49a970bd9be.png",
+      "imageCredit": "Relic Entertainment / Company of Heroes — visuel officiel Operation Torch"
+    },
+    {
+      "id": "deepmind-mass-spec-skills-antigravity-20261125",
+      "topics": [
+        "FUTURE",
+        "AI"
+      ],
+      "title": "DeepMind outille Antigravity pour identifier des molécules",
+      "fact": "Google DeepMind présente le 25 novembre Mass Spec Skills : des outils qui associent Gemini, calculs chimiques et bases publiques pour proposer une structure moléculaire à partir de spectres de masse et exposer les éléments à vérifier.",
+      "impact": "Les chimistes peuvent déléguer une partie des recherches et calculs, puis examiner un rapport retraçant les indices utilisés.",
+      "caveat": "Les performances annoncées viennent d’un test sur cent composés déjà catalogués. Certaines molécules proches exigent d’autres mesures ; une structure inconnue ne peut pas être confirmée par l’agent seul.",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T22:42:07Z",
+      "imageUrl": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w1200-h630-n-nu-rw",
+      "imageCredit": "Google DeepMind — visuel officiel Mass Spec Skills for Google Antigravity"
+    },
+    {
+      "id": "my-hero-ultra-rumble-plus-ultra-1-jiro-duos-20261125",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "My Hero Ultra Rumble : Jiro arrive, les duos reviennent",
+      "fact": "Bandai Namco lance Plus Ultra Season 1 le 25 novembre. Kyoka Jiro rejoint le jeu ; les notes 1.20.0 confirment le retour des parties libres à douze équipes de deux.",
+      "impact": "Un nouveau personnage axé sur le son et la détection, et un format de partie adapté aux groupes de deux joueurs.",
+      "caveat": "Le jeu reste free-to-play sur PS4, Xbox One, Switch et PC. Le style Spark de Kaminari est prévu le 9 décembre ; la version mobile n’est pas annoncée disponible aujourd’hui.",
+      "sourceName": "Bandai Namco Europe",
+      "sourceUrl": "https://en.bandainamcoent.eu/my-hero-academia/news/my-hero-ultra-rumble-plus-ultra-season-1",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T16:55:26.801Z",
+      "articleSlug": "my-hero-ultra-rumble-plus-ultra-saison-1-jiro-duos",
+      "imageUrl": "https://static.bandainamcoent.eu/high/my-hero-academia/my-hero-ultra-rumble/04-pages/mhur-season-1-plus-ultra/MHAUR_bnr_PlusUltra_Season1.jpg",
+      "imageCredit": "Bandai Namco Entertainment Europe — visuel officiel Plus Ultra Season 1"
+    },
+    {
+      "id": "playstation-plus-jeux-mensuels-decembre-2026-annonce-us",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "PS Plus de décembre : trois jeux annoncés sur le blog américain",
+      "fact": "Le 25 novembre, PlayStation annonce Tony Hawk’s Pro Skater 3+4 et Dragon Ball Xenoverse 2 sur PS4/PS5, ainsi qu’Amnesia: The Bunker sur PS4. La période indiquée va du 1er décembre au 4 janvier.",
+      "impact": "Les abonnés concernés pourront ajouter ces jeux mensuels à leur bibliothèque durant cette fenêtre.",
+      "caveat": "Annonce du blog américain : Sony précise que la sélection peut varier selon la région. La disponibilité française reste à confirmer ; il ne s’agit pas de jeux gratuits sans abonnement.",
+      "sourceName": "Sony Interactive Entertainment — PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T16:55:26.801Z",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/11/bc4af3b9af7eabe20204f2228edee81050b007ef.jpg",
+      "imageCredit": "Sony Interactive Entertainment — visuel officiel PlayStation Plus December Monthly Games"
+    },
+    {
+      "id": "arknights-endfield-world-oshrooms-update-20261125",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Endfield : les notes de World o’Shrooms précisent le calendrier",
+      "fact": "GRYPHLINE publie le 25 novembre les notes de la nouvelle version : zone Old Dam à Wuling, opératrice Kay et mode permanent Exclusion Zone Rebuilding.",
+      "impact": "Les joueurs PC, PS5, iOS et Android disposent des consignes de mise à jour et des échéances des activités.",
+      "caveat": "Certains contenus se débloquent progressivement. L’événement donnant Mimino et Star of Tomorrow commence le 16 décembre, heure du serveur.",
+      "sourceName": "GRYPHLINE · Arknights: Endfield",
+      "sourceUrl": "https://endfield.gryphline.com/en-us/news/0740",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T10:57:29Z",
+      "imageUrl": "https://web-static.hg-cdn.com/upload/image/20261121/42b45601f1201ec344424fedd8bfeab4.jpg",
+      "imageCredit": "GRYPHLINE · visuel officiel du trailer Meeting You in the World o’Shrooms",
+      "articleSlug": "arknights-endfield-world-oshrooms-mise-a-jour-25-novembre-2026"
+    },
+    {
+      "id": "mario-kart-world-update-190-huit-remix-20261124",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Mario Kart World ajoute huit variantes de circuits et deux rallyes",
+      "fact": "Nintendo présente la version 1.9.0 sur Switch 2 : huit circuits remixés, deux parcours Knockout Tour et une fonction Replay enrichie. L’annonce asiatique date du 25 novembre ; l’assistance américaine date la sortie du 24.",
+      "impact": "Les nouvelles routes renouvellent les courses et les rallyes. Les replays récents peuvent être revus depuis le menu principal.",
+      "caveat": "Les huit pistes sont des variantes de circuits existants. Les replays des versions antérieures ne sont pas compatibles ; tous les joueurs doivent utiliser la même version.",
+      "sourceName": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/ph/news/article/3BK01rLB2Xrpv9E9CWBudf",
+      "sourceDate": "2026-11-25",
+      "reviewedAt": "2026-11-25T10:57:29Z",
+      "imageUrl": "https://images.ctfassets.net/pkeegl0voupm/3zN4bDpGaWcmVajEII3klV/e7bdcc5c749d09fdf866347ce461bc83/mkw_bnr.jpg",
+      "imageCredit": "Nintendo · visuel officiel Mario Kart World Ver. 1.9.0 Update"
+    },
+    {
+      "id": "dead-by-daylight-terrifier-lancement-20261124",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Dead by Daylight : le chapitre Terrifier est sorti",
+      "fact": "Behaviour confirme le lancement de Terrifier le 24 novembre sur Xbox One et Series X|S. La fiche Steam du DLC présente Art le Clown, Sienna Shaw et le Centre commercial Hartshorne.",
+      "impact": "Un nouveau tueur et une survivante rejoignent les Épreuves, avec des pouvoirs et compétences propres au chapitre.",
+      "caveat": "Sur Steam, il s’agit d’une extension nécessitant Dead by Daylight. Les prix, stocks et conditions d’un revendeur ne valent pas pour toutes les plateformes.",
+      "sourceName": "Behaviour Interactive · Steam",
+      "sourceUrl": "https://store.steampowered.com/app/5510420/Dead_by_Daylight_Terrifier/",
+      "sourceDate": "2026-11-24",
+      "reviewedAt": "2026-11-25T10:57:29Z",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5510420/83dd3c7b1401a7e148535a08f55c6e07fc002c24/capsule_616x353.jpg?t=1795548655",
+      "imageCredit": "Behaviour Interactive / Art the Clown LLC · visuel officiel du chapitre Terrifier sur Steam",
+      "articleSlug": "dead-by-daylight-terrifier-sortie-art-clown-sienna-shaw"
+    },
+    {
+      "id": "deepmind-algorithmes-quantiques-agents-preuves-20261123",
+      "topics": [
+        "FUTURE",
+        "AI"
+      ],
+      "title": "DeepMind associe agents IA et preuves formelles pour le calcul quantique",
+      "fact": "Dans une publication du 23 novembre, Google DeepMind décrit des circuits quantiques optimisés par des équipes d’agents Gemini 4 et vérifiés mathématiquement avec Lean. Une bibliothèque et des solutions vérifiées sont rendues publiques.",
+      "impact": "Des chercheurs peuvent examiner et réutiliser les preuves et les méthodes pour réduire les ressources requises par certains algorithmes.",
+      "caveat": "Ce sont des résultats algorithmiques, pas une démonstration sur un ordinateur quantique opérationnel. La prépublication remonte au 6 novembre ; le billet du 23 apporte leur présentation officielle.",
+      "sourceName": "Google DeepMind et Google Quantum AI",
+      "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "sourceDate": "2026-11-23",
+      "reviewedAt": "2026-11-25T16:55:26.801Z",
+      "imageUrl": "https://lh3.googleusercontent.com/ppTuFPcwer2JwP-NysiQGW7mZrWpEmV6QsV_YD6IJn-skKzS1jTbtLbietmjpGkVxUOZBn3jQaCKfzcJVVR1FvvS-3QglWPDyh520ZSF7tvsHtdy=w1440-h810-n-nu",
+      "imageCredit": "Google DeepMind — illustration officielle quantum-algorithms__page-cover"
+    },
+    {
+      "id": "bepicolombo-orbite-mercure-confirmation-esa-20261123",
+      "topics": [
+        "FUTURE"
+      ],
+      "title": "BepiColombo en orbite stable autour de Mercure malgré une anomalie",
+      "fact": "Dans son bilan du 23 novembre, l’ESA confirme la mise en orbite de BepiColombo autour de Mercure après la manœuvre du 21 novembre. L’allumage a été interrompu, mais l’équipe a confirmé une orbite stable.",
+      "impact": "La mission peut poursuivre l’adaptation de son orbite et la préparation de la séparation des deux orbiteurs scientifiques.",
+      "caveat": "L’anomalie est attribuée à un problème logiciel encore étudié. La séparation prévue en décembre et les opérations scientifiques visées pour avril 2027 ne sont pas encore réalisées. Le visuel est une illustration.",
+      "sourceName": "Agence spatiale européenne (ESA)",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+      "sourceDate": "2026-11-23",
+      "reviewedAt": "2026-11-25T16:55:26.801Z",
+      "imageUrl": "https://media.esa.int/global/public/common/image/2026/11/402726/image-thumb__402726__social_share/bepicolombo-mercury-orbit-insertion-020.3b458e55.jpg",
+      "imageCredit": "ESA — illustration officielle de BepiColombo à proximité de Mercure"
+    },
+    {
+      "id": "wall-oss-10-modele-robotique-generalisation-20261123",
+      "topics": [
+        "ROBOTICS",
+        "AI"
+      ],
+      "title": "X Square Robot présente WALL-OSS-1.0 pour relier perception et gestes",
+      "fact": "Le 23 novembre, X Square Robot présente un modèle vision-langage-action entraîné conjointement sur le langage, la vision et des expériences robotiques. L’équipe annonce 55,1 % de réussite sans adaptation spécifique sur 312 tâches.",
+      "impact": "Cette approche vise à suivre des consignes et manipuler des objets dans des situations nouvelles, avec une même politique préentraînée.",
+      "caveat": "Le score provient de l’évaluation de l’équipe. Il ne démontre ni une fiabilité universelle ni une sécurité de déploiement autonome dans tous les environnements.",
+      "sourceName": "X Square Robot · équipe de recherche",
+      "sourceUrl": "https://x2robot.com/blogs/wall-oss-1-en/",
+      "sourceDate": "2026-11-23",
+      "reviewedAt": "2026-11-25T10:57:29Z",
+      "imageUrl": "https://x2robot.com/blogs/wall-oss-1-en/assets/opening/wall-oss-1.0-introduction-pretraining-cover.webp",
+      "imageCredit": "X Square Robot · image d’ouverture de la présentation officielle WALL-OSS-1.0"
+    },
     {
       "id": "gta-vi-estimation-ventes-detail-premier-jour-20261120",
       "topics": [
@@ -137,6 +421,23 @@
       "imageCredit": "ESA · vue d’artiste de l’environnement plasma terrestre, illustration officielle de l’annonce"
     },
     {
+      "id": "arkheron-serveurs-partenaires-acces-gratuit-20261118",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Arkheron : un accès gratuit prolongé pour les serveurs Discord partenaires",
+      "fact": "L’annonce du 18 novembre prévoit un week-end gratuit du 27 au 29 novembre, puis un accès sans propriétaire dans le groupe du 30 novembre au 6 décembre pour les membres de serveurs partenaires.",
+      "impact": "Ces communautés pourront jouer ensemble sur Steam, PS5 et Xbox Series X|S avec le crossplay.",
+      "caveat": "Il faut l’édition Friend Pass, un serveur participant et un compte Discord lié. La liste des serveurs n’est pas encore fournie dans l’annonce. Après le 6 décembre, les règles normales du Friend Pass reviennent.",
+      "sourceName": "Bonfire Studios · Arkheron",
+      "sourceUrl": "https://www.arkheron.com/en_US/news/partner_servers_announcement/",
+      "sourceDate": "2026-11-18",
+      "reviewedAt": "2026-11-21T04:44:35.398Z",
+      "imageUrl": "https://www.arkheron.com/160850/1795028074-ark_partnerserver_16x9.png",
+      "imageCredit": "Bonfire Studios · visuel officiel Arkheron Partner Servers",
+      "articleSlug": "arkheron-acces-gratuit-lancement-discord-serveurs-partenaires"
+    },
+    {
       "id": "gemini-4-neon-annonce-acces-20261118",
       "topics": [
         "AI"
@@ -168,23 +469,6 @@
       "reviewedAt": "2026-11-20T05:00:40Z",
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-2-1.jpg",
       "imageCredit": "NVIDIA · illustration officielle de l’annonce RTX Spark et de l’IA locale"
-    },
-    {
-      "id": "arkheron-serveurs-partenaires-acces-gratuit-20261118",
-      "topics": [
-        "GAMING"
-      ],
-      "title": "Arkheron : un accès gratuit prolongé pour les serveurs Discord partenaires",
-      "fact": "L’annonce du 18 novembre prévoit un week-end gratuit du 27 au 29 novembre, puis un accès sans propriétaire dans le groupe du 30 novembre au 6 décembre pour les membres de serveurs partenaires.",
-      "impact": "Ces communautés pourront jouer ensemble sur Steam, PS5 et Xbox Series X|S avec le crossplay.",
-      "caveat": "Il faut l’édition Friend Pass, un serveur participant et un compte Discord lié. La liste des serveurs n’est pas encore fournie dans l’annonce. Après le 6 décembre, les règles normales du Friend Pass reviennent.",
-      "sourceName": "Bonfire Studios · Arkheron",
-      "sourceUrl": "https://www.arkheron.com/en_US/news/partner_servers_announcement/",
-      "sourceDate": "2026-11-18",
-      "reviewedAt": "2026-11-21T04:44:35.398Z",
-      "imageUrl": "https://www.arkheron.com/160850/1795028074-ark_partnerserver_16x9.png",
-      "imageCredit": "Bonfire Studios · visuel officiel Arkheron Partner Servers",
-      "articleSlug": "arkheron-acces-gratuit-lancement-discord-serveurs-partenaires"
     },
     {
       "id": "spirit-crossing-lancement-cozy-club-20261116",
@@ -518,6 +802,23 @@
       "imageCredit": "Rockstar Games / Xbox Wire · illustration officielle Grand Theft Auto VI"
     },
     {
+      "id": "outer-worlds2-side-effects-date-20261110",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "The Outer Worlds 2 : premier DLC le 2 décembre",
+      "fact": "Obsidian annonce le 10 novembre l’arrivée de Side Effects Guaranteed, première partie d’une extension narrative de The Outer Worlds 2, le 2 décembre. Le studio confirme aussi une mise à jour permettant à tous les joueurs de redistribuer les compétences de leur personnage.",
+      "impact": "Le DLC ajoutera la région Elysium Valley, cinq armes et un niveau maximal porté à 36. Un personnage prédéfini de niveau 27 permettra de commencer directement cette aventure.",
+      "caveat": "Le DLC est distinct de la mise à jour pour tous ; il est inclus dans la Premium Edition et son Upgrade. La seconde partie est attendue au printemps 2027. Aucun prix français ni horaire de déploiement n’est précisé ici.",
+      "sourceName": "Obsidian Entertainment / PlayStation.Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/",
+      "sourceDate": "2026-11-10",
+      "reviewedAt": "2026-11-13T10:57:01Z",
+      "imageUrl": "https://blog.playstation.com/tachyon/2048/11/e686260d9a10aee07a9ef785c5482efc7cb1055b.jpg",
+      "imageCredit": "Obsidian Entertainment / PlayStation.Blog · The Outer Worlds 2, Side Effects Guaranteed",
+      "articleSlug": null
+    },
+    {
       "id": "marathon-symbiosis-date-modes-20261110",
       "topics": [
         "GAMING"
@@ -641,23 +942,6 @@
       "articleSlug": null,
       "imageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-snapshot-gpu-checkpoint-restore-1024x576-jpg.webp",
       "imageCredit": "NVIDIA Developer · Snapshot"
-    },
-    {
-      "id": "outer-worlds2-side-effects-date-20261110",
-      "topics": [
-        "GAMING"
-      ],
-      "title": "The Outer Worlds 2 : premier DLC le 2 décembre",
-      "fact": "Obsidian annonce le 10 novembre l’arrivée de Side Effects Guaranteed, première partie d’une extension narrative de The Outer Worlds 2, le 2 décembre. Le studio confirme aussi une mise à jour permettant à tous les joueurs de redistribuer les compétences de leur personnage.",
-      "impact": "Le DLC ajoutera la région Elysium Valley, cinq armes et un niveau maximal porté à 36. Un personnage prédéfini de niveau 27 permettra de commencer directement cette aventure.",
-      "caveat": "Le DLC est distinct de la mise à jour pour tous ; il est inclus dans la Premium Edition et son Upgrade. La seconde partie est attendue au printemps 2027. Aucun prix français ni horaire de déploiement n’est précisé ici.",
-      "sourceName": "Obsidian Entertainment / PlayStation.Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/",
-      "sourceDate": "2026-11-10",
-      "reviewedAt": "2026-11-13T10:57:01Z",
-      "imageUrl": "https://blog.playstation.com/tachyon/2048/11/e686260d9a10aee07a9ef785c5482efc7cb1055b.jpg",
-      "imageCredit": "Obsidian Entertainment / PlayStation.Blog · The Outer Worlds 2, Side Effects Guaranteed",
-      "articleSlug": null
     },
     {
       "id": "groot2-nvidia-corl-20261109",
