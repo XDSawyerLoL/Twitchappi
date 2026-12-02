@@ -14,7 +14,7 @@ const PRIMARY_HOSTS=new Set([
  'blog.playstation.com','news.xbox.com','www.nintendo.com',
  'slayersclub.bethesda.net','www.nintendo.co.jp',
  'teamninja-studio.com','endfield.gryphline.com','x2robot.com',
- 'en.bandainamcoent.eu'
+ 'en.bandainamcoent.eu','pokemon.gamespress.com'
 ]);
 const IMAGE_HOSTS=new Set(['lh3.googleusercontent.com','storage.googleapis.com','developer-blogs.nvidia.com','blogs.nvidia.com','news.panasonic.com','global.discourse-cdn.com',
  'mms.businesswire.com','att-throne.mythofempires.com','clan.fastly.steamstatic.com',
@@ -27,7 +27,8 @@ const IMAGE_HOSTS=new Set(['lh3.googleusercontent.com','storage.googleapis.com',
 // Cloudinary is shared hosting: accept only Bethesda's observed asset account.
 const IMAGE_PATHS=new Map([
  ['res.cloudinary.com','/dewzjk72j/image/'],
- ['images.ctfassets.net','/pkeegl0voupm/']
+ ['images.ctfassets.net','/pkeegl0voupm/'],
+ ['imgeucdn.gamespress.com','/cdn/files/Pokemon/']
 ]);
 const HTTPS=url=>{
  try{
