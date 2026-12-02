@@ -2,8 +2,58 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-02T11:30:13Z",
+  "updatedAt": "2026-12-02T16:31:52Z",
   "items": [
+    {
+      "id": "panzer-dragoon-zwei-date-20261202",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Panzer Dragoon Zwei: Remake fixe sa sortie au 21 janvier 2027",
+      "fact": "Forever Entertainment annonce le 21 janvier 2027 sur Nintendo Switch 2, PS5, Xbox Series X|S, Steam et GOG pour Panzer Dragoon Zwei: Remake.",
+      "impact": "Les joueurs peuvent choisir leur plateforme et retrouver une démo PC avant la sortie ; Steam indique le français pour l’interface et les sous-titres.",
+      "caveat": "Le jeu complet n’est pas encore disponible sur Steam et aucun prix n’y est affiché. L’annonce ne précise pas d’heure de déverrouillage par région.",
+      "sourceName": "Forever Entertainment — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/3417530/view/688650038741565482",
+      "sourceDate": "2026-12-02",
+      "reviewedAt": "2026-12-02T16:31:52Z",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/45781721/9189e117c160c8aa1cb2ae923c29067be31c50af.jpg",
+      "imageCredit": "Forever Entertainment — visuel officiel de l’annonce de date publié sur Steam",
+      "articleSlug": "panzer-dragoon-zwei-remake-sortie-21-janvier-2027"
+    },
+    {
+      "id": "ufc6-pride-fc-expansion-details-20261202",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "UFC 6 : l’extension PRIDE FC ajoute 20 combattants et un Grand Prix",
+      "fact": "L’équipe EA Sports UFC 6 détaille l’extension PRIDE FC prévue le 11 décembre sur PS5 : 20 combattants, ring à cordes, règles PRIDE et tournoi Grand Prix.",
+      "impact": "Le changement de ring, les rounds et les pénalités modifient les choix de placement et de rythme, au-delà d’un simple ajout de roster.",
+      "caveat": "La page officielle consultée ne fournit pas de prix local et aucune vidéo officielle intégrable n’a été validée pendant ce contrôle ; pas d’article long pour l’instant.",
+      "sourceName": "EA Sports UFC 6 — PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+      "sourceDate": "2026-12-02",
+      "reviewedAt": "2026-12-02T16:31:52Z",
+      "imageUrl": "https://blog.playstation.com/tachyon/2048/12/d1220f834a0749bf8ac76c4863ea9e93c15eda20.jpg",
+      "imageCredit": "EA Sports UFC / Sony Interactive Entertainment — visuel officiel de l’extension PRIDE FC"
+    },
+    {
+      "id": "marathon-symbiosis-dev-insights-20261201",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Marathon : Bungie détaille Burrows, Reservoir et Expedition",
+      "fact": "Bungie détaille les nouveaux secteurs Burrows et Reservoir, la météo Sporefall, la Tick Queen, le Praetorian et le mode PvE Expedition pour Symbiosis, prévue le 8 décembre.",
+      "impact": "Les joueurs auront de nouveaux itinéraires et objectifs PvE à apprendre, en plus des affrontements entre Runners.",
+      "caveat": "Les caractéristiques sont décrites par le studio ; l’équilibrage, la stabilité et le rythme de progression restent à évaluer après la mise à jour.",
+      "sourceName": "Bungie — Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
+      "sourceDate": "2026-12-01",
+      "reviewedAt": "2026-12-02T16:31:52Z",
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/image-8-a4ae78298b11c5333046.jpg",
+      "imageCredit": "Bungie / Xbox Wire — visuel officiel de Marathon: Symbiosis",
+      "articleSlug": "marathon-symbiosis-update-8-decembre-perimeter-expedition"
+    },
     {
       "id": "subnautica-2-tar-trek-sortie-20261201",
       "topics": [
@@ -119,7 +169,8 @@
       "sourceDate": "2026-11-30",
       "imageUrl": "https://blog.playstation.com/tachyon/2048/11/6b4ad0b2311cf04ed08dc93f4e04b19f053c7477.jpg",
       "imageCredit": "Everstone Studio / NetEase Games — visuel officiel Jiangnan publié sur PlayStation Blog",
-      "reviewedAt": "2026-12-02T11:30:13Z"
+      "reviewedAt": "2026-12-02T16:31:52Z",
+      "articleSlug": "where-winds-meet-jiangnan-hangzhou-ouverture-25-decembre-2026"
     },
     {
       "id": "warframe-tau-date-fornax-perita-20261127",
