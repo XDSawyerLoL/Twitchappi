@@ -457,6 +457,60 @@
         "readyForPublish": false
       },
       "notes": "- Prix français et date précise des portages Switch 2, iOS et Android non confirmés.\n- Aucune fiche Instant Gaming directe du DLC exact vérifiée ; aucun lien vers le jeu de base substitué.\n- Vidéo officielle directement consacrée au DLC et vignette correspondante à valider ; la vidéo du jeu de base ne prouve pas les nouveaux systèmes.\n- Déduplication publique et état Studio actuels impossibles : SWAPP répond HTTP 403 Bot Verification.\n- Lecture vidéo, restrictions régionales YouTube, rendu article/carte et flux Social encore à vérifier avant publication."
+    },
+    {
+      "slug": "marvels-iron-man-teaser-premiere-trailer-3-decembre-2026",
+      "title": "Marvel’s Iron Man sort du silence : un teaser officiel avant la première bande-annonce",
+      "summary": "Le compte officiel du jeu publie un bref teaser montrant Tony Stark équipé de son armure et annonce une bande-annonce complète le 3 décembre. La date de sortie et les plateformes ne sont pas confirmées dans le message.",
+      "body": "## Un premier aperçu officiel après quatre ans de silence\\n\\nLe compte officiel **Marvel’s Iron Man**, identifié comme le projet développé avec Motive Studio, a publié le 2 décembre 2026 un court teaser. Le message annonce une bande-annonce complète pour le **3 décembre à 8 h, heure du Pacifique**. La publication constitue le premier aperçu promotionnel choisi par l’éditeur depuis l’annonce initiale du jeu en 2022.\\n\\nLe clip montre Tony Stark en cours d’équipement : les éléments de l’armure se mettent en place autour de lui. Il s’agit d’un teaser de dix secondes, pas d’une démonstration de combat ou d’une séquence de gameplay complète.\\n\\n## Ce que l’éditeur avait confirmé en 2022\\n\\nElectronic Arts avait présenté le projet comme un jeu d’action-aventure solo à la troisième personne, développé par Motive Studio en collaboration avec Marvel Games. L’éditeur annonçait alors une histoire originale centrée sur Tony Stark. Ces éléments constituent le cadre officiel connu ; le nouveau message ne précise pas le scénario, les systèmes de jeu ni la fenêtre de sortie.\\n\\n## Ce qui reste à vérifier\\n\\nLe post du 2 décembre ne donne pas de date de sortie, de prix ou de liste de plateformes. Ces informations ne doivent pas être déduites de logos ou de commentaires repris par des sites tiers sans confirmation directe dans les supports de l’éditeur. La bande-annonce complète du 3 décembre devra être consultée avant de décrire les mécaniques, les personnages ou les environnements comme des faits établis.\\n\\n## Analyse SWAPP\\n\\nCe retour de communication est important surtout parce qu’il marque le passage d’un développement longtemps discret à une présentation officielle programmée. Le teaser entretient l’attente, mais ne permet pas encore de juger le jeu. La bande-annonce annoncée doit fournir le premier matériau éditorial exploitable : images, séquences de jeu, informations de plateformes et éventuelle fenêtre de lancement.\\n\\n**Statut éditorial : candidat en attente.** Le teaser officiel est consultable sur X, mais le CMS SWAPP n’accepte pour l’intégration vidéo que les URL YouTube. Aucun trailer YouTube officiel intégrable ni miniature visuellement contrôlée n’a été validé pendant ce cycle. Ne pas publier avant cette vérification.",
+      "game": "Marvel’s Iron Man",
+      "games": [
+        "Marvel’s Iron Man"
+      ],
+      "tags": [
+        "GAMING",
+        "Marvel’s Iron Man",
+        "EA Motive",
+        "Marvel Games",
+        "teaser",
+        "bande-annonce"
+      ],
+      "seo": {
+        "title": "Marvel’s Iron Man : teaser officiel et bande-annonce le 3 décembre",
+        "description": "EA Motive publie un teaser officiel de Marvel’s Iron Man et annonce une bande-annonce le 3 décembre. Sortie, prix et plateformes restent à confirmer."
+      },
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "draft",
+      "publishedAt": null,
+      "trailerUrl": "",
+      "thumbnail": null,
+      "image": null,
+      "commercialLinks": [],
+      "sources": [
+        {
+          "label": "Marvel’s Iron Man — publication officielle du 2 décembre 2026 sur X",
+          "url": "https://x.com/ironmangame/status/2128157439975706825"
+        },
+        {
+          "label": "Electronic Arts — annonce initiale du jeu Iron Man avec Motive Studio, 20 septembre 2022",
+          "url": "https://www.ea.com/news/all-new-iron-man-video-game"
+        },
+        {
+          "label": "Game Informer — confirmation de la première bande-annonce le 3 décembre, 2 décembre 2026",
+          "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow"
+        }
+      ],
+      "qualityGate": {
+        "officialVideoIdentified": true,
+        "videoEmbeddabilityVerified": false,
+        "thumbnailVisualChecked": false,
+        "productionVerified": false,
+        "studioDedupVerified": false,
+        "readyForPublish": false
+      },
+      "notes": "- Source primaire consultée directement : https://x.com/ironmangame/status/2128157439975706825 ; teaser vidéo X officiel et annonce d'une bande-annonce le 3 décembre à 8 h PT.\n- Le CMS SWAPP valide trailerUrl uniquement pour une URL YouTube ; le teaser X ne peut pas être utilisé comme trailerUrl.\n- Attendre la publication officielle YouTube du 3 décembre, vérifier l'intégration, la miniature exacte, les plateformes, la date de sortie et les éventuels prix/régions.\n- Ne pas traiter les anciennes séquences fuitées d'août comme un trailer officiel de lancement."
     }
   ]
 }
