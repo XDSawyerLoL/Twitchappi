@@ -2,21 +2,155 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-11-28T04:47:37Z",
+  "updatedAt": "2026-12-02T11:30:13Z",
   "items": [
+    {
+      "id": "subnautica-2-tar-trek-sortie-20261201",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Subnautica 2 : Tar Trek est maintenant disponible",
+      "fact": "Unknown Worlds confirme la sortie de Tar Trek le 1er décembre : la mise à jour ouvre le Tar Delta, poursuit l’histoire et ajoute le châssis FROG au Tadpole.",
+      "impact": "Les joueurs peuvent reprendre l’exploration avec une nouvelle région et de nouvelles possibilités de déplacement.",
+      "caveat": "Subnautica 2 reste en accès anticipé. Les raccourcis personnalisés sont réinitialisés au premier lancement de la mise à jour.",
+      "sourceName": "Unknown Worlds — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/1962700/view/670634371777037305",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/45259627/50b535832a7244cb5905ad5bc1b7541bd9870512.png",
+      "imageCredit": "Unknown Worlds Entertainment — visuel officiel Subnautica 2: Tar Trek",
+      "reviewedAt": "2026-12-02T11:30:13Z",
+      "articleSlug": "subnautica-2-tar-trek-disponible-tar-delta-frog"
+    },
+    {
+      "id": "helldivers-2-helldrivers-essential-warbond-20261201",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Helldivers 2 : Helldrivers arrive le 8 décembre pour 700 Super Credits",
+      "fact": "Arrowhead annonce un Essential Warbond de deux pages à 700 Super Credits, centré sur les véhicules de reconnaissance, avec trois boosters FRV et de nouveaux équipements.",
+      "impact": "Les escouades pourront choisir des variantes de véhicule spécialisées dans le tir, le feu ou le ravitaillement.",
+      "caveat": "Le jeu de base, les crédits et la progression sont nécessaires. Ce format est présenté comme un essai ponctuel ; aucune conversion en euros n’est avancée.",
+      "sourceName": "Arrowhead Game Studios — PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/12/80160d14174768ea39da1f58f974913b8d02ee80.jpg",
+      "imageCredit": "Arrowhead Game Studios / Sony Interactive Entertainment — visuel officiel Helldrivers",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "nvidia-igx-thor-agile-one-sn-20261201",
+      "topics": [
+        "ROBOTICS",
+        "AI"
+      ],
+      "title": "NVIDIA annonce IGX Thor certifié et un humanoïde de recherche pour 2027",
+      "fact": "À GTC Washington, NVIDIA annonce la certification de sécurité TÜV Rheinland de son composant IGX Thor et l’arrivée début 2027 d’Agile ONE SN, un humanoïde de recherche conçu avec Agile Robots.",
+      "impact": "Ces annonces visent les équipes qui développent et testent des robots destinés à agir dans des environnements physiques.",
+      "caveat": "La certification du composant ne certifie pas chaque robot complet. L’humanoïde est annoncé pour 2027, sans disponibilité immédiate ni tarif vérifié.",
+      "sourceName": "NVIDIA — compte rendu GTC Washington",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+      "imageCredit": "NVIDIA — photographie officielle de la présentation de Rev Lebaredian",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "nvidia-groq-3-lpx-correction-quantique-20261201",
+      "topics": [
+        "FUTURE",
+        "AI"
+      ],
+      "title": "NVIDIA applique Groq 3 LPX au décodage des erreurs quantiques",
+      "fact": "NVIDIA présente des résultats de recherche utilisant ses systèmes Groq 3 LPX pour accélérer le décodage nécessaire à la correction d’erreurs quantiques.",
+      "impact": "Un décodage plus rapide pourrait réduire une partie des ressources nécessaires aux futurs calculateurs quantiques tolérants aux fautes.",
+      "caveat": "Les gains sont annoncés par NVIDIA dans son cadre expérimental. Ils ne prouvent pas la disponibilité d’un ordinateur quantique universel opérationnel.",
+      "sourceName": "NVIDIA — recherche en correction d’erreurs quantiques",
+      "sourceUrl": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
+      "imageCredit": "NVIDIA — illustration officielle des systèmes de calcul et de recherche quantique",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "deepmind-antigravity-litterature-scientifique-20261201",
+      "topics": [
+        "AI",
+        "FUTURE"
+      ],
+      "title": "DeepMind équipe Antigravity pour examiner données et citations",
+      "fact": "Google DeepMind présente Dataset Curator, Citation Checker et Paper Finder pour extraire des données de publications, vérifier leurs références et rechercher des articles scientifiques.",
+      "impact": "Les chercheurs peuvent préparer leurs jeux de données et examiner les éléments qui soutiennent une citation plus directement.",
+      "caveat": "Ces outils assistent la lecture critique sans la remplacer. Les extractions, l’interprétation des résultats et la pertinence des citations nécessitent une vérification humaine.",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
+      "imageCredit": "Google DeepMind — visuel officiel des outils de littérature scientifique pour Antigravity",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "google-cellgemma-reponses-cellulaires-20261201",
+      "topics": [
+        "AI",
+        "FUTURE"
+      ],
+      "title": "CellGemma : Google ouvre un modèle pour prédire des réponses cellulaires",
+      "fact": "Google DeepMind présente CellGemma, un modèle ouvert sous licence Apache 2.0 destiné à prédire les réponses de cellules à différentes interventions chimiques ou génétiques.",
+      "impact": "Les équipes de recherche peuvent l’utiliser pour prioriser des hypothèses à tester expérimentalement.",
+      "caveat": "Les expériences présentées restent des travaux de laboratoire. Elles ne démontrent pas une efficacité thérapeutique chez les patients et ne remplacent pas les essais cliniques.",
+      "sourceName": "Google DeepMind — The Keyword",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "sourceDate": "2026-12-01",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "imageCredit": "Google DeepMind — visuel officiel CellGemma",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "where-winds-meet-jiangnan-hangzhou-20261130",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Where Winds Meet : Jiangnan ouvre Hangzhou le 25 décembre",
+      "fact": "Everstone et NetEase annoncent sur PlayStation Blog l’arrivée de Jiangnan le 25 décembre, avec Hangzhou comme première porte d’entrée. Un showcase est prévu le 4 décembre à 13 h 30 à Paris.",
+      "impact": "Les joueurs PS5 disposent d’une date pour découvrir la nouvelle région et d’un rendez-vous pour en apprendre davantage.",
+      "caveat": "L’extension n’est pas encore disponible. Cette source concerne la PS5 ; aucun tarif ni horaire français de déploiement n’est confirmé ici.",
+      "sourceName": "Everstone / NetEase — PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+      "sourceDate": "2026-11-30",
+      "imageUrl": "https://blog.playstation.com/tachyon/2048/11/6b4ad0b2311cf04ed08dc93f4e04b19f053c7477.jpg",
+      "imageCredit": "Everstone Studio / NetEase Games — visuel officiel Jiangnan publié sur PlayStation Blog",
+      "reviewedAt": "2026-12-02T11:30:13Z"
+    },
+    {
+      "id": "warframe-tau-date-fornax-perita-20261127",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Warframe : Tau sera gratuit et arrivera le 9 décembre",
+      "fact": "Digital Extremes annonce Tau pour le 9 décembre sur toutes les plateformes du jeu. Fornax, Perita et de nouvelles activités accompagnent cette mise à jour gratuite.",
+      "impact": "Les joueurs pourront poursuivre leur parcours dans un nouveau système, avec des missions et des combinaisons de dégâts supplémentaires.",
+      "caveat": "La sortie reste à venir et l’accès aux activités dépend de la progression. Les offres Prime Access et les cosmétiques payants sont distincts de la mise à jour.",
+      "sourceName": "Digital Extremes — Steam News",
+      "sourceUrl": "https://store.steampowered.com/news/app/230410/view/689775303935919548",
+      "sourceDate": "2026-11-27",
+      "imageUrl": "https://clan.fastly.steamstatic.com/images/4437469/ed2b327132dcbbce41a42d629b71b1839de86f85.png",
+      "imageCredit": "Digital Extremes — visuel officiel Warframe: Tau publié sur Steam",
+      "reviewedAt": "2026-12-02T11:30:13Z",
+      "articleSlug": "warframe-tau-9-decembre-fornax-perita-mise-a-jour-gratuite"
+    },
     {
       "id": "subnautica-2-leap-forward-showcase-20261123",
       "topics": [
         "GAMING"
       ],
-      "title": "Subnautica 2 : rendez-vous le 28 novembre à 17 h pour Tar Trek",
-      "fact": "Unknown Worlds annonce le showcase Leap Forward le 28 novembre à 8 h PST, soit 17 h à Paris. Il doit présenter la bande-annonce et du gameplay de Tar Trek, dont la sortie est prévue le 1er décembre.",
-      "impact": "La présentation officielle doit permettre de découvrir la bande-annonce et du gameplay avant la prochaine mise à jour de Subnautica 2.",
-      "caveat": "Le rendez-vous a été annoncé dès le 23 novembre. Le contenu présenté et les modalités de la mise à jour restent à vérifier après la diffusion ; Tar Trek n'est pas annoncé comme déjà disponible.",
+      "title": "Subnautica 2 : l’annonce du showcase Leap Forward du 28 novembre",
+      "fact": "Le 23 novembre, Unknown Worlds avait fixé le showcase Leap Forward au 28 novembre à 17 h à Paris, pour présenter la bande-annonce et du gameplay de Tar Trek avant la date de sortie annoncée du 1er décembre.",
+      "impact": "Ce rendez-vous préparait les joueurs à la première grande mise à jour de contenu de Subnautica 2.",
+      "caveat": "Le rendez-vous est désormais passé. Cette note conserve l’annonce initiale ; elle ne décrit pas le contenu effectivement livré.",
       "sourceName": "Unknown Worlds — Steam News",
       "sourceUrl": "https://store.steampowered.com/news/app/1962700/view/670634371777037443",
       "sourceDate": "2026-11-23",
-      "reviewedAt": "2026-11-28T04:47:37Z",
+      "reviewedAt": "2026-12-02T11:30:13Z",
       "imageUrl": "https://clan.fastly.steamstatic.com/images/45259627/f17eb9f9b632e5900c528cc7dcd524de0cd8634a.jpg",
       "imageCredit": "Unknown Worlds Entertainment — visuel officiel Leap Forward / Tar Trek publié sur Steam"
     },
