@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-02T16:59:39Z",
+  "updatedAt": "2026-12-02T22:51:28Z",
   "items": [
+    {
+      "id": "marvel-iron-man-teaser-20261202",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Marvel’s Iron Man : un teaser officiel annonce la bande-annonce du 3 décembre",
+      "fact": "Le compte officiel Marvel’s Iron Man, présenté comme développé avec Motive Studio, publie le 2 décembre un teaser vidéo et annonce une bande-annonce complète le 3 décembre à 8 h, heure du Pacifique.",
+      "impact": "Le projet sort d’une longue période de communication discrète ; une présentation officielle plus complète est désormais programmée.",
+      "caveat": "Le teaser ne confirme ni date de sortie, ni prix, ni plateformes dans son message. Le trailer YouTube intégrable et les détails de gameplay restent à vérifier après sa publication.",
+      "sourceName": "Marvel’s Iron Man — compte officiel sur X",
+      "sourceUrl": "https://x.com/ironmangame/status/2128157439975706825",
+      "sourceDate": "2026-12-02",
+      "reviewedAt": "2026-12-02T22:51:28Z",
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128154637446590464/img/JOWwtQIv0DkVUHqy?format=jpg&name=medium",
+      "imageCredit": "Marvel’s Iron Man / Motive Studio — miniature de la vidéo teaser officielle publiée sur X"
+    },
     {
       "id": "pokemon-tcg-pocket-silver-ocean-20261202",
       "topics": [
@@ -1289,24 +1305,6 @@
       "articleSlug": "genie-4-google-deepmind-simulation-mondes-interactifs-2026",
       "imageUrl": "https://lh3.googleusercontent.com/mKq26Yz8rlcAthtTHS2GaID7LuUM9a4zM16VHUszY-zyKly80QRUt5nn6V4jQN8_bJ4_UMesp1D_88ethzTEJPoo6NUPyhO76QZ7zNJM5KzfPE5GKjM=w1440-h810-n-nu",
       "imageCredit": "Google DeepMind · Genie 4"
-    }
-  ],
-  "editorial": [
-    {
-      "id": "marvel-iron-man-teaser-20261202",
-      "topics": [
-        "GAMING"
-      ],
-      "title": "Marvel’s Iron Man : un teaser officiel annonce la bande-annonce du 3 décembre",
-      "fact": "Le compte officiel Marvel’s Iron Man, présenté comme développé avec Motive Studio, publie le 2 décembre un teaser vidéo et annonce une bande-annonce complète le 3 décembre à 8 h, heure du Pacifique.",
-      "impact": "Le projet sort d’une longue période de communication discrète ; une présentation officielle plus complète est désormais programmée.",
-      "caveat": "Le teaser ne confirme ni date de sortie, ni prix, ni plateformes dans son message. Le trailer YouTube intégrable et les détails de gameplay restent à vérifier après sa publication.",
-      "sourceName": "Marvel’s Iron Man — compte officiel sur X",
-      "sourceUrl": "https://x.com/ironmangame/status/2128157439975706825",
-      "sourceDate": "2026-12-02",
-      "reviewedAt": "2026-12-02T22:51:28Z",
-      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128154637446590464/img/JOWwtQIv0DkVUHqy?format=jpg&name=medium",
-      "imageCredit": "Marvel’s Iron Man / Motive Studio — miniature de la vidéo teaser officielle publiée sur X"
     }
   ]
 }
