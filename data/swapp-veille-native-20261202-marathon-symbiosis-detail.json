@@ -1,0 +1,60 @@
+{
+  "kind": "swapp-editorial-release",
+  "release": "2026-12-02-marathon-symbiosis-detail",
+  "articles": [
+    {
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "published",
+      "publishedAt": "2026-12-02T16:31:52.000Z",
+      "image": null,
+      "commercialLinks": [],
+      "title": "Marathon : Bungie détaille les nouveaux secteurs de Symbiosis avant le 8 décembre",
+      "slug": "marathon-symbiosis-update-8-decembre-perimeter-expedition",
+      "summary": "Bungie présente Burrows, Reservoir, la météo Sporefall et le mode Expedition. La mise à jour Symbiosis de Marathon est annoncée pour le 8 décembre sur PS5, Xbox Series X|S et PC.",
+      "game": "Marathon",
+      "games": [
+        "Marathon"
+      ],
+      "tags": [
+        "GAMING",
+        "Marathon",
+        "Symbiosis",
+        "Bungie",
+        "PvE",
+        "mise à jour"
+      ],
+      "seo": {
+        "title": "Marathon Symbiosis : Perimeter et Expedition le 8 décembre",
+        "description": "Bungie détaille la mise à jour Symbiosis de Marathon : Burrows, Reservoir, Sporefall, Tick Queen, Praetorian et mode Expedition PvE."
+      },
+      "trailerUrl": "https://www.youtube.com/watch?v=hajY_4s8dKc",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/hajY_4s8dKc/maxresdefault.jpg",
+        "credit": "Bungie — chaîne officielle Marathon",
+        "rights": "Miniature de la présentation officielle des développeurs Marathon publiée sur la chaîne du jeu ; affichage distant, sans copie ni réhébergement.",
+        "alt": "Miniature officielle de la présentation développeur Marathon: Symbiosis",
+        "position": "center"
+      },
+      "body": "## Une nouvelle étape avant le 8 décembre\n\nBungie a détaillé le 1er décembre la mise à jour **Symbiosis** de Marathon. Le studio annonce son arrivée le **8 décembre 2026**. La présentation officielle, publiée sur la chaîne Marathon, dure plus de quarante minutes et revient sur l’évolution de Perimeter, le contenu PvE et les nouveaux adversaires.\n\nCette publication apporte davantage de matière que le premier calendrier de Symbiosis : elle décrit les zones, les contraintes et les activités que les joueurs devront apprendre à maîtriser. Elle ne constitue toutefois pas un test de la mise à jour.\n\n## Perimeter se transforme\n\nLa carte Perimeter est traversée par une croissance fongique qui modifie les repères habituels. Bungie ajoute deux points d’intérêt : **Burrows**, un réseau souterrain resserré autour d’un affrontement, et **Reservoir**, les vestiges d’un centre de données submergé où les itinéraires deviennent plus labyrinthiques.\n\nLe studio décrit aussi un nouvel effet météo, **Sporefall**. Les chemins familiers peuvent donc devenir moins lisibles, tandis que les nouveaux espaces attirent vers des zones où les menaces et les récompenses se concentrent. L’objectif annoncé est de donner le sentiment que la colonie de Tau Ceti IV continue d’évoluer pendant l’absence des joueurs.\n\n## Expedition donne une place plus nette au PvE\n\nLe mode **Expedition** est présenté comme une activité PvE jouable seul ou en équipe. Il ajoute des objectifs et des défis qui ne reposent pas uniquement sur la rencontre avec d’autres Runners. Les largages de ravitaillement peuvent notamment attirer des vagues d’ennemis ; certains objectifs deviennent plus exigeants à la fin d’une série de runs.\n\nCe changement compte pour le rythme des parties. Le risque ne vient plus seulement de la présence d’un adversaire humain : le bruit, les objectifs et les ressources peuvent aussi déclencher une réponse de l’environnement. Il faudra observer comment cette boucle s’articule avec le PvP déjà présent dans le jeu.\n\n## De nouveaux adversaires et un nouveau Runner Shell\n\nBungie met en avant la **Tick Queen**, associée à Burrows, et le **Praetorian**, un ennemi équipé de bras défensifs et de roquettes. La mise à jour doit également introduire le Runner Shell **Bishop**, de nouveaux équipements et des possibilités de progression supplémentaires.\n\nLes descriptions officielles donnent une idée des rôles de ces adversaires, mais ne permettent pas encore de juger leur difficulté réelle, leur fréquence d’apparition ou leur équilibre face aux différentes compositions d’équipe.\n\n## Plateformes et limites\n\nLa présentation officielle renvoie aux versions **PlayStation 5, Xbox Series X|S et Steam**. La date annoncée pour Symbiosis est le 8 décembre. Les pages consultées ne donnent pas de tarif séparé pour cette mise à jour ; nous n’en déduisons donc aucun prix.\n\n## Notre analyse\n\nSymbiosis semble chercher à élargir les raisons de retourner sur Tau Ceti IV : nouveaux trajets, zones souterraines, ennemis spécifiques et objectifs PvE plus construits. Le changement le plus intéressant pourrait être la manière dont Expedition transforme le bruit et les ressources en sources de danger, plutôt que de simplement multiplier les affrontements.\n\nReste une question pratique : la variété annoncée suffira-t-elle à renouveler les runs après plusieurs sessions ? La réponse dépendra de la stabilité, du rythme de progression et de l’équilibrage une fois la mise à jour disponible. Ces points restent à évaluer en jeu.",
+      "sources": [
+        {
+          "url": "https://www.bungie.net/7/en/News/Article/future-of-marathon-part-2",
+          "label": "Bungie — Future of Marathon, Part 2, 1 décembre 2026"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
+          "label": "Bungie — présentation de Symbiosis sur Xbox Wire, 1 décembre 2026"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hajY_4s8dKc",
+          "label": "Marathon — Developer Insights officiel, Symbiosis, 1 décembre 2026"
+        }
+      ],
+      "editorialVerdict": null,
+      "legacyUrl": null,
+      "originalPublishedAt": null
+    }
+  ]
+}
