@@ -2,25 +2,8 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-02T16:59:39Z",
+  "updatedAt": "2026-12-02T16:31:52Z",
   "items": [
-    {
-      "id": "pokemon-tcg-pocket-silver-ocean-20261202",
-      "topics": [
-        "GAMING"
-      ],
-      "title": "Pokémon TCG Pocket : Legend of the Silver Ocean arrive le 16 décembre",
-      "fact": "The Pokémon Company International annonce le 2 décembre le prochain booster thématique de Pokémon TCG Pocket, disponible le 16 décembre 2026. Lugia-ex, Piplup-ex et Méga-Delphox-ex sont mis en avant.",
-      "impact": "Trois decks de location seront utilisables du 16 décembre au 27 janvier 2027, avec plusieurs événements annoncés jusqu’à la fin janvier.",
-      "caveat": "Le communiqué ne donne ni prix du booster ni horaire de déploiement par région ; les cartes montrées ne constituent pas une liste exhaustive ni une garantie d’obtention.",
-      "sourceName": "The Pokémon Company International — site presse officiel",
-      "sourceUrl": "https://pokemon.gamespress.com/it/La-nuova-busta-di-espansione-a-tema-del-GCC-Pokemon-Pocket-La-Leggenda",
-      "sourceDate": "2026-12-02",
-      "reviewedAt": "2026-12-02T16:59:39Z",
-      "imageUrl": "https://imgeucdn.gamespress.com/cdn/files/Pokemon/2026/12/021110-435e4b50/Pokemon_TCG_Pocket_Legend_of_the_Silver_Ocean_Logo_IT.png?bgcolor=transparent&format=png&mode=max&otf=y&quality=90&sky=91d7b8915829a48c48e57a5f76d560a7e5be39607aa2aa394b6937f6387ce0bd&w=240",
-      "imageCredit": "The Pokémon Company International — visuel officiel du booster Legend of the Silver Ocean",
-      "articleSlug": "pokemon-tcg-pocket-legend-silver-ocean-16-decembre-2026"
-    },
     {
       "id": "panzer-dragoon-zwei-date-20261202",
       "topics": [
