@@ -1,0 +1,55 @@
+{
+  "kind": "swapp-editorial-release",
+  "release": "2026-12-02-where-winds-meet-jiangnan",
+  "articles": [
+    {
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "published",
+      "publishedAt": "2026-12-02T16:31:52.000Z",
+      "image": null,
+      "commercialLinks": [],
+      "title": "Where Winds Meet : Jiangnan ouvre Hangzhou le 25 décembre",
+      "slug": "where-winds-meet-jiangnan-hangzhou-ouverture-25-decembre-2026",
+      "summary": "Everstone et NetEase annoncent la première porte de Jiangnan pour le 25 décembre : une métropole d’eau, deux campagnes et une exploration où les choix doivent influer sur les récits.",
+      "game": "Where Winds Meet",
+      "games": [
+        "Where Winds Meet"
+      ],
+      "tags": [
+        "GAMING",
+        "Where Winds Meet",
+        "Jiangnan",
+        "extension",
+        "monde ouvert"
+      ],
+      "seo": {
+        "title": "Where Winds Meet : Jiangnan et Hangzhou le 25 décembre",
+        "description": "La plus grande extension annoncée de Where Winds Meet ouvre Jiangnan le 25 décembre. Hangzhou, campagnes Blood and Silk et Into the Green : les faits confirmés."
+      },
+      "trailerUrl": "https://www.youtube.com/watch?v=z5tONtPyRS8",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/z5tONtPyRS8/maxresdefault.jpg",
+        "credit": "Everstone Studio / NetEase Games — chaîne officielle Where Winds Meet",
+        "rights": "Miniature de la bande-annonce officielle Jiangnan publiée par la chaîne Where Winds Meet ; affichage distant, sans copie ni réhébergement.",
+        "alt": "Miniature officielle de la bande-annonce de l’extension Jiangnan de Where Winds Meet",
+        "position": "center"
+      },
+      "body": "## Une première porte annoncée pour le 25 décembre\n\nLe 30 novembre 2026, Everstone Studio et NetEase Games ont présenté **Jiangnan**, annoncée comme la plus grande extension de Where Winds Meet depuis le lancement. La première porte doit s’ouvrir le **25 décembre**, avec Hangzhou comme point d’entrée. La bande-annonce publiée sur la chaîne officielle du jeu reprend cette date en précisant le fuseau UTC.\n\nL’annonce s’adresse notamment aux joueurs PlayStation via le PlayStation Blog, mais elle décrit Jiangnan comme une évolution du monde de Where Winds Meet, et non comme un jeu séparé. Aucun tarif distinct ni horaire régional précis n’est indiqué dans les pages consultées.\n\n## Hangzhou, une métropole construite autour de l’eau\n\nLe studio décrit Hangzhou comme une ville traversée de canaux, de quais et de toits, organisée en plusieurs niveaux. Selon les chiffres annoncés par l’équipe, plus de **15 000 personnages non joueurs réactifs** et plus de **500 bateaux** doivent contribuer à son activité quotidienne.\n\nCes nombres sont des données communiquées par le studio, pas un comptage indépendant. Ils donnent néanmoins une indication de l’ambition affichée : faire de l’eau un élément de déplacement et d’organisation du monde, plutôt qu’un simple décor. Les marchés, les voies navigables et les quartiers doivent former un espace dans lequel les joueurs peuvent choisir leur trajet et découvrir différentes scènes.\n\n## Deux campagnes aux ambiances distinctes\n\nJiangnan doit également accueillir deux campagnes. **Blood and Silk** mêle folklore autour du ver à soie et horreur populaire, avec une enquête liée à un massacre vieux de vingt ans. **Into the Green** conduit les joueurs dans une forêt de bambous où une embuscade et une nouvelle capacité aérienne doivent modifier les déplacements.\n\nCes deux propositions ne se limitent donc pas à changer l’apparence des paysages. Elles promettent des situations et des rythmes différents, même si leur durée et leur niveau de difficulté restent à découvrir.\n\n## Une narration présentée comme plus interconnectée\n\nEverstone explique que les décisions prises dans la région peuvent se répercuter sur les relations et les histoires locales. Le studio veut relier les conséquences des choix plutôt que d’isoler chaque quête. Cette promesse est importante pour un monde ouvert où l’exploration peut parfois prendre le dessus sur la narration.\n\nIl faudra cependant attendre la version jouable pour mesurer la portée réelle de ces conséquences. Une présentation décrit une intention de conception ; elle ne prouve pas encore que chaque décision entraîne une différence visible ou durable pour tous les joueurs.\n\n## Notre analyse\n\nLe point fort potentiel de Jiangnan est l’association de trois ambitions : une ville d’eau dense, des déplacements qui s’appuient sur les canaux et une narration annoncée comme plus réactive. Les deux campagnes peuvent aussi offrir des respirations différentes au sein d’une même région.\n\nLe 25 décembre est la date annoncée pour l’ouverture de la première porte, Hangzhou. Les chiffres de population et de bateaux, la profondeur des conséquences narratives et la variété réelle des activités restent des promesses du studio à vérifier une fois l’extension accessible.",
+      "sources": [
+        {
+          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+          "label": "Everstone Studio / NetEase Games — annonce Jiangnan sur PlayStation Blog, 30 novembre 2026"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=z5tONtPyRS8",
+          "label": "Where Winds Meet — bande-annonce officielle de révélation Jiangnan, 30 novembre 2026"
+        }
+      ],
+      "editorialVerdict": null,
+      "legacyUrl": null,
+      "originalPublishedAt": null
+    }
+  ]
+}
