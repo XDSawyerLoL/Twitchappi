@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-02T22:51:28Z",
+  "updatedAt": "2026-12-04T23:26:00Z",
   "items": [
+    {
+      "id": "marvel-wolverine-december-update-20261204",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Marvel’s Wolverine reçoit le mode La Mort de Wolverine et quatre nouveaux Cauchemars",
+      "fact": "Insomniac Games confirme la disponibilité sur PS5 d’une mise à jour ajoutant un mode à mort définitive, quatre Cauchemars, une tenue et des ajustements de combat.",
+      "impact": "Les joueurs peuvent reprendre l’aventure avec de nouveaux défis et des combats plus modulables, sans acheter une extension séparée annoncée.",
+      "caveat": "L’annonce décrit les fonctionnalités mais ne mesure pas leur difficulté réelle ni leur capacité à renouveler toute la campagne.",
+      "sourceName": "PlayStation Blog France / Insomniac Games",
+      "sourceUrl": "https://blog.fr.playstation.com/2026/12/04/la-mise-a-jour-de-decembre-de-marvels-wolverine-sort-aujourdhui-combats-enrichis-mode-avec-mort-definitive-et-plus-encore/",
+      "sourceDate": "2026-12-04",
+      "reviewedAt": "2026-12-05",
+      "articleSlug": "marvel-wolverine-mise-a-jour-decembre-2026-mode-permadeath-cauchemars",
+      "imageUrl": "https://i.ytimg.com/vi/KvvBXiOnzts/maxresdefault.jpg",
+      "imageCredit": "PlayStation / Insomniac Games — miniature officielle de la bande-annonce de mise à jour"
+    },
     {
       "id": "marvel-iron-man-teaser-20261202",
       "topics": [
