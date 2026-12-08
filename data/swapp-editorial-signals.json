@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-08T10:39:35Z",
+  "updatedAt": "2026-12-08T23:25:27Z",
   "items": [
+    {
+      "id": "helldivers-2-wings-of-annihilation-20261208",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Helldivers 2 : Wings of Annihilation déploie une offensive Automaton majeure",
+      "fact": "Arrowhead confirme le déploiement de Wings of Annihilation le 8 décembre 2026. La mise à jour ajoute notamment des Siege Cruisers, des Autonomous Strafers, des Cyborg Hounds, des Fleet Carriers, des canons de défense planétaire, sept mini-jeux de terminaux et les Combat Belts.",
+      "impact": "Les escouades doivent gérer de nouvelles menaces aériennes et des objectifs de défense planétaire ; l'interface d'équipement reçoit aussi deux emplacements utilitaires.",
+      "caveat": "Les plateformes confirmées par la bande-annonce PlayStation sont PS5 et PC. Aucun prix additionnel de mise à jour n'est annoncé. Le déploiement public de l'article SWAPP reste à contrôler, le site renvoyant actuellement 503.",
+      "sourceName": "Arrowhead Game Studios — annonce officielle Steam",
+      "sourceUrl": "https://store.steampowered.com/news/app/553850/view/708916237065783406",
+      "sourceDate": "2026-12-08",
+      "reviewedAt": "2026-12-09T00:25:27+01:00",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/12/9aa4e85649b2725b62b084e853838424cf325ca8.jpeg",
+      "imageCredit": "PlayStation / Arrowhead Game Studios — visuel principal de l'annonce Wings of Annihilation",
+      "articleSlug": "helldivers-2-wings-of-annihilation-nouvelle-invasion-automaton-decembre-2026"
+    },
     {
       "id": "ananta-gameplay-precommandes-20261208",
       "topics": [
