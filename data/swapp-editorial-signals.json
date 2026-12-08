@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-06T16:42:22Z",
+  "updatedAt": "2026-12-08T10:39:35Z",
   "items": [
+    {
+      "id": "ananta-gameplay-precommandes-20261208",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Ananta : nouvelle présentation de gameplay et précommandes PS5 ouvertes",
+      "fact": "Naked Rain détaille le 8 décembre les combats d’arts martiaux, les deux villes et les missions à plusieurs personnages. Les précommandes PS5 sont ouvertes ; le site officiel annonce un lancement mondial gratuit le 15 janvier 2027 sur PS5, PC, iOS et Android.",
+      "impact": "La vidéo précise la variété des activités et des rôles jouables avant la sortie ; les joueurs PS5 peuvent désormais accéder à la précommande.",
+      "caveat": "Le prix des packs PS5 n’est pas établi ici. La qualité du monde ouvert, l’équilibrage et les limites des achats intégrés devront être évalués en jeu. La présence au manifeste GitHub ne prouve pas encore l’intégration en production SWAPP.",
+      "sourceName": "Naked Rain Studio / PlayStation.Blog — annonce officielle",
+      "sourceUrl": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "sourceDate": "2026-12-08",
+      "reviewedAt": "2026-12-08T10:39:35Z",
+      "imageUrl": "https://i.ytimg.com/vi/p5qLy5r5fY8/maxresdefault.jpg",
+      "imageCredit": "PlayStation / Naked Rain Studio — miniature de la bande-annonce officielle Ananta Gameplay Trailer",
+      "articleSlug": "ananta-gameplay-precommandes-sortie-mondiale-15-janvier-2027"
+    },
     {
       "id": "mononoke-inn-annonce-20261206",
       "topics": [
