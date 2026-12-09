@@ -4,17 +4,17 @@ const assert=require('node:assert/strict');
 const lock=require('../package-lock.json');
 const manifest=require('../package.json');
 
-const safeVersion='0.8.0';
-const safeIntegrity='sha512-upjjWCo/1ZysdZ3rMvXXUDk9PmbYne+wSD1t78HAvIvjmR+avda0MsLWhtkn5PW8Ht34EXhhWF6OseWJ8nTGlg==';
+const safeVersion='0.8.3';
+const safeIntegrity='sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==';
 
-test('CVE-2026-54466: all websocket-driver installations are pinned to 0.8.0',()=>{
+test('GHSA-pgmr-8h6h-x8vv / GHSA-mxfr-rg9v-vp3c: all websocket-driver installations are pinned to 0.8.3',()=>{
  assert.equal(manifest.overrides['websocket-driver'],safeVersion);
  const found=Object.entries(lock.packages).filter(([key])=>
   key==='node_modules/websocket-driver'||key.endsWith('/node_modules/websocket-driver'));
  assert.ok(found.length>0,'websocket-driver absent du verrouillage');
  for(const [name,entry] of found){
   assert.equal(entry.version,safeVersion,name);
-  assert.equal(entry.resolved,'https://registry.npmjs.org/websocket-driver/-/websocket-driver-0.8.0.tgz');
+  assert.equal(entry.resolved,'https://registry.npmjs.org/websocket-driver/-/websocket-driver-0.8.3.tgz');
   assert.equal(entry.integrity,safeIntegrity);
  }
  assert.equal(lock.packages['node_modules/faye-websocket'].dependencies['websocket-driver'],'>=0.5.1');
@@ -27,7 +27,7 @@ test('CVE-2026-54466: all websocket-driver installations are pinned to 0.8.0',()
 
 // Runtime is tested separately in CI with just the patched package installed.
 // Do not skip this when SWAPP_WS_SECURITY_TEST=1: a missing package is a failure.
-test('CVE-2026-54466: draft75 length header is rejected before it overflows',{
+test('websocket-driver 0.8.3: draft75 length header is rejected before it overflows',{
  skip:process.env.SWAPP_WS_SECURITY_TEST!=='1'&&'Runtime test runs with the patched package in CI'
 },()=>{
  const packageInfo=require('../node_modules/websocket-driver/package.json');
