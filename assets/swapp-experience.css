@@ -1,0 +1,19 @@
+/* SWAPP Experience — couche d'effets visuels posée sur l'accueil existant.
+ * N'altère pas la mise en page : tout est décoratif, désactivable (?fx=0),
+ * et coupé si l'utilisateur préfère réduire les animations. */
+.sxp-hero-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.95;transition:opacity .6s ease}
+.sxp-hero-canvas.sxp-dim{opacity:.28}
+.sxp-fx-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
+.sxp-glow{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;mix-blend-mode:screen;background:radial-gradient(circle,rgba(34,211,238,.10),rgba(34,211,238,0) 62%);transition:opacity .5s;will-change:transform}
+.sxp-glow.sxp-on{opacity:1}
+
+.sxp-tilting{transition-duration:.12s!important;will-change:transform}
+.sxp-glare::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;background:radial-gradient(260px circle at var(--sxp-gx,50%) var(--sxp-gy,0%),rgba(255,255,255,.17),rgba(34,211,238,.06) 38%,transparent 64%);opacity:0;transition:opacity .25s}
+.sxp-glare.sxp-tilting::after{opacity:1}
+
+.sxp-pre{opacity:0;translate:0 34px}
+.sxp-in{opacity:1;translate:0 0;transition:opacity .9s cubic-bezier(.2,.8,.2,1),translate .9s cubic-bezier(.2,.8,.2,1)}
+.sxp-in .sxp-card-in{animation:sxp-card-in .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--sxp-i,0) * 55ms)}
+@keyframes sxp-card-in{from{opacity:0;translate:0 26px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+
+@media (prefers-reduced-motion:reduce){.sxp-hero-canvas,.sxp-fx-canvas,.sxp-glow{display:none}.sxp-pre{opacity:1;translate:none}.sxp-in .sxp-card-in{animation:none}}
