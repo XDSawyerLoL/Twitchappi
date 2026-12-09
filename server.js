@@ -344,6 +344,34 @@ app.use((req, res, next) => {
   next();
 });
 
+// =========================================================
+// 1.c SWAPP EXPERIENCE : couche d'effets injectée dans toutes les pages HTML
+// (curseur, transitions entre pages, préchargement). Purement décoratif :
+// en cas d'erreur la page est envoyée telle quelle.
+// =========================================================
+const SWAPP_FX_VERSION='20261209-fx-v2';
+const SWAPP_FX_TAGS='<link rel="stylesheet" href="/assets/swapp-experience.css?v='+SWAPP_FX_VERSION+'">'+
+  '<script defer src="/assets/swapp-experience.js?v='+SWAPP_FX_VERSION+'"></script>';
+const SWAPP_FX_SKIP=/^\/(?:api|admin|assets|socket\.io|actus\/studio|actus\/editeur|studio)(?:\/|$)/i;
+function injectSwappExperience(body){
+  if(typeof body!=='string'||body.length>5e6||body.includes('swapp-experience.'))return body;
+  const i=body.search(/<\/head\s*>/i);
+  if(i<0)return body;
+  return body.slice(0,i)+SWAPP_FX_TAGS+body.slice(i);
+}
+app.use((req,res,next)=>{
+  if(req.method!=='GET'||SWAPP_FX_SKIP.test(req.path)||req.query?.swapp_tv_embed==='1')return next();
+  const send=res.send;
+  res.send=function(body){
+    try{
+      const type=String(this.get('Content-Type')||'');
+      if(typeof body==='string'&&(!type||/text\/html/i.test(type)))body=injectSwappExperience(body);
+    }catch(_){}
+    return send.call(this,body);
+  };
+  next();
+});
+
 // Rate limit par d\u00E9faut sur /api (\u00E9vite spam)
 // Playback requests are high-frequency, read-only media deliveries. Counting
 // them against the global API/IP quota causes hls.js levelLoadError (429)
