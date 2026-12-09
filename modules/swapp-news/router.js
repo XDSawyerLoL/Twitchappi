@@ -15,7 +15,7 @@ const {selectEditorialReleaseCandidates}=require('./editorial-release-selection'
 const {reviewPublication,requirePublicationReview}=require('./editorial-quality');
 const {createVerifiedPublishedCache}=require('./verified-cache');
 const {createDiscordPublisher}=require('./discord-publisher');
-const swappReleaseArticles=loadEditorialReleases();
+const swappReleaseArticles=loadEditorialReleases({strict:false});
 
 const {publicArticle,recoveredArticle,nativeSlug,legacyDraft}=require('./editorial-identity');
 const {registerArticleScores}=require('./article-scores');

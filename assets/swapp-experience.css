@@ -52,6 +52,18 @@ html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
 @keyframes sxp-vt-out{to{opacity:0;transform:scale(.985) translateY(-8px)}}
 @keyframes sxp-vt-in{from{opacity:0;transform:scale(1.012) translateY(16px)}}
 
+
+/* ---------- aperçu du direct au survol ---------- */
+.sxp-peek{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;opacity:0;transition:opacity .35s ease;background:#000}
+.sxp-peek.sxp-peek-on{opacity:1}
+
+/* ---------- la carte qui devient la page ---------- */
+@media (prefers-reduced-motion:no-preference){
+  :root:active-view-transition .swapp-article-scene{view-transition-name:sxp-media}
+  ::view-transition-group(sxp-media){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+  ::view-transition-old(sxp-media),::view-transition-new(sxp-media){height:100%;object-fit:cover;overflow:clip;animation-duration:.6s}
+}
+
 @media (prefers-reduced-motion:reduce){
   .sxp-hero-canvas,.sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
   .sxp-pre{opacity:1;translate:none}

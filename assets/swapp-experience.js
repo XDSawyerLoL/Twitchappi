@@ -25,7 +25,7 @@ const SAVE=!!(navigator.connection&&navigator.connection.saveData);
 const BOT=!!navigator.webdriver||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent||'');
 let FRAMED=false;try{FRAMED=window.top!==window}catch(_){FRAMED=true}
 const ACTIVE=!(off||RM||SAVE||BOT||FRAMED);
-window.SwappExperience={version:'2',active:ACTIVE,
+window.SwappExperience={version:'3',active:ACTIVE,
   disable(){try{localStorage.setItem('swapp-fx','off')}catch(_){}location.reload()},
   enable(){try{localStorage.removeItem('swapp-fx')}catch(_){}location.reload()}};
 
@@ -378,6 +378,53 @@ const countUp=safe(function(){
     if(k<1)requestAnimationFrame(step);
   })(t0);
 });
+
+/* =============== la carte qui devient la page =============== */
+// Juste avant de quitter la page, l'image de la carte cliquée reçoit un nom de transition ;
+// sur l'article, la grande image porte le même nom (CSS) : le navigateur la fait voler de l'une à l'autre.
+addEventListener('pageswap',safe(e=>{
+  document.querySelectorAll('[data-sxp-vt]').forEach(el=>{el.style.viewTransitionName='';el.removeAttribute('data-sxp-vt')});
+  if(!e.viewTransition||!e.activation||!e.activation.entry)return;
+  const to=new URL(e.activation.entry.url);if(to.origin!==location.origin)return;
+  const link=[...document.querySelectorAll('.scl-story-card a[href]')].find(a=>{try{return new URL(a.href).pathname===to.pathname}catch(_){return false}});
+  const media=link&&link.closest('.scl-story-card').querySelector('.scl-story-media');
+  if(!media)return;
+  const r=media.getBoundingClientRect();if(!r.width||r.bottom<0||r.top>innerHeight)return;
+  media.style.viewTransitionName='sxp-media';media.setAttribute('data-sxp-vt','1');
+}));
+addEventListener('pageshow',e=>{if(e.persisted)document.querySelectorAll('[data-sxp-vt]').forEach(el=>{el.style.viewTransitionName='';el.removeAttribute('data-sxp-vt')})});
+
+/* =============== aperçu du direct au survol =============== */
+if(FINE&&!SAVE){
+  const pv={card:null,timer:0,frame:null};
+  const clear=()=>{
+    clearTimeout(pv.timer);pv.timer=0;pv.card=null;
+    if(pv.frame){const f=pv.frame;pv.frame=null;f.classList.remove('sxp-peek-on');setTimeout(()=>f.remove(),300)}
+  };
+  document.addEventListener('pointerover',safe(e=>{
+    if(e.pointerType!=='mouse')return;
+    const card=e.target&&e.target.closest?e.target.closest('.scl-card[data-kind="live"]'):null;
+    if(card===pv.card)return;
+    clear();if(!card)return;
+    const a=card.querySelector('a[href^="/live/twitch/"]'),media=card.querySelector('.scl-card-media');
+    if(!a||!media)return;
+    const login=(a.getAttribute('href').split('/')[3]||'').toLowerCase();
+    if(!/^[a-z0-9_]{2,25}$/.test(login))return;
+    pv.card=card;
+    pv.timer=setTimeout(safe(()=>{
+      if(pv.card!==card||!card.isConnected||document.hidden)return;
+      const f=document.createElement('iframe');
+      f.className='sxp-peek';f.title='Aperçu du direct';f.tabIndex=-1;f.setAttribute('aria-hidden','true');
+      f.allow='autoplay';f.referrerPolicy='strict-origin-when-cross-origin';
+      f.src='https://player.twitch.tv/?channel='+encodeURIComponent(login)+'&parent='+encodeURIComponent(location.hostname)+'&muted=true&autoplay=true&controls=false';
+      f.addEventListener('load',()=>setTimeout(()=>{if(pv.frame===f)f.classList.add('sxp-peek-on')},700));
+      const img=media.querySelector(':scope > img');if(img)img.after(f);else media.prepend(f);
+      pv.frame=f;
+    }),650);
+  }),{passive:true});
+  addEventListener('blur',clear);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)clear()});
+}
 
 /* =============== boucle de surveillance (SPA) =============== */
 const tick=safe(function(){if(document.hidden)return;heroAttach();scan();watchViews();countUp()});
