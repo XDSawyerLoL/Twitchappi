@@ -349,7 +349,7 @@ app.use((req, res, next) => {
 // (curseur, transitions entre pages, préchargement). Purement décoratif :
 // en cas d'erreur la page est envoyée telle quelle.
 // =========================================================
-const SWAPP_FX_VERSION='20261209-fx-v2';
+const SWAPP_FX_VERSION='20261209-fx-v3';
 const SWAPP_FX_TAGS='<link rel="stylesheet" href="/assets/swapp-experience.css?v='+SWAPP_FX_VERSION+'">'+
   '<script defer src="/assets/swapp-experience.js?v='+SWAPP_FX_VERSION+'"></script>';
 const SWAPP_FX_SKIP=/^\/(?:api|admin|assets|socket\.io|actus\/studio|actus\/editeur|studio)(?:\/|$)/i;

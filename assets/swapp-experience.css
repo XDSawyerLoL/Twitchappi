@@ -52,6 +52,22 @@ html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
 @keyframes sxp-vt-out{to{opacity:0;transform:scale(.985) translateY(-8px)}}
 @keyframes sxp-vt-in{from{opacity:0;transform:scale(1.012) translateY(16px)}}
 
+
+/* ---------- aperçu du direct au survol ---------- */
+.sxp-peek{position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .4s ease;border-radius:inherit;background:#000}
+.sxp-peek>div{position:absolute;left:50%;top:50%;width:534px;height:300px;transform-origin:center;pointer-events:none}
+.sxp-peek iframe{display:block;width:534px;height:300px;border:0;pointer-events:none}
+.sxp-peek-panel{z-index:-1}
+.sxp-peek-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,18,.2) 0%,rgba(6,10,18,.55) 42%,rgba(6,10,18,.9) 100%)}
+.sxp-peek.sxp-peek-on{opacity:1}
+
+/* ---------- la carte qui devient la page ---------- */
+@media (prefers-reduced-motion:no-preference){
+  :root:active-view-transition .swapp-article-scene{view-transition-name:sxp-media}
+  ::view-transition-group(sxp-media){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+  ::view-transition-old(sxp-media),::view-transition-new(sxp-media){height:100%;object-fit:cover;overflow:clip;animation-duration:.6s}
+}
+
 @media (prefers-reduced-motion:reduce){
   .sxp-hero-canvas,.sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
   .sxp-pre{opacity:1;translate:none}

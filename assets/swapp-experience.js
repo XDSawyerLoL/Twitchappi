@@ -25,7 +25,7 @@ const SAVE=!!(navigator.connection&&navigator.connection.saveData);
 const BOT=!!navigator.webdriver||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent||'');
 let FRAMED=false;try{FRAMED=window.top!==window}catch(_){FRAMED=true}
 const ACTIVE=!(off||RM||SAVE||BOT||FRAMED);
-window.SwappExperience={version:'2',active:ACTIVE,
+window.SwappExperience={version:'3',active:ACTIVE,
   disable(){try{localStorage.setItem('swapp-fx','off')}catch(_){}location.reload()},
   enable(){try{localStorage.removeItem('swapp-fx')}catch(_){}location.reload()}};
 
@@ -378,6 +378,74 @@ const countUp=safe(function(){
     if(k<1)requestAnimationFrame(step);
   })(t0);
 });
+
+/* =============== la carte qui devient la page =============== */
+// Juste avant de quitter la page, l'image de la carte cliquée reçoit un nom de transition ;
+// sur l'article, la grande image porte le même nom (CSS) : le navigateur la fait voler de l'une à l'autre.
+addEventListener('pageswap',safe(e=>{
+  document.querySelectorAll('[data-sxp-vt]').forEach(el=>{el.style.viewTransitionName='';el.removeAttribute('data-sxp-vt')});
+  if(!e.viewTransition||!e.activation||!e.activation.entry)return;
+  const to=new URL(e.activation.entry.url);if(to.origin!==location.origin)return;
+  const link=[...document.querySelectorAll('.scl-story-card a[href]')].find(a=>{try{return new URL(a.href).pathname===to.pathname}catch(_){return false}});
+  const media=link&&link.closest('.scl-story-card').querySelector('.scl-story-media');
+  if(!media)return;
+  const r=media.getBoundingClientRect();if(!r.width||r.bottom<0||r.top>innerHeight)return;
+  media.style.viewTransitionName='sxp-media';media.setAttribute('data-sxp-vt','1');
+}));
+addEventListener('pageshow',e=>{if(e.persisted)document.querySelectorAll('[data-sxp-vt]').forEach(el=>{el.style.viewTransitionName='';el.removeAttribute('data-sxp-vt')})});
+
+/* =============== aperçu du direct au survol =============== */
+if(FINE&&!SAVE){
+  const pv={card:null,timer:0,frame:null};
+  let twitchScript=null;
+  const loadTwitch=()=>{
+    if(window.Twitch&&Twitch.Player)return Promise.resolve();
+    if(twitchScript)return twitchScript;
+    twitchScript=new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://player.twitch.tv/js/embed/v1.js';sc.async=true;
+      sc.onload=ok;sc.onerror=()=>{twitchScript=null;ko()};document.head.appendChild(sc)});
+    return twitchScript;
+  };
+  const clear=()=>{
+    clearTimeout(pv.timer);pv.timer=0;pv.card=null;
+    if(pv.frame){const f=pv.frame;pv.frame=null;f.classList.remove('sxp-peek-on');setTimeout(()=>f.remove(),300)}
+  };
+  document.addEventListener('pointerover',safe(e=>{
+    if(e.pointerType!=='mouse')return;
+    const card=e.target&&e.target.closest?e.target.closest('.scl-card[data-kind="live"]'):null;
+    if(card===pv.card)return;
+    clear();if(!card)return;
+    const a=card.querySelector('a[href^="/live/twitch/"]'),media=card.querySelector('.scl-card-media');
+    if(!a||!media)return;
+    const login=(a.getAttribute('href').split('/')[3]||'').toLowerCase();
+    if(!/^[a-z0-9_]{2,25}$/.test(login))return;
+    pv.card=card;
+    pv.timer=setTimeout(safe(()=>{
+      if(pv.card!==card||!card.isConnected||document.hidden)return;
+      // Le panneau de détails de la carte recouvre l'image au survol : la vidéo joue en fond de ce panneau.
+      const det=card.querySelector('.scl-card-details');
+      const panel=det&&card.matches(':hover')&&getComputedStyle(det).position==='absolute'&&det.getBoundingClientRect().height>40;
+      const host=panel?det:media;
+      const wrap=document.createElement('div');wrap.className='sxp-peek'+(panel?' sxp-peek-panel':'');wrap.setAttribute('aria-hidden','true');
+      // Twitch ne lance la lecture automatique que dans un lecteur d'au moins 400×300 :
+      // le lecteur garde cette taille et il est réduit à l'affichage pour couvrir la zone.
+      const box=document.createElement('div');box.id='sxp-peek-'+Date.now();
+      const r=host.getBoundingClientRect(),k=Math.max(r.width/534,r.height/300);
+      box.style.transform='translate(-50%,-50%) scale('+k.toFixed(4)+')';
+      wrap.appendChild(box);
+      // L'aperçu n'apparaît que lorsque Twitch signale que la vidéo joue : jamais de lecteur figé.
+      loadTwitch().then(safe(()=>{
+        if(pv.frame!==wrap||!window.Twitch||!Twitch.Player)return;
+        const player=new Twitch.Player(box.id,{width:534,height:300,channel:login,parent:[location.hostname],muted:true,autoplay:true,controls:false});
+        player.addEventListener(Twitch.Player.PLAYING,()=>{if(pv.frame===wrap)wrap.classList.add('sxp-peek-on')});
+      })).catch(()=>{});
+      const img=media.querySelector(':scope > img');
+      if(panel)det.prepend(wrap);else if(img)img.after(wrap);else media.prepend(wrap);
+      pv.frame=wrap;
+    }),650);
+  }),{passive:true});
+  addEventListener('blur',clear);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)clear()});
+}
 
 /* =============== boucle de surveillance (SPA) =============== */
 const tick=safe(function(){if(document.hidden)return;heroAttach();scan();watchViews();countUp()});

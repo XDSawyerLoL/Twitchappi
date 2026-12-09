@@ -13,19 +13,26 @@
 const {assertArticle}=require('./article-core');
 const fs=require('node:fs');
 const path=require('node:path');
-function loadEditorialReleases({dataDir=path.join(__dirname,'../../data')}={}){
- const manifest=JSON.parse(fs.readFileSync(path.join(dataDir,'swapp-editorial-releases.json'),'utf8'));
- if(manifest.schema!==1||!Array.isArray(manifest.releases)||manifest.releases.length>250)
-   throw Error('Manifeste editorial SWAPP invalide');
+function loadEditorialReleases({dataDir=path.join(__dirname,'../../data'),strict=true,onWarn=null}={}){
+ // strict (défaut) : la moindre anomalie lève une erreur.
+ // non strict (serveur en production) : l'entrée fautive est ignorée et signalée,
+ // pour qu'un lot mal enregistré ne fasse plus tomber tout le site.
+ const fail=(msg,detail)=>{if(strict)throw Error(msg);(onWarn||(m=>console.error('[SWAPP editorial] '+m)))(msg+(detail?' : '+detail:''))};
+ let manifest;
+ try{manifest=JSON.parse(fs.readFileSync(path.join(dataDir,'swapp-editorial-releases.json'),'utf8'))}
+ catch(error){if(strict)throw error;fail('Manifeste editorial illisible',error.message);return []}
+ if(manifest.schema!==1||!Array.isArray(manifest.releases)||manifest.releases.length>250){
+   fail('Manifeste editorial SWAPP invalide');return [];
+ }
  const articles=[],seen=new Set();
  for(const name of manifest.releases){
-   if(typeof name!=='string'||!/^[a-z0-9][a-z0-9-]*\.json$/.test(name))
-     throw Error('Nom de lot editorial non autorise');
-   const release=JSON.parse(fs.readFileSync(path.join(dataDir,name),'utf8'));
-   if(release.kind!=='swapp-editorial-release'||!Array.isArray(release.articles))
-     throw Error('Lot editorial invalide : '+name);
+   if(typeof name!=='string'||!/^[a-z0-9][a-z0-9-]*\.json$/.test(name)){fail('Nom de lot editorial non autorise',JSON.stringify(name));continue}
+   let release;
+   try{release=JSON.parse(fs.readFileSync(path.join(dataDir,name),'utf8'))}
+   catch(error){if(strict)throw error;fail('Lot editorial illisible',name+' ('+error.message+')');continue}
+   if(release.kind!=='swapp-editorial-release'||!Array.isArray(release.articles)){fail('Lot editorial invalide : '+name);continue}
    for(const article of release.articles){
-     if(!article.slug||seen.has(article.slug))throw Error('Doublon editorial : '+article.slug);
+     if(!article.slug||seen.has(article.slug)){fail('Doublon editorial : '+article.slug);continue}
      seen.add(article.slug);articles.push(article);
    }
  }
