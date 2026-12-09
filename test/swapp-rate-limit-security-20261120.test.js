@@ -13,13 +13,13 @@ test('GHSA-cppf-2hm6-mrvm: express-rate-limit and ip-address patched in npm lock
  assert.equal(rate.integrity,'sha512-wi+v38cx2EqD0JnhE/e74o5tFqKWUOAPFJIgyEiqJ8v2MNpoOAA3kI2hXYOI+YM+HE5yqbdAlVxm2GqOIeYOgA==');
  assert.equal(rate.dependencies['ip-address'],'^10.2.0');
  assert.equal(rate.dependencies.debug,'^4.4.3');
- assert.equal(manifest.overrides['ip-address'],'10.7.3');
+ assert.equal(manifest.overrides['ip-address'],'10.7.4');
  const ips=Object.entries(lock.packages).filter(([path])=>
   path==='node_modules/ip-address'||path.endsWith('/node_modules/ip-address'));
  assert.ok(ips.length>0,'ip-address is required by the rate limiter');
  for(const [name,value] of ips){
-  assert.equal(value.version,'10.7.3',name);
-  assert.equal(value.integrity,'sha512-A1kdq/tSb5QjvKvAMgIoEvDBIgL7qaqVP/jkvSwYYRZ9iEzvPpopxp2wQfu3SuZRHtpHNxMn8Fs0bS+gf5Xmwg==');
+  assert.equal(value.version,'10.7.4',name);
+  assert.equal(value.integrity,'sha512-DWBMKyeM25D70nrIiTkgQth59/G+naKOTep6huF9j+GmeK3DMD60Zvxg5d5qQnz+38AHgou6ean2LECX+lrKDg==');
  }
  assert.equal(lock.packages['node_modules/debug'].version,'4.4.3');
 });
