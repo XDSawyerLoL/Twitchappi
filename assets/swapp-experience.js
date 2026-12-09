@@ -413,13 +413,23 @@ if(FINE&&!SAVE){
     pv.card=card;
     pv.timer=setTimeout(safe(()=>{
       if(pv.card!==card||!card.isConnected||document.hidden)return;
+      // Le panneau de détails de la carte recouvre l'image au survol : la vidéo joue en fond de ce panneau.
+      const det=card.querySelector('.scl-card-details');
+      const panel=det&&card.matches(':hover')&&getComputedStyle(det).position==='absolute'&&det.getBoundingClientRect().height>40;
+      const host=panel?det:media;
+      const wrap=document.createElement('div');wrap.className='sxp-peek'+(panel?' sxp-peek-panel':'');wrap.setAttribute('aria-hidden','true');
       const f=document.createElement('iframe');
-      f.className='sxp-peek';f.title='Aperçu du direct';f.tabIndex=-1;f.setAttribute('aria-hidden','true');
-      f.allow='autoplay';f.referrerPolicy='strict-origin-when-cross-origin';
+      f.title='Aperçu du direct';f.tabIndex=-1;f.allow='autoplay';f.referrerPolicy='strict-origin-when-cross-origin';
+      // Twitch ne lance la lecture automatique que dans un lecteur d'au moins 400×300 :
+      // le lecteur garde cette taille et il est réduit à l'affichage pour couvrir la zone.
+      const r=host.getBoundingClientRect(),k=Math.max(r.width/534,r.height/300);
+      f.style.transform='translate(-50%,-50%) scale('+k.toFixed(4)+')';
       f.src='https://player.twitch.tv/?channel='+encodeURIComponent(login)+'&parent='+encodeURIComponent(location.hostname)+'&muted=true&autoplay=true&controls=false';
-      f.addEventListener('load',()=>setTimeout(()=>{if(pv.frame===f)f.classList.add('sxp-peek-on')},700));
-      const img=media.querySelector(':scope > img');if(img)img.after(f);else media.prepend(f);
-      pv.frame=f;
+      f.addEventListener('load',()=>setTimeout(()=>{if(pv.frame===wrap)wrap.classList.add('sxp-peek-on')},800));
+      wrap.appendChild(f);
+      const img=media.querySelector(':scope > img');
+      if(panel)det.prepend(wrap);else if(img)img.after(wrap);else media.prepend(wrap);
+      pv.frame=wrap;
     }),650);
   }),{passive:true});
   addEventListener('blur',clear);
