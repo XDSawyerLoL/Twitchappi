@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SWAPP — Dream · les jeux, les lives, les créateurs</title>
+<meta name="description" content="Aperçu de la nouvelle présentation de SWAPP : directs en vedette, jeux du moment et laboratoire Quantic Sillage.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#04060c">
+<link rel="stylesheet" href="/assets/dream/dream.css?v=1">
+</head>
+<body>
+<a class="skip" href="#directs">Aller au contenu</a>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="/" aria-label="SWAPP, retour à l'accueil"><span class="brand-dot"></span>SWAPP</a>
+  <nav aria-label="Navigation principale">
+    <a href="#directs">Directs</a>
+    <a href="#jeux">Jeux</a>
+    <a href="#labs">Labs</a>
+    <a class="pill" href="/">Site actuel</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="eyebrow rv"><span class="live-dot"></span><span id="hero-stat">Connexion aux directs…</span></p>
+    <h1 class="rv"><span class="line">Les jeux.</span><span class="line">Les lives.</span><span class="line grad">Les créateurs.</span></h1>
+    <p class="lead rv">Découvre ce qui se joue en ce moment, trouve ton prochain stream et suis l'actu du jeu vidéo, au même endroit.</p>
+    <div class="cta rv">
+      <a class="btn primary" href="#directs">Voir les directs</a>
+      <a class="btn" href="#labs">Le laboratoire</a>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#directs" aria-label="Défiler vers les directs"><span></span></a>
+</section>
+
+<section class="sec" id="directs" aria-labelledby="t-directs">
+  <div class="sec-head rv">
+    <p class="kicker">En direct</p>
+    <h2 id="t-directs">Ce qui se joue maintenant</h2>
+    <p class="sub">Une sélection de streams francophones, actualisée à chaque visite.</p>
+  </div>
+  <div class="cards" id="cards" aria-live="polite"></div>
+</section>
+
+<section class="sec" id="jeux" aria-labelledby="t-jeux">
+  <div class="sec-head rv">
+    <p class="kicker">Tendances</p>
+    <h2 id="t-jeux">Les jeux du moment</h2>
+    <p class="sub">Les catégories les plus suivies en ce moment.</p>
+  </div>
+  <div class="games" id="games"></div>
+</section>
+
+<section class="sec labs" id="labs" aria-labelledby="t-labs">
+  <div class="labs-glow" aria-hidden="true"></div>
+  <div class="sec-head rv">
+    <p class="kicker">Laboratoire</p>
+    <h2 id="t-labs">SWAPP, terrain d'expérimentation de Quantic Sillage</h2>
+    <p class="sub">Ce site sert aussi de banc d'essai à des technologies d'identité et de communication en cours de développement.</p>
+  </div>
+  <div class="lab-grid">
+    <article class="lab rv">
+      <span class="tag">Prototype fonctionnel · non audité</span>
+      <h3>Quantic ID</h3>
+      <p>Une identité liée à des clés, pour se connecter sans mot de passe.</p>
+    </article>
+    <article class="lab rv">
+      <span class="tag">Prototype fonctionnel · non audité</span>
+      <h3>Identity Vault</h3>
+      <p>Un coffre local d'identités éphémères, pensé pour ne rien laisser traîner.</p>
+    </article>
+    <article class="lab rv">
+      <span class="tag">Prototype · en essais</span>
+      <h3>Scattering</h3>
+      <p>Un transport qui fragmente les échanges et les noie dans du trafic de couverture.</p>
+    </article>
+  </div>
+  <p class="fine rv">Ces projets sont des prototypes de recherche : ils n'ont pas fait l'objet d'un audit indépendant et ne sont ni certifiés ni brevetés à ce jour.</p>
+  <p class="rv"><a class="btn" href="https://quanticsillage.com/" rel="noopener">Découvrir Quantic Sillage</a></p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© SWAPP</span>
+  <span><a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a></span>
+</footer>
+
+<script src="/assets/dream/dream.js?v=1" defer></script>
+</body>
+</html>
