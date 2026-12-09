@@ -1659,7 +1659,7 @@ require('./modules/swapp-fair-admin').registerFairAdmin({
 });
 
 const SWAPP_CLEAN_VIEW_PATHS = new Set(['/actus','/decouvrir','/discover','/categories','/compte','/connexion','/settings','/chaine','/channel','/gestionnaire','/manager','/dashboard','/studio','/admin','/reset-password']);
-const SWAPP_RESERVED_ROOT_PATHS = new Set(['index_script.js','favicon.ico','pricing','twitch_auth_start','twitch_auth_callback','twitch_user_status','twitch_logout','firebase_status','followed_streams','get_default_stream','boost_queue','stream_info','cycle_stream','stream_boost','scan_target','critique_ia','start_raid','analyze_schedule','api','assets','explorer','actus','tech','technologies','gaming','ai','robotics','future','live-news','jeux','communaute','bandes-annonces','boutique','reset-password','contact','moderation','mentions-legales','confidentialite','cgu','cookies']);
+const SWAPP_RESERVED_ROOT_PATHS = new Set(['index_script.js','favicon.ico','pricing','dream','twitch_auth_start','twitch_auth_callback','twitch_user_status','twitch_logout','firebase_status','followed_streams','get_default_stream','boost_queue','stream_info','cycle_stream','stream_boost','scan_target','critique_ia','start_raid','analyze_schedule','api','assets','explorer','actus','tech','technologies','gaming','ai','robotics','future','live-news','jeux','communaute','bandes-annonces','boutique','reset-password','contact','moderation','mentions-legales','confidentialite','cgu','cookies']);
 function isSwappCleanChannelSlug(slug){
   const clean = String(slug || '').trim().toLowerCase();
   return /^[a-z0-9_][a-z0-9_-]{1,39}$/.test(clean) && !SWAPP_RESERVED_ROOT_PATHS.has(clean);
@@ -1942,6 +1942,13 @@ app.get(['/tech','/technologies','/gaming','/ai','/robotics','/future','/live-ne
  res.set('Cache-Control','no-store');
  return res.redirect(302,'/actus'+(topic?'?tag='+encodeURIComponent(topic):''));
 });
+app.get('/dream', (req, res) => {
+  const f = path.join(__dirname, 'dream.html');
+  if (!fs.existsSync(f)) return res.status(404).send('Page introuvable.');
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  return res.sendFile(f);
+});
+
 app.get(/^\/([a-zA-Z0-9_][a-zA-Z0-9_-]{1,39})$/, (req, res, next) => {
   const slug = String(req.params[0] || '').toLowerCase();
   if(!isSwappCleanChannelSlug(slug)) return next();
