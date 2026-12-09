@@ -4,17 +4,17 @@ const assert=require('node:assert/strict');
 const lock=require('../package-lock.json');
 const manifest=require('../package.json');
 
-const safeVersion='0.8.0';
-const safeIntegrity='sha512-upjjWCo/1ZysdZ3rMvXXUDk9PmbYne+wSD1t78HAvIvjmR+avda0MsLWhtkn5PW8Ht34EXhhWF6OseWJ8nTGlg==';
+const safeVersion='0.8.3';
+const safeIntegrity='sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==';
 
-test('CVE-2026-54466: all websocket-driver installations are pinned to 0.8.0',()=>{
+test('CVE-2026-54466: all websocket-driver installations are pinned to 0.8.3',()=>{
  assert.equal(manifest.overrides['websocket-driver'],safeVersion);
  const found=Object.entries(lock.packages).filter(([key])=>
   key==='node_modules/websocket-driver'||key.endsWith('/node_modules/websocket-driver'));
  assert.ok(found.length>0,'websocket-driver absent du verrouillage');
  for(const [name,entry] of found){
   assert.equal(entry.version,safeVersion,name);
-  assert.equal(entry.resolved,'https://registry.npmjs.org/websocket-driver/-/websocket-driver-0.8.0.tgz');
+  assert.equal(entry.resolved,'https://registry.npmjs.org/websocket-driver/-/websocket-driver-0.8.3.tgz');
   assert.equal(entry.integrity,safeIntegrity);
  }
  assert.equal(lock.packages['node_modules/faye-websocket'].dependencies['websocket-driver'],'>=0.5.1');

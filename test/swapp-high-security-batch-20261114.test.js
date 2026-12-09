@@ -5,16 +5,16 @@ const lock=require('../package-lock.json');
 const manifest=require('../package.json');
 
 const required=Object.freeze({
- 'node-forge':'1.4.3',
+ 'node-forge':'1.4.4',
  'body-parser':'1.20.9',
- '@fastify/busboy':'3.2.2',
+ '@fastify/busboy':'3.2.7',
  '@grpc/grpc-js':'1.14.5',
- 'engine.io':'6.6.10',
- 'nodemailer':'10.4.1',
+ 'engine.io':'6.6.13',
+ 'nodemailer':'10.6.5',
  'socket.io-parser':'4.2.7',
- 'protobufjs':'7.6.5',
- 'form-data':'2.5.6',
- 'ws':'8.21.0',
+ 'protobufjs':'7.6.6',
+ 'form-data':'2.5.7',
+ 'ws':'8.23.1',
  'uuid':'11.1.1'
 });
 const present=name=>Object.entries(lock.packages)
@@ -22,7 +22,7 @@ const present=name=>Object.entries(lock.packages)
 
 test('all 11 vulnerable npm packages and nested copies are patched',()=>{
  assert.equal(manifest.dependencies['body-parser'],'1.20.9');
- assert.equal(manifest.dependencies.nodemailer,'10.4.1');
+ assert.equal(manifest.dependencies.nodemailer,'10.6.5');
  assert.equal(manifest.overrides['body-parser'],'$body-parser');
  for(const [name,version] of Object.entries(required)){
   const matches=present(name);
@@ -38,12 +38,12 @@ test('all 11 vulnerable npm packages and nested copies are patched',()=>{
   assert.equal(manifest.overrides[name],version,'forced dependency: '+name);
  }
  assert.equal(manifest.overrides['proxy-addr'],'2.0.8');
- assert.equal(manifest.overrides['websocket-driver'],'0.8.0');
+ assert.equal(manifest.overrides['websocket-driver'],'0.8.3');
 });
 
 test('patched subdependency ranges remain coherent for Express, body-parser and protobufjs',()=>{
  assert.equal(lock.packages[''].dependencies['body-parser'],'1.20.9');
- assert.equal(lock.packages[''].dependencies.nodemailer,'10.4.1');
+ assert.equal(lock.packages[''].dependencies.nodemailer,'10.6.5');
  assert.equal(lock.packages['node_modules/express'].dependencies['body-parser'],'~1.20.3');
  assert.equal(lock.packages['node_modules/express/node_modules/qs'].version,'6.16.1');
  assert.equal(lock.packages['node_modules/body-parser'].dependencies.qs,'~6.16.0');
@@ -52,7 +52,7 @@ test('patched subdependency ranges remain coherent for Express, body-parser and 
  assert.equal(lock.packages['node_modules/hasown'].version,'2.0.4');
  assert.equal(lock.packages['node_modules/@protobufjs/fetch'].dependencies['@protobufjs/inquire'],'^1.1.0');
  assert.equal(lock.packages['node_modules/@protobufjs/inquire'].version,'1.1.2');
- assert.equal(lock.packages['node_modules/engine.io'].dependencies.ws,'~8.21.0');
+ assert.equal(lock.packages['node_modules/engine.io'].dependencies.ws,'^8.23.0');
 });
 
 test('patched packages load in a real Node runtime', {
