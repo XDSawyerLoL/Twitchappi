@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-08T23:25:27Z",
+  "updatedAt": "2026-12-09T23:29:00Z",
   "items": [
+    {
+      "id": "surviving-mars-machine-utopia-20261209",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Surviving Mars: Relaunched — Machine Utopia et la mise à jour 1.2.0 sont disponibles",
+      "fact": "Paradox confirme la disponibilité de l’extension Machine Utopia le 9 décembre 2026 sur PC, PS5 et Xbox Series X|S. Elle ajoute des robots, du Compute, des mines, des réseaux ferroviaires et des colonies sur astéroïdes ; la mise à jour 1.2.0 est gratuite pour tous les joueurs.",
+      "impact": "L’extension introduit une chaîne d’automatisation dépendante du Compute et de nouvelles contraintes de transport et d’exploitation minière ; le patch gratuit modifie aussi les systèmes généraux de gestion.",
+      "caveat": "Le prix dépend de la boutique et de la région ; aucun tarif n’est affirmé ici. Les bénéfices d’équilibrage restent à évaluer en jeu. La publication SWAPP doit encore être confirmée en production.",
+      "sourceName": "Paradox Interactive — page officielle et annonce Steam de Surviving Mars",
+      "sourceUrl": "https://www.paradoxinteractive.com/games/surviving-mars-relaunched/add-ons/surviving-mars-relaunched-machine-utopia",
+      "sourceDate": "2026-12-09",
+      "reviewedAt": "2026-12-10T00:29:00+01:00",
+      "imageUrl": "https://i.ytimg.com/vi/mZeqZcKA-A8/maxresdefault.jpg",
+      "imageCredit": "PlayStation / Paradox Interactive — miniature de la bande-annonce officielle Machine Utopia",
+      "articleSlug": "surviving-mars-machine-utopia-robots-trains-update-12-decembre-2026"
+    },
     {
       "id": "helldivers-2-wings-of-annihilation-20261208",
       "topics": [
