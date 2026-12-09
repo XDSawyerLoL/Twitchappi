@@ -16,7 +16,7 @@ const required=Object.freeze({
  'form-data':'2.5.7',
  'ws':'8.23.0',
  'uuid':'11.1.1',
- 'mysql2':'3.26.1',
+ 'mysql2':'3.26.4',
  'sql-escaper':'1.10.0'
 });
 const present=name=>Object.entries(lock.packages)
@@ -25,7 +25,7 @@ const present=name=>Object.entries(lock.packages)
 test('all 13 vulnerable npm packages and nested copies are patched',()=>{
  assert.equal(manifest.dependencies['body-parser'],'1.20.9');
  assert.equal(manifest.dependencies.nodemailer,'10.6.5');
- assert.equal(manifest.dependencies.mysql2,'3.26.1');
+ assert.equal(manifest.dependencies.mysql2,'3.26.4');
  assert.equal(manifest.overrides['body-parser'],'$body-parser');
  for(const [name,version] of Object.entries(required)){
   const matches=present(name);
@@ -47,7 +47,7 @@ test('all 13 vulnerable npm packages and nested copies are patched',()=>{
 test('patched subdependency ranges remain coherent for Express, body-parser and protobufjs',()=>{
  assert.equal(lock.packages[''].dependencies['body-parser'],'1.20.9');
  assert.equal(lock.packages[''].dependencies.nodemailer,'10.6.5');
- assert.equal(lock.packages[''].dependencies.mysql2,'3.26.1');
+ assert.equal(lock.packages[''].dependencies.mysql2,'3.26.4');
  assert.equal(lock.packages['node_modules/express'].dependencies['body-parser'],'~1.20.3');
  assert.equal(lock.packages['node_modules/express/node_modules/qs'].version,'6.16.1');
  assert.equal(lock.packages['node_modules/body-parser'].dependencies.qs,'~6.16.0');
