@@ -1,19 +1,59 @@
-/* SWAPP Experience — couche d'effets visuels posée sur l'accueil existant.
+/* SWAPP Experience v2 — couche d'effets posée sur le site existant.
  * N'altère pas la mise en page : tout est décoratif, désactivable (?fx=0),
  * et coupé si l'utilisateur préfère réduire les animations. */
+
+/* ---------- hero : sillage ---------- */
 .sxp-hero-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.95;transition:opacity .6s ease}
 .sxp-hero-canvas.sxp-dim{opacity:.28}
-.sxp-fx-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
-.sxp-glow{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;mix-blend-mode:screen;background:radial-gradient(circle,rgba(34,211,238,.10),rgba(34,211,238,0) 62%);transition:opacity .5s;will-change:transform}
-.sxp-glow.sxp-on{opacity:1}
 
+/* ---------- canvas plein écran (traînée, étincelles, éclats) ---------- */
+.sxp-fx-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
+
+/* ---------- curseur ---------- */
+html.sxp-cursor,html.sxp-cursor *{cursor:none!important}
+html.sxp-cursor input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),
+html.sxp-cursor textarea,html.sxp-cursor [contenteditable=""],html.sxp-cursor [contenteditable="true"]{cursor:text!important}
+html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
+.sxp-dot,.sxp-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483001;will-change:transform;opacity:0;transition:opacity .25s}
+.sxp-dot{width:8px;height:8px;border-radius:50%;background:#e9fbff;box-shadow:0 0 0 2px rgba(34,211,238,.55),0 0 14px 3px rgba(34,211,238,.55)}
+.sxp-ring{display:flex;align-items:center;justify-content:center;box-sizing:border-box;border:1.5px solid rgba(34,211,238,.7);border-radius:999px;background:rgba(34,211,238,0);transition:opacity .25s,background-color .25s,border-color .25s}
+.sxp-ring span{font:700 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#eafcff;opacity:0;transition:opacity .2s;white-space:nowrap}
+.sxp-cur-on .sxp-dot,.sxp-cur-on .sxp-ring{opacity:1}
+.sxp-s-link .sxp-ring{background:rgba(34,211,238,.13);border-color:rgba(34,211,238,.95)}
+.sxp-s-link .sxp-dot{opacity:0}
+.sxp-s-card .sxp-ring{background:rgba(3,10,20,.62);border-color:rgba(34,211,238,.95)}
+.sxp-s-card .sxp-ring span{opacity:1}
+.sxp-s-card .sxp-dot{opacity:0}
+.sxp-s-mag .sxp-ring{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.9)}
+.sxp-s-mag .sxp-dot{opacity:0}
+.sxp-s-text .sxp-ring,.sxp-s-text .sxp-dot,.sxp-s-frame .sxp-ring,.sxp-s-frame .sxp-dot{opacity:0!important}
+
+/* ---------- cartes 3D ---------- */
 .sxp-tilting{transition-duration:.12s!important;will-change:transform}
 .sxp-glare::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;background:radial-gradient(260px circle at var(--sxp-gx,50%) var(--sxp-gy,0%),rgba(255,255,255,.17),rgba(34,211,238,.06) 38%,transparent 64%);opacity:0;transition:opacity .25s}
 .sxp-glare.sxp-tilting::after{opacity:1}
 
+/* ---------- apparitions, changement de module, changement de vue ---------- */
 .sxp-pre{opacity:0;translate:0 34px}
 .sxp-in{opacity:1;translate:0 0;transition:opacity .9s cubic-bezier(.2,.8,.2,1),translate .9s cubic-bezier(.2,.8,.2,1)}
-.sxp-in .sxp-card-in{animation:sxp-card-in .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--sxp-i,0) * 55ms)}
+.sxp-in .sxp-card-in,.sxp-swap .sxp-card-in{animation:sxp-card-in .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--sxp-i,0) * 50ms)}
+.sxp-swap{animation:sxp-swap .55s cubic-bezier(.2,.8,.2,1) both}
+.sxp-view-in{animation:sxp-view-in .6s cubic-bezier(.2,.8,.2,1) both}
 @keyframes sxp-card-in{from{opacity:0;translate:0 26px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+@keyframes sxp-swap{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+@keyframes sxp-view-in{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
 
-@media (prefers-reduced-motion:reduce){.sxp-hero-canvas,.sxp-fx-canvas,.sxp-glow{display:none}.sxp-pre{opacity:1;translate:none}.sxp-in .sxp-card-in{animation:none}}
+/* ---------- transitions entre pages (navigateurs compatibles) ---------- */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root){animation:sxp-vt-out .28s cubic-bezier(.4,0,1,1) both}
+  ::view-transition-new(root){animation:sxp-vt-in .5s cubic-bezier(.2,.8,.2,1) both}
+}
+@keyframes sxp-vt-out{to{opacity:0;transform:scale(.985) translateY(-8px)}}
+@keyframes sxp-vt-in{from{opacity:0;transform:scale(1.012) translateY(16px)}}
+
+@media (prefers-reduced-motion:reduce){
+  .sxp-hero-canvas,.sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
+  .sxp-pre{opacity:1;translate:none}
+  .sxp-in .sxp-card-in,.sxp-swap,.sxp-swap .sxp-card-in,.sxp-view-in{animation:none}
+}
