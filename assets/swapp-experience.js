@@ -397,6 +397,14 @@ addEventListener('pageshow',e=>{if(e.persisted)document.querySelectorAll('[data-
 /* =============== aperçu du direct au survol =============== */
 if(FINE&&!SAVE){
   const pv={card:null,timer:0,frame:null};
+  let twitchScript=null;
+  const loadTwitch=()=>{
+    if(window.Twitch&&Twitch.Player)return Promise.resolve();
+    if(twitchScript)return twitchScript;
+    twitchScript=new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://player.twitch.tv/js/embed/v1.js';sc.async=true;
+      sc.onload=ok;sc.onerror=()=>{twitchScript=null;ko()};document.head.appendChild(sc)});
+    return twitchScript;
+  };
   const clear=()=>{
     clearTimeout(pv.timer);pv.timer=0;pv.card=null;
     if(pv.frame){const f=pv.frame;pv.frame=null;f.classList.remove('sxp-peek-on');setTimeout(()=>f.remove(),300)}
@@ -418,15 +426,18 @@ if(FINE&&!SAVE){
       const panel=det&&card.matches(':hover')&&getComputedStyle(det).position==='absolute'&&det.getBoundingClientRect().height>40;
       const host=panel?det:media;
       const wrap=document.createElement('div');wrap.className='sxp-peek'+(panel?' sxp-peek-panel':'');wrap.setAttribute('aria-hidden','true');
-      const f=document.createElement('iframe');
-      f.title='Aperçu du direct';f.tabIndex=-1;f.allow='autoplay';f.referrerPolicy='strict-origin-when-cross-origin';
       // Twitch ne lance la lecture automatique que dans un lecteur d'au moins 400×300 :
       // le lecteur garde cette taille et il est réduit à l'affichage pour couvrir la zone.
+      const box=document.createElement('div');box.id='sxp-peek-'+Date.now();
       const r=host.getBoundingClientRect(),k=Math.max(r.width/534,r.height/300);
-      f.style.transform='translate(-50%,-50%) scale('+k.toFixed(4)+')';
-      f.src='https://player.twitch.tv/?channel='+encodeURIComponent(login)+'&parent='+encodeURIComponent(location.hostname)+'&muted=true&autoplay=true&controls=false';
-      f.addEventListener('load',()=>setTimeout(()=>{if(pv.frame===wrap)wrap.classList.add('sxp-peek-on')},800));
-      wrap.appendChild(f);
+      box.style.transform='translate(-50%,-50%) scale('+k.toFixed(4)+')';
+      wrap.appendChild(box);
+      // L'aperçu n'apparaît que lorsque Twitch signale que la vidéo joue : jamais de lecteur figé.
+      loadTwitch().then(safe(()=>{
+        if(pv.frame!==wrap||!window.Twitch||!Twitch.Player)return;
+        const player=new Twitch.Player(box.id,{width:534,height:300,channel:login,parent:[location.hostname],muted:true,autoplay:true,controls:false});
+        player.addEventListener(Twitch.Player.PLAYING,()=>{if(pv.frame===wrap)wrap.classList.add('sxp-peek-on')});
+      })).catch(()=>{});
       const img=media.querySelector(':scope > img');
       if(panel)det.prepend(wrap);else if(img)img.after(wrap);else media.prepend(wrap);
       pv.frame=wrap;
