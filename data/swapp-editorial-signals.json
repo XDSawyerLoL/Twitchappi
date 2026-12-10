@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-10T05:26:31Z",
+  "updatedAt": "2026-12-10T17:26:30Z",
   "items": [
+    {
+      "id": "torii-beyond-gates-early-access-20261210",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Torii: Beyond the Gates ouvre son accès anticipé sur PC et Mac",
+      "fact": "Oh Baby Games a publié Torii: Beyond the Gates en accès anticipé sur Steam le 9 décembre 2026. La fiche officielle confirme Windows et macOS, une aventure 2D dessinée à la main et une première partie comprenant quatre portes et environ dix heures de jeu.",
+      "impact": "Le public peut découvrir le premier arc dès maintenant et contribuer aux ajustements du combat, de la difficulté des boss et du rythme avant la version complète.",
+      "caveat": "Le jeu est en accès anticipé et reste incomplet. Le studio prévoit encore la suite de l'histoire, des zones, des épreuves et des quêtes ; la durée et le contenu annoncés peuvent évoluer.",
+      "sourceName": "Oh Baby Games — fiche Steam officielle",
+      "sourceUrl": "https://store.steampowered.com/app/3933180/",
+      "sourceDate": "2026-12-09",
+      "reviewedAt": "2026-12-10T18:26:30+01:00",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933180/72b1e228a2dc09154a5b564b309df25e03c5e718/header.jpg?t=1796886017",
+      "imageCredit": "Oh Baby Games / Steam — visuel officiel de la fiche Torii: Beyond the Gates"
+    },
     {
       "id": "salt-and-sacrilege-annonce-20261209",
       "topics": [
