@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-09T23:29:00Z",
+  "updatedAt": "2026-12-10T05:26:31Z",
   "items": [
+    {
+      "id": "salt-and-sacrilege-annonce-20261209",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Salt and Sacrilege : Ska Studios annonce le troisième épisode de sa série Soulslike",
+      "fact": "James Silva, fondateur de Ska Studios, présente le 9 décembre Salt and Sacrilege. Le studio confirme un monde 2D interconnecté, des combats centrés sur la parade, quatre écoles de magie, des Cleansing Waters peuplées de spectres et une coopération en ligne. La publication PlayStation.Blog annonce une sortie en 2027 sur PS5.",
+      "impact": "Le projet revient à l'exploration et aux sanctuaires de Salt and Sanctuary, tout en conservant la coopération et en approfondissant les possibilités de builds.",
+      "caveat": "La source primaire consultée confirme la PS5 et l'année 2027, mais pas de date précise, de prix ni de disponibilité régionale. Les autres plateformes évoquées par des sources secondaires ne sont pas reprises comme faits confirmés.",
+      "sourceName": "James Silva / Ska Studios — PlayStation.Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+      "sourceDate": "2026-12-09",
+      "reviewedAt": "2026-12-10T06:26:31+01:00",
+      "imageUrl": "https://i.ytimg.com/vi/X6zgpHNkKrI/maxresdefault.jpg",
+      "imageCredit": "PlayStation / Ska Studios — miniature de la bande-annonce officielle d'annonce"
+    },
     {
       "id": "surviving-mars-machine-utopia-20261209",
       "topics": [
