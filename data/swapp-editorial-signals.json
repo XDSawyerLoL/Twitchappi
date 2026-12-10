@@ -1438,5 +1438,26 @@
       "imageUrl": "https://lh3.googleusercontent.com/mKq26Yz8rlcAthtTHS2GaID7LuUM9a4zM16VHUszY-zyKly80QRUt5nn6V4jQN8_bJ4_UMesp1D_88ethzTEJPoo6NUPyhO76QZ7zNJM5KzfPE5GKjM=w1440-h810-n-nu",
       "imageCredit": "Google DeepMind · Genie 4"
     }
+  ],
+  "signals": [
+    {
+      "id": "nvidia-omniverse-frontier-agents-simulation-20261210",
+      "topics": [
+        "ROBOTICS",
+        "AI",
+        "FUTURE"
+      ],
+      "title": "NVIDIA montre comment des agents IA construisent et testent des simulations physiques",
+      "fact": "Dans un article publié le 10 décembre, NVIDIA présente plusieurs projets où des agents IA pilotent des bibliothèques Omniverse pour assembler des scènes 3D, configurer des simulations physiques et itérer après inspection des résultats. Les exemples incluent un bras robotisé simulant un manège, des opérations industrielles et des tâches de manipulation.",
+      "impact": "Ces démonstrations illustrent un usage concret des agents IA comme assistants d’ingénierie : ils peuvent accélérer la préparation de jumeaux numériques et les essais virtuels avant une expérimentation physique.",
+      "caveat": "Il s’agit d’études de cas et de prototypes rapportés par NVIDIA et ses partenaires, pas d’une validation indépendante ni d’une preuve que les simulations reproduisent parfaitement le réel. Certaines expériences utilisent aussi des modèles et services tiers.",
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "sourceDate": "2026-12-10",
+      "reviewedAt": "2026-12-11T00:26:29+01:00",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-1680x945.png",
+      "imageCredit": "NVIDIA · Omniverse et agents IA",
+      "articleSlug": null
+    }
   ]
 }
