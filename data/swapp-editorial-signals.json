@@ -5,6 +5,22 @@
   "updatedAt": "2026-12-10T17:26:30Z",
   "items": [
     {
+      "id": "007-first-light-you-only-live-once-update-20261210",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "007 First Light : la mise à jour gratuite 1.4.0 ajoute deux modes à haut risque",
+      "fact": "IO Interactive publie le 10 décembre la mise à jour 1.4.0 et le DLC gratuit You Only Live Once. Elle ajoute Double or Die, un mode TacSim roguelite à arènes successives, une campagne où Bond ne dispose que d'une vie, les lunettes G2, des options d'interface et plus de 180 correctifs annoncés.",
+      "impact": "La mise à jour apporte deux façons de rejouer après la campagne : des runs modulaires avec améliorations à choisir et une progression à mort définitive. Les lunettes G2 ajoutent aussi une lecture tactique des déplacements et points faibles ennemis.",
+      "caveat": "Les notes officielles signalent encore des limites à l'option de masquage du HUD. Les lunettes G2 sont limitées à une minute d'activation ; certaines fonctions linguistiques sur PS5 doivent arriver via un correctif ultérieur. La page ne fournit pas de prix ni de détail exhaustif de disponibilité régionale.",
+      "sourceName": "IO Interactive — notes officielles de mise à jour 1.4.0",
+      "sourceUrl": "https://ioi.dk/007firstlightgame/patch-notes/2026/1-4-0-game-update",
+      "sourceDate": "2026-12-10",
+      "reviewedAt": "2026-12-10T18:26:30+01:00",
+      "imageUrl": "https://cms.ioi.dk/media/q1hkjzex/you-only-live-once_16x9.png?hmac=7caaf8a367210cd1f397581ebf546c76c894e4781a8df3a629d85bf35726517b&quality=78",
+      "imageCredit": "IO Interactive — visuel officiel du DLC You Only Live Once"
+    },
+    {
       "id": "torii-beyond-gates-early-access-20261210",
       "topics": [
         "GAMING"
