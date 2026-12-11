@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-11T18:26:30+01:00",
+  "updatedAt": "2026-12-12T00:26:29+01:00",
   "items": [
     {
       "id": "google-deepmind-canos-grid-congestion-20261211",
@@ -33,9 +33,10 @@
       "sourceName": "Nintendo of America",
       "sourceUrl": "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/",
       "sourceDate": "2026-12-11",
-      "reviewedAt": "2026-12-11T12:26:30+01:00",
+      "reviewedAt": "2026-12-12T00:26:29+01:00",
       "imageUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/c_fill%2Cw_813/dpr_2.0/ncom/en_US/articles/2026/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/NS2_TheDuskbloods_KeyArt_1920x1080",
-      "imageCredit": "Nintendo — visuel officiel The Duskbloods"
+      "imageCredit": "Nintendo — visuel officiel The Duskbloods",
+      "articleSlug": "the-duskbloods-date-sortie-18-mars-2027-prix-editions-switch-2"
     },
     {
       "id": "tales-of-the-abyss-reprise-remake-annonce-20261211",
