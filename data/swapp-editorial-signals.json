@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-11T12:26:30+01:00",
+  "updatedAt": "2026-12-11T18:26:30+01:00",
   "items": [
+    {
+      "id": "google-deepmind-canos-grid-congestion-20261211",
+      "topics": [
+        "AI",
+        "FUTURE"
+      ],
+      "title": "Google DeepMind présente deux modèles pour désengorger les réseaux électriques",
+      "fact": "Dans un article daté du 11 décembre 2026, l'équipe Energy Grids de Google DeepMind présente CANOS-PST et CANOS-Switch. Sur des réseaux synthétiques inspirés de réseaux américains réalistes, le laboratoire rapporte une baisse des surcharges de lignes de 31 % pour CANOS-PST et de 21 % pour CANOS-Switch, avec des temps de calcul de l'ordre de la milliseconde.",
+      "impact": "Ces modèles pourraient aider les opérateurs à tester rapidement des réglages de transformateurs déphaseurs et de commutateurs de sous-stations afin de mieux utiliser la capacité déjà disponible, plutôt que de réduire ou déplacer la production électrique.",
+      "caveat": "Les résultats sont issus de simulations et de jeux de données synthétiques, pas d'un déploiement en salle de contrôle. DeepMind précise qu'une validation hors ligne par des experts et des comparaisons avec l'exploitation réelle restent nécessaires. Aucun gain financier garanti n'est démontré.",
+      "sourceName": "Google DeepMind — Energy Grids Team",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceDate": "2026-12-11",
+      "reviewedAt": "2026-12-11T18:26:30+01:00",
+      "imageUrl": "https://lh3.googleusercontent.com/CHLC8yR-xbZltAPgfN4vFMsBzOwhgN9xJHOLP1Qp2J3m1HENLmUnCAmNVNfXqb8nMMJCkBn4550CpCpzGrKRa3m9FOBsMIdIMTvw4jjNkTMpZce2BA=w1440-h810-n-nu",
+      "imageCredit": "Google DeepMind — illustration officielle CANOS-PST et CANOS-Switch"
+    },
     {
       "id": "the-duskbloods-date-sortie-prix-editions-switch2-20261211",
       "topics": [
