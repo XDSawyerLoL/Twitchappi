@@ -5,6 +5,22 @@
   "updatedAt": "2026-12-11T06:26:30+01:00",
   "items": [
     {
+      "id": "google-gemini-transcribe-live-1-transcribe-1-20261210",
+      "topics": [
+        "AI"
+      ],
+      "title": "Google lance deux modèles Gemini dédiés à la transcription audio",
+      "fact": "Google annonce Gemini Transcribe Live 1 pour la transcription en temps réel dans 88 langues, et Gemini Transcribe 1 pour les enregistrements pouvant atteindre huit heures, avec horodatage au niveau des mots et séparation de plusieurs intervenants.",
+      "impact": "Les équipes qui construisent des agents vocaux, des outils de compte rendu ou des systèmes de sous-titrage disposent de modèles ciblés pour les conversations bruitées et les longs enregistrements.",
+      "caveat": "Les performances citées proviennent de benchmarks présentés par Google ; la qualité réelle dépendra des accents, du bruit, des langues et des conditions d’usage. La disponibilité annoncée concerne Google AI Studio et l’API Gemini.",
+      "sourceName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceDate": "2026-12-10",
+      "reviewedAt": "2026-12-11T06:26:30+01:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-he.width-200.format-webp.webp",
+      "imageCredit": "Google — visuel officiel Gemini Transcribe 1"
+    },
+    {
       "id": "armored-core-prisoners-vigil-annonce-coop-crossplay-20261211",
       "topics": [
         "GAMING"
