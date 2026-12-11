@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-11T00:26:29+01:00",
+  "updatedAt": "2026-12-11T06:26:30+01:00",
   "items": [
+    {
+      "id": "armored-core-prisoners-vigil-annonce-coop-crossplay-20261211",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Armored Core: Prisoner’s Vigil introduit la coopération cross-play",
+      "fact": "Bandai Namco et FromSoftware annoncent un nouvel épisode pour 2027 sur PS5, Xbox Series X|S et PC via Steam. Le communiqué confirme une coopération en ligne avec cross-play et le partage des configurations de mechas.",
+      "impact": "La préparation des machines pourra devenir collective : les joueurs pourront recruter des équipiers pour les missions et s’inspirer de configurations partagées.",
+      "caveat": "La date exacte, le prix, le nombre de joueurs et les modalités détaillées du mode coopératif ne sont pas encore annoncés.",
+      "sourceName": "Bandai Namco Entertainment Europe",
+      "sourceUrl": "https://en.bandainamcoent.eu/armored-core/news/players-fight-together-or-alone-armored-core-prisoners-vigil-new-entry-the",
+      "sourceDate": "2026-12-11",
+      "reviewedAt": "2026-12-11T06:26:30+01:00",
+      "articleSlug": "armored-core-prisoners-vigil-coop-crossplay-sortie-2027",
+      "imageUrl": "https://p325k7wa.twic.pics/high/armored-core/armored-core-prisoners-vigil/news/ACPV-announcement/ACPV-thumbnail-announcement.jpg?twic=v1%2Fcover%3D3840%2Fstep%3D10%2Fquality%3D80%2Foutput%3Dpreview",
+      "imageCredit": "Bandai Namco Entertainment Europe / FromSoftware — visuel officiel Armored Core: Prisoner’s Vigil"
+    },
     {
       "id": "nvidia-omniverse-frontier-agents-simulation-20261210",
       "topics": [
