@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-11T06:26:30+01:00",
+  "updatedAt": "2026-12-11T12:26:30+01:00",
   "items": [
+    {
+      "id": "tales-of-the-abyss-reprise-remake-annonce-20261211",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Tales of the Abyss Reprise : le RPG de 2005 revient en 2027",
+      "fact": "Bandai Namco annonce une réinterprétation de Tales of the Abyss, développée avec TOSE, pour 2027 sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC via Steam. L'éditeur confirme une direction cel-shading retravaillée, une exploration plus libre et un système de combat en temps réel repensé.",
+      "impact": "Le retour ne se limite pas à une mise à niveau graphique : la refonte des combats et des déplacements pourrait modifier sensiblement le rythme du JRPG original.",
+      "caveat": "Aucune date précise, aucun prix et aucun détail exhaustif sur les changements de scénario ne sont annoncés. Les promesses de fluidité et de profondeur restent à évaluer sur une séquence de jeu prolongée.",
+      "sourceName": "Bandai Namco Entertainment America",
+      "sourceUrl": "https://www.bandainamcoent.com/news/tales-of-the-abyss-reprise-coming-in-2027",
+      "sourceDate": "2026-12-11",
+      "reviewedAt": "2026-12-11T12:26:30+01:00",
+      "articleSlug": "tales-of-the-abyss-reprise-remake-combat-2027",
+      "imageUrl": "https://us-east-1-bandai.graphassets.com/AXzioIclSWilEjFtsMJPwz/cmxezz1xn19eh07k5sfy4o7qj",
+      "imageCredit": "Bandai Namco Entertainment — visuel officiel Tales of the Abyss Reprise"
+    },
     {
       "id": "google-gemini-transcribe-live-1-transcribe-1-20261210",
       "topics": [
