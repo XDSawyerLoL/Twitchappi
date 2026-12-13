@@ -74,7 +74,7 @@ function buildEditorialRadar({trends, articles = [], catalogueStatus = 'availabl
     if (opportunities.length >= MAX_RESULTS) break;
   }
   return {
-    state: 'ready', actionable: opportunities.length > 0,
+    state: 'ready', actionable: catalogueStatus === 'available' && opportunities.length > 0,
     basis: 'twitch-fr-first100-two-samples-editorial-ideas-only',
     sampledAt: trends.sampledAt, previousSampledAt: trends.previousSampledAt,
     coverage: trends.coverage, catalogueStatus,
