@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-13T12:26:30+01:00",
+  "updatedAt": "2026-12-14T00:26:29+01:00",
   "items": [
     {
       "id": "path-of-exile-2-full-release-20261213",
@@ -34,7 +34,7 @@
       "sourceName": "Google DeepMind — Energy Grids Team",
       "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "sourceDate": "2026-12-11",
-      "reviewedAt": "2026-12-11T18:26:30+01:00",
+      "reviewedAt": "2026-12-14T00:26:29+01:00",
       "imageUrl": "https://lh3.googleusercontent.com/CHLC8yR-xbZltAPgfN4vFMsBzOwhgN9xJHOLP1Qp2J3m1HENLmUnCAmNVNfXqb8nMMJCkBn4550CpCpzGrKRa3m9FOBsMIdIMTvw4jjNkTMpZce2BA=w1440-h810-n-nu",
       "imageCredit": "Google DeepMind — illustration officielle CANOS-PST et CANOS-Switch"
     },
