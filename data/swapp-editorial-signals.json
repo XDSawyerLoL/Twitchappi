@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-12T00:26:29+01:00",
+  "updatedAt": "2026-12-13T12:26:30+01:00",
   "items": [
+    {
+      "id": "path-of-exile-2-full-release-20261213",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Path of Exile 2 est officiellement disponible en version 1.0",
+      "fact": "Grinding Gear Games confirme dans une annonce Steam publiée le 13 décembre 2026 que Path of Exile 2 est désormais en sortie complète. La version 1.0 conclut la campagne, ajoute deux classes jouables et quatre ascendances, et lance la ligue Conquerors of Wraeclast.",
+      "impact": "Les joueurs peuvent découvrir la campagne complète et commencer le nouveau cycle de ligue sans acheter le jeu de base sur Steam, où il est classé Free to Play.",
+      "caveat": "La fiche Steam vérifiée référence Windows et macOS. Les prix des packs de soutien sont des achats optionnels ; aucune disponibilité ou tarification d'autres boutiques/plateformes n'est extrapolée.",
+      "sourceName": "Grinding Gear Games — annonce officielle Steam",
+      "sourceUrl": "https://store.steampowered.com/news/app/2694490/view/561424071056688651",
+      "sourceDate": "2026-12-13",
+      "reviewedAt": "2026-12-13T12:26:30+01:00",
+      "imageUrl": "https://clan.akamai.steamstatic.com/images/44770983/e019bf05f9e4c8d940939c61a3c1d2a102b9219e.jpg",
+      "imageCredit": "Grinding Gear Games — image principale officielle de l'annonce de sortie 1.0 sur Steam",
+      "articleSlug": "path-of-exile-2-version-1-0-sortie-complete-conquerors-wraeclast-2026"
+    },
     {
       "id": "google-deepmind-canos-grid-congestion-20261211",
       "topics": [
