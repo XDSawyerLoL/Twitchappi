@@ -6,6 +6,66 @@
   "publicationPolicy": "INACTIF: ce fichier n'est PAS dans data/swapp-editorial-releases.json. Vérifier les sources, vidéo officielle intégrable, image, droits, absence de doublons Studio, déploiement Hostinger et rendu réel avant de publier. Ne pas inférer une publication du seul commit.",
   "articles": [
     {
+      "slug": "silver-palace-lancement-mondial-plateformes-serveurs-crossplay-decembre-2026",
+      "title": "Silver Palace : le lancement mondial est fixé au 14 décembre, avec progression cross-plateforme",
+      "summary": "Elementa a fixé l’ouverture mondiale de son RPG d’enquête au 14 décembre sur PC, PS5, iOS et Android. L’éditeur détaille quatre serveurs, dont l’Europe, et la synchronisation de progression entre plateformes sur un même serveur.",
+      "body": "Le calendrier officiel de **Silver Palace** arrive à son échéance : Elementa avait fixé le lancement mondial au 14 décembre 2026 à 11 h (UTC+8), soit 4 h du matin en France métropolitaine. Le jeu est annoncé sur PC, PlayStation 5, iOS et Android. À l’heure de ce contrôle, la date et l’horaire prévus sont confirmés par l’éditeur, mais nous n’avons pas obtenu de confirmation indépendante de l’ouverture effective des serveurs. Cette distinction empêche de présenter la disponibilité comme vérifiée.\n\n## Quatre plateformes, quatre zones de serveurs\n\nLa FAQ officielle en français précise que le lancement doit couvrir PC, iOS, Android et PS5. Elle annonce quatre environnements régionaux : Amérique, Asie, Europe et HK, MO, TW. Les données de progression ne sont pas partagées entre ces serveurs. Le choix de la région est donc une décision importante au moment de créer son personnage.\n\nElementa confirme en revanche la synchronisation entre plateformes à l’intérieur d’un même serveur. Un joueur peut commencer sur PC ou mobile puis poursuivre sur PS5 avec le même personnage, à condition de lier correctement son compte Elementa et de sélectionner le même serveur. La FAQ PS5 décrit cette procédure de liaison ; elle précise aussi que les comptes issus de connexions tierces doivent être associés à une adresse électronique pour être utilisés sur la console.\n\n## Ce que l’éditeur a préparé avant l’ouverture\n\nLe prétéléchargement avait été annoncé sur les cinq points d’accès cités par l’éditeur : PC, Epic Games Store, PlayStation Store, App Store et Google Play. La page officielle des paliers de préinscription affiche le palier de 35 millions comme atteint et associe plusieurs récompenses à ces objectifs. Il s’agit d’un indicateur publié par le jeu lui-même, pas d’un décompte audité par un tiers.\n\nLa bande-annonce spéciale des Game Awards, « Through the Flames », publiée sur la chaîne vérifiée Silver Palace, constitue le média officiel identifié pour accompagner le sujet. Elle présente l’univers et l’identité visuelle du jeu ; elle ne remplace pas une démonstration technique ni un test indépendant.\n\n## Les informations pratiques encore à verrouiller\n\nLa documentation officielle consultée décrit les plateformes, les serveurs et la synchronisation, mais ne fournit pas de prix régional à reprendre dans cet article. Nous n’ajoutons donc aucun tarif ni lien marchand. La disponibilité effective en France, l’état des serveurs après l’horaire annoncé et les éventuelles différences de catalogue entre boutiques doivent encore être contrôlés directement.\n\n## Notre lecture : le choix du serveur compte autant que celui de la plateforme\n\nLa promesse la plus concrète pour les joueurs est la continuité de progression entre PC, mobile et PS5. Elle peut faciliter le passage d’un écran à l’autre, mais elle ne signifie pas que les personnages peuvent voyager librement entre les quatre régions. Pour un groupe d’amis, mieux vaut donc s’accorder sur le serveur avant de commencer. La qualité réelle de cette synchronisation, les performances et la stabilité au lancement restent à mesurer en conditions de jeu.",
+      "game": "Silver Palace",
+      "games": [
+        "Silver Palace"
+      ],
+      "tags": [
+        "Silver Palace",
+        "Elementa Games",
+        "RPG",
+        "PC",
+        "PS5",
+        "iOS",
+        "Android",
+        "cross-play"
+      ],
+      "seo": {
+        "title": "Silver Palace : lancement mondial, plateformes et cross-play",
+        "description": "Date de lancement annoncée, serveurs régionaux et progression synchronisée entre PC, PS5 et mobiles : les informations officielles sur Silver Palace."
+      },
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "draft",
+      "publishedAt": null,
+      "trailerUrl": "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+      "thumbnail": null,
+      "image": null,
+      "commercialLinks": [],
+      "sources": [
+        {
+          "label": "Elementa Games — FAQ officielle en français sur le lancement mondial, publiée le 11 décembre 2026",
+          "url": "https://silverpalace.elementagames.com/fr-fr/newsDetail?id=248"
+        },
+        {
+          "label": "Elementa Games — FAQ officielle PS5 : liaison de compte et progression synchronisée",
+          "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=196"
+        },
+        {
+          "label": "Silver Palace — page officielle des paliers de préinscription",
+          "url": "https://silverpalace.elementagames.com/en-us/entrance?pubDate=20261204"
+        },
+        {
+          "label": "Silver Palace — bande-annonce officielle TGA 2026, chaîne vérifiée",
+          "url": "https://www.youtube.com/watch?v=ccTIbxJbzlE"
+        }
+      ],
+      "qualityGate": {
+        "officialVideoIdentified": true,
+        "videoEmbeddabilityVerified": false,
+        "thumbnailVisualChecked": false,
+        "productionVerified": false,
+        "studioDedupVerified": false,
+        "readyForPublish": false
+      },
+      "notes": "CANDIDAT NON PUBLIABLE à ce contrôle. L’horaire officiel de lancement (14/12/2026, 11:00 UTC+8) est passé au moment de la vérification, mais l’ouverture effective des serveurs n’a pas été confirmée par une page officielle datée du 14 décembre. Aucune image lead officielle exacte n’a pu être vérifiée et créditée ; la miniature YouTube n’a pas été inspectée visuellement. Prix régional non communiqué dans les sources officielles consultées. Les API SWAPP release-status, storage-status, actus et signaux sont inaccessibles dans le contrôle présent ; ne pas ajouter au manifeste ni au fichier public de signaux."
+    },
+    {
       "slug": "phantom-blade-zero-disponible-pc-ps5-lancement-installation",
       "title": "Phantom Blade Zero est disponible : les points à vérifier avant de dégainer sur PC et PS5",
       "summary": "L’action-RPG de S-GAME a ouvert ses portes le 29 octobre à 3 h en France métropolitaine. Version Steam disponible, français écrit et correctif de lancement : voici les informations pratiques confirmées.",
