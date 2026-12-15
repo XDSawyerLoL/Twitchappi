@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-15T12:26:29+01:00",
+  "updatedAt": "2026-12-15T18:26:30+01:00",
   "items": [
+    {
+      "id": "metroid-ravenous-direct-annonce-20270107-20261215",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Metroid Ravenous aura son Nintendo Direct dédié le 7 janvier",
+      "fact": "Nintendo annonce une présentation Metroid Ravenous d'environ 15 minutes le 7 janvier 2027 à 6 h PT (15 h en France métropolitaine). La page officielle indique qu'elle apportera de nouvelles informations sur la prochaine mission de Samus Aran.",
+      "impact": "La présentation constitue un rendez-vous dédié au jeu, avec une fenêtre annoncée suffisante pour détailler ses mécaniques et son contenu au-delà des éléments déjà communiqués.",
+      "caveat": "Au contrôle du 15 décembre, Nintendo n'a pas encore publié le programme détaillé ni la vidéo de la présentation. La page ne confirme ici ni date de sortie, ni prix, ni nouvelles plateformes ; ne pas les extrapoler.",
+      "sourceName": "Nintendo — page officielle Metroid Ravenous Direct",
+      "sourceUrl": "https://www.nintendo.com/us/nintendo-direct/1-7-2027/",
+      "sourceDate": "2026-12-15",
+      "reviewedAt": "2026-12-15T18:26:30+01:00",
+      "imageUrl": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Nintendo%20Direct/2026/Uxaz2MFDtxEc/1920x1080_US",
+      "imageCredit": "Nintendo — visuel officiel Metroid Ravenous Direct"
+    },
     {
       "id": "halo-campaign-evolved-firefight-winter-update-20261215",
       "topics": [
