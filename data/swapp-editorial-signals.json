@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-14T00:26:29+01:00",
+  "updatedAt": "2026-12-15T12:26:29+01:00",
   "items": [
+    {
+      "id": "halo-campaign-evolved-firefight-winter-update-20261215",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Halo: Campaign Evolved — Firefight arrive avec neuf variantes et dix cartes",
+      "fact": "Halo Studios confirme que la mise à jour hivernale gratuite de Halo: Campaign Evolved déploie Firefight le 15 décembre à 10 h PT, avec neuf variantes, dix cartes, coopération à quatre, écran partagé à deux sur console et cross-play entre Xbox Series X|S, Xbox PC, Steam et PS5.",
+      "impact": "Les propriétaires du jeu disposent d'un nouveau mode coopératif rejouable, sans achat séparé ; le cross-play élargit les possibilités de former une équipe entre plateformes.",
+      "caveat": "À 12 h 26 en France le 15 décembre, l'heure de lancement annoncée (19 h CET) n'est pas encore passée. Le signal confirme le calendrier et le contenu annoncé, pas le déploiement effectif ni la disponibilité sur chaque boutique.",
+      "sourceName": "Xbox Wire / Halo Studios",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/",
+      "sourceDate": "2026-12-14",
+      "reviewedAt": "2026-12-15T12:26:29+01:00",
+      "articleSlug": "halo-campaign-evolved-firefight-winter-update-9-modes-10-cartes-2026",
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/HCE_Firefight_Update_VisID-795185ffb11c30171f3e-1600x900.jpg",
+      "imageCredit": "Xbox Wire / Halo Studios"
+    },
     {
       "id": "path-of-exile-2-full-release-20261213",
       "topics": [
