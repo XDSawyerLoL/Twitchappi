@@ -2,7 +2,6 @@
  * - Curseur personnalisé : point + anneau à inertie, traînée « comète », étincelles,
  *   états selon ce qui est survolé (lien, carte « Lire / Voir », bouton aimanté, texte)
  * - Boutons aimantés qui suivent légèrement la souris
- * - Sillage de particules interactif dans le hero de l'accueil (#scl-feature)
  * - Cartes en 3D avec reflet lumineux, rails qui apparaissent au défilement
  * - Transitions entre pages (View Transitions), entrée animée des vues et des filtres
  * - Préchargement des pages au survol des liens (Speculation Rules) pour des pages instantanées
@@ -25,7 +24,7 @@ const SAVE=!!(navigator.connection&&navigator.connection.saveData);
 const BOT=!!navigator.webdriver||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent||'');
 let FRAMED=false;try{FRAMED=window.top!==window}catch(_){FRAMED=true}
 const ACTIVE=!(off||RM||SAVE||BOT||FRAMED);
-window.SwappExperience={version:'3',active:ACTIVE,
+window.SwappExperience={version:'4',active:ACTIVE,
   disable(){try{localStorage.setItem('swapp-fx','off')}catch(_){}location.reload()},
   enable(){try{localStorage.removeItem('swapp-fx')}catch(_){}location.reload()}};
 
@@ -199,89 +198,6 @@ if(FINE){
   addEventListener('blur',()=>{html.classList.remove('sxp-cur-on');cur.down=false});
 }
 
-/* =============== hero : sillage de particules =============== */
-const hero={el:null,vis:null,cv:null,ctx:null,P:[],W:0,H:0,on:true,run:false,mx:-1e5,my:-1e5,io:null,ro:null,ema:16,last:0,n:0};
-function mk(){return{t:Math.random()*1.1-.05,l:Math.random(),ox:0,oy:0,vx:0,vy:0,s:.5+Math.random()*1.4,sp:.0006+Math.random()*.0011,px:null,py:null}}
-const heroSize=safe(function(){
-  if(!hero.cv)return;const r=hero.el.getBoundingClientRect();if(!r.width||!r.height)return;
-  hero.W=hero.cv.width=Math.round(r.width*DPR);hero.H=hero.cv.height=Math.round(r.height*DPR);
-  const want=Math.round(Math.min(SMALL?200:460,Math.max(120,r.width*r.height/2600)));
-  while(hero.P.length<want)hero.P.push(mk());hero.P.length=want;
-});
-function heroPos(p,t){
-  const w=hero.W,h=hero.H;
-  const wave=Math.sin(p.t*6.2+p.l*2.4+t*.00035)*h*.09+Math.sin(p.t*2.3-t*.0002)*h*.05;
-  return[w*(-.05+p.t*1.1),h*.6+wave+(p.l-.5)*h*.52*(.1+Math.max(0,p.t)*.95)];
-}
-const heroAttach=safe(function(){
-  const f=document.getElementById('scl-feature');
-  if(!f)return;
-  if(hero.el===f&&hero.cv&&hero.cv.isConnected)return;
-  if(hero.io)hero.io.disconnect();if(hero.ro)hero.ro.disconnect();
-  hero.el=f;hero.vis=document.getElementById('scl-feature-visual');
-  const cv=document.createElement('canvas');cv.className='sxp-hero-canvas';cv.setAttribute('aria-hidden','true');
-  const vig=f.querySelector(':scope > .scl-feature-vignette');
-  const anchor=vig||(hero.vis&&hero.vis.parentNode===f?hero.vis:null);
-  if(anchor){anchor.after(cv);const z=getComputedStyle(anchor).zIndex;if(z&&z!=='auto')cv.style.zIndex=z}
-  else f.prepend(cv);
-  hero.cv=cv;hero.ctx=cv.getContext('2d');hero.P=[];heroSize();
-  if('ResizeObserver' in window){hero.ro=new ResizeObserver(heroSize);hero.ro.observe(f)}
-  if('IntersectionObserver' in window){hero.io=new IntersectionObserver(es=>{hero.on=es[es.length-1].isIntersecting;heroStart()});hero.io.observe(f)}
-  if(!f.__sxp){
-    f.__sxp=true;
-    f.addEventListener('pointermove',e=>{const r=f.getBoundingClientRect();hero.mx=(e.clientX-r.left)*DPR;hero.my=(e.clientY-r.top)*DPR},{passive:true});
-    f.addEventListener('pointerleave',()=>{hero.mx=hero.my=-1e5});
-    f.addEventListener('pointerdown',safe(e=>{
-      if(e.target.closest('a,button,iframe,video,input'))return;
-      const r=f.getBoundingClientRect();heroShock((e.clientX-r.left)*DPR,(e.clientY-r.top)*DPR);burst(e.clientX,e.clientY,22,1);
-    }),{passive:true});
-  }
-  heroStart();
-});
-function heroShock(x,y){
-  const R=200*DPR,t=performance.now();
-  for(const p of hero.P){const[a,b]=heroPos(p,t);const dx=a+p.ox-x,dy=b+p.oy-y,d=Math.hypot(dx,dy)||1;if(d<R){const k=(1-d/R)*15;p.vx+=dx/d*k;p.vy+=dy/d*k}}
-}
-function heroStart(){if(!hero.run&&hero.on&&!document.hidden&&hero.cv){hero.run=true;hero.last=0;requestAnimationFrame(heroFrame)}}
-const heroFrame=safe(function(t){
-  if(!hero.cv||!hero.cv.isConnected||!hero.on||document.hidden){hero.run=false;return}
-  if(hero.last){const dt=t-hero.last;hero.ema=hero.ema*.95+dt*.05;
-    if(hero.ema>30&&hero.P.length>110){hero.P.length=Math.round(hero.P.length*.75);hero.ema=18}}
-  hero.last=t;
-  if((hero.n++%45)===0&&hero.vis)hero.cv.classList.toggle('sxp-dim',!!hero.vis.querySelector('iframe'));
-  const c=hero.ctx,R=140*DPR;c.clearRect(0,0,hero.W,hero.H);c.globalCompositeOperation='lighter';c.lineCap='round';
-  for(const p of hero.P){
-    p.t+=p.sp;if(p.t>1.06){p.t=-.06;p.ox=p.oy=p.vx=p.vy=0;p.px=null}
-    const[bx,by]=heroPos(p,t);let x=bx+p.ox,y=by+p.oy;
-    const dx=x-hero.mx,dy=y-hero.my,d=Math.hypot(dx,dy);
-    if(d<R&&d>0){const k=(1-d/R)*3.2;p.vx+=dx/d*k;p.vy+=dy/d*k}
-    p.ox+=p.vx;p.oy+=p.vy;p.vx*=.9;p.vy*=.9;p.ox*=.965;p.oy*=.965;
-    x=bx+p.ox;y=by+p.oy;
-    const sc=Math.min(1,Math.hypot(p.ox,p.oy)/(44*DPR));
-    if(p.px!==null){
-      const hot=sc>.22;
-      c.strokeStyle=hot?'rgba(255,176,90,'+(.55+sc*.45).toFixed(3)+')':'rgba(34,211,238,'+(.42+p.s*.3).toFixed(3)+')';
-      c.lineWidth=p.s*DPR*(1.15+sc*.9);
-      c.beginPath();c.moveTo(x-(x-p.px)*7,y-(y-p.py)*7);c.lineTo(x+.01,y);c.stroke();
-      if(p.s>1.55||hot){c.fillStyle=hot?'rgba(255,214,160,.9)':'rgba(215,250,255,.85)';c.beginPath();c.arc(x,y,p.s*DPR*.85,0,6.2832);c.fill()}
-    }
-    p.px=x;p.py=y;
-  }
-  requestAnimationFrame(heroFrame);
-});
-document.addEventListener('visibilitychange',heroStart);
-
-/* =============== parallaxe légère du hero =============== */
-let pRaf=0;
-const parallax=safe(function(){
-  pRaf=0;const f=hero.el;if(!f||!f.isConnected)return;
-  const r=f.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
-  const y=Math.max(0,-r.top);
-  const copy=f.querySelector('.scl-feature-copy');if(copy)copy.style.translate=y?'0 '+(y*.16).toFixed(1)+'px':'';
-  if(hero.cv)hero.cv.style.translate=y?'0 '+(y*.3).toFixed(1)+'px':'';
-});
-addEventListener('scroll',()=>{if(!pRaf)pRaf=requestAnimationFrame(parallax)},{passive:true});
-
 /* =============== cartes 3D + reflet (souris) =============== */
 if(FINE){
   let cur3=null,ev=null,raf=0,prev='';
@@ -448,7 +364,7 @@ if(FINE&&!SAVE){
 }
 
 /* =============== boucle de surveillance (SPA) =============== */
-const tick=safe(function(){if(document.hidden)return;heroAttach();scan();watchViews();countUp()});
+const tick=safe(function(){if(document.hidden)return;scan();watchViews();countUp()});
 const boot=()=>{tick();setInterval(tick,1200)};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
