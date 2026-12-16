@@ -2,10 +2,6 @@
  * N'altère pas la mise en page : tout est décoratif, désactivable (?fx=0),
  * et coupé si l'utilisateur préfère réduire les animations. */
 
-/* ---------- hero : sillage ---------- */
-.sxp-hero-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.95;transition:opacity .6s ease}
-.sxp-hero-canvas.sxp-dim{opacity:.28}
-
 /* ---------- canvas plein écran (traînée, étincelles, éclats) ---------- */
 .sxp-fx-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
 
@@ -69,7 +65,7 @@ html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
 }
 
 @media (prefers-reduced-motion:reduce){
-  .sxp-hero-canvas,.sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
+  .sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
   .sxp-pre{opacity:1;translate:none}
   .sxp-in .sxp-card-in,.sxp-swap,.sxp-swap .sxp-card-in,.sxp-view-in{animation:none}
 }
