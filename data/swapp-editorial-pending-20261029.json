@@ -571,6 +571,46 @@
         "readyForPublish": false
       },
       "notes": "- Source primaire consultée directement : https://x.com/ironmangame/status/2128157439975706825 ; teaser vidéo X officiel et annonce d'une bande-annonce le 3 décembre à 8 h PT.\n- Le CMS SWAPP valide trailerUrl uniquement pour une URL YouTube ; le teaser X ne peut pas être utilisé comme trailerUrl.\n- Attendre la publication officielle YouTube du 3 décembre, vérifier l'intégration, la miniature exacte, les plateformes, la date de sortie et les éventuels prix/régions.\n- Ne pas traiter les anciennes séquences fuitées d'août comme un trailer officiel de lancement."
+    },
+    {
+      "slug": "physical-intelligence-pi1-robotique-autonomie-physique-decembre-2026",
+      "title": "Physical Intelligence π₁ : un nouveau modèle robotique pousse l'autonomie physique à près de sept minutes",
+      "summary": "Publié le 16 décembre 2026, π₁ associe langage, images, vidéo et actions robotiques. Physical Intelligence annonce un horizon de tâche de près de sept minutes dans ses évaluations, contre 39 secondes pour π₀.₇.",
+      "body": "Physical Intelligence a présenté π₁ le 16 décembre 2026. Le modèle repose sur un pré-entraînement multimodal « action-native » : les actions des robots sont traitées comme une modalité à part entière, aux côtés du langage, des images et de la vidéo. L'objectif est de relier compréhension d'une consigne, planification de sous-tâches et contrôle moteur précis.\\n\\n## Un horizon de tâche proche de sept minutes\\n\\nLe laboratoire rapporte un horizon physique de tâche inférieur à sept minutes pour π₁, estimé au seuil de 50 % de progression. À titre de comparaison, il indique 39 secondes pour π₀.₇ et huit secondes pour π₀.₅. L'évaluation décrite utilise plus de 300 instructions générées procéduralement, plus de 10 000 épisodes et environ 600 heures d'essais.\\n\\n## Des tâches longues et variées\\n\\nLes démonstrations présentées couvrent le rangement de courses, la préparation d'un plat, le pliage et le rangement du linge, la préparation d'un espresso et l'assemblage de faisceaux de câbles. Le système doit découper une demande en étapes, suivre l'avancement et corriger ses actions lorsque l'environnement ou les objets ne correspondent pas exactement à une séquence apprise.\\n\\n## Ce que les chiffres démontrent — et ce qu'ils ne démontrent pas\\n\\nLes résultats proviennent des protocoles et environnements d'évaluation publiés par Physical Intelligence. Ils montrent un progrès mesuré sur les tâches retenues par l'équipe, pas une capacité universelle à accomplir n'importe quelle tâche domestique ou industrielle sans supervision. Le laboratoire reconnaît que des défis importants subsistent avant qu'un robot puisse répondre à des demandes arbitraires. Les essais ne constituent pas une garantie de fiabilité, de sécurité ou de rentabilité en conditions commerciales.\\n\\n**Analyse SWAPP :** le point important est le déplacement de l'objectif, de la réussite d'un geste isolé vers l'enchaînement cohérent de nombreuses opérations. C'est une étape pertinente pour la robotique généraliste, mais la robustesse à long terme, la maintenance, les coûts et la sécurité dans des lieux occupés restent à démontrer.\\n\\n**Blocage éditorial :** la page primaire expose des démonstrations vidéo intégrées, mais aucune URL de vidéo officielle autonome et intégrable ni miniature officielle exacte n'a pu être extraite et vérifiée durant ce contrôle. Ne pas publier avant d'avoir ces deux éléments.",
+      "game": "Physical Intelligence π₁",
+      "games": [],
+      "tags": [
+        "ROBOTICS",
+        "AI",
+        "Physical Intelligence",
+        "Robotique",
+        "IA physique"
+      ],
+      "seo": {
+        "title": "Physical Intelligence π₁ : autonomie robotique et horizon de tâche",
+        "description": "Physical Intelligence présente π₁, un modèle robotique multimodal évalué sur plus de 300 consignes et 600 heures d'essais. Résultats et limites."
+      },
+      "author": "Rédaction SWAPP",
+      "category": "Technologies",
+      "contentType": "article",
+      "status": "draft",
+      "revision": 1,
+      "publishedAt": null,
+      "image": null,
+      "thumbnail": null,
+      "trailerUrl": null,
+      "commercialLinks": [],
+      "sources": [
+        {
+          "label": "Physical Intelligence — π₁: Expanding the Horizon of Physical Autonomy, 16 décembre 2026",
+          "url": "https://www.pi.website/blog/pi1"
+        },
+        {
+          "label": "Physical Intelligence — article technique π₁ (PDF)",
+          "url": "https://www.pi.website/download/pi1.pdf"
+        }
+      ],
+      "editorialBlocker": "URL de vidéo officielle autonome/intégrable et miniature officielle exacte non vérifiées ; ne pas ajouter au manifeste."
     }
   ]
 }
