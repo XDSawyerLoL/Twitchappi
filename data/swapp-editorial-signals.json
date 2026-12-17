@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-17T06:26:31+01:00",
+  "updatedAt": "2026-12-17T12:26:31+01:00",
   "items": [
+    {
+      "id": "gungrave-gore-blood-heat-release-date-20261217",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "GUNGRAVE G.O.R.E: BLOOD HEAT sortira le 25 mars 2027 au Japon et en Asie",
+      "fact": "SEGA annonce le 25 mars 2027 pour le Japon et les marchés asiatiques, sur PS5 et PC via Steam. Le projet reconstruit GUNGRAVE G.O.R.E avec Unreal Engine 5 et annonce un système de combat revu. Au Japon, le communiqué indique 5 500 ¥ en boîte PS5 et 4 800 ¥ en téléchargement.",
+      "impact": "Les joueurs disposent d'une date précise pour les territoires couverts par le communiqué et d'un premier aperçu des changements de combat et de direction artistique.",
+      "caveat": "Le communiqué SEGA couvre le Japon et l'Asie ; il ne fixe pas ici le calendrier ni les tarifs européens. La fiche Steam indique encore simplement 2027. Les améliorations annoncées restent à évaluer sur la version finale.",
+      "sourceName": "SEGA / IGGYMOB",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000007906.000005397.html",
+      "sourceDate": "2026-12-17",
+      "reviewedAt": "2026-12-17T12:26:31+01:00",
+      "articleSlug": "gungrave-gore-blood-heat-date-sortie-25-mars-2027-reconstruction-ue5",
+      "imageUrl": "https://i.ytimg.com/vi/gLFPyvAqKg4/maxresdefault.jpg",
+      "imageCredit": "SEGA / IGGYMOB — miniature de la bande-annonce officielle de date de sortie"
+    },
     {
       "id": "mega-man-dual-override-release-date-and-robot-masters-20261216",
       "topics": [
