@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-15T18:26:30+01:00",
+  "updatedAt": "2026-12-17T06:26:31+01:00",
   "items": [
+    {
+      "id": "mega-man-dual-override-release-date-and-robot-masters-20261216",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Mega Man: Dual Override sortira le 23 avril 2027 sur neuf plateformes",
+      "fact": "Capcom confirme le 23 avril 2027 sur Nintendo Switch 2, Nintendo Switch, PS5, PS4, Xbox Series X|S, Xbox One, Xbox sur PC, Steam et Epic Games Store. La bande-annonce du 16 décembre présente Build Men, Sand Woman et Magnet Man R. Le PlayStation Blog annonce des prix américains de 39,99 USD (Standard) et 49,99 USD (Deluxe), sans établir les tarifs européens.",
+      "impact": "Les joueurs disposent d'une date ferme et peuvent comparer les éditions avant les précommandes. La présence sur neuf plateformes confirme une sortie multiplateforme, sans exclusivité PlayStation.",
+      "caveat": "Les montants du PlayStation Blog sont en dollars américains ; aucun prix français ou européen n'est confirmé dans les sources consultées. La vidéo ne permet pas encore d'évaluer la durée, l'équilibrage ou la variété complète des niveaux.",
+      "sourceName": "PlayStation Blog / Capcom",
+      "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4",
+      "sourceDate": "2026-12-16",
+      "reviewedAt": "2026-12-17T06:26:31+01:00",
+      "articleSlug": "mega-man-dual-override-date-sortie-23-avril-2027-build-men-sand-woman",
+      "imageUrl": "https://i.ytimg.com/vi/ymuWnBRNisc/maxresdefault.jpg",
+      "imageCredit": "PlayStation Blog / Capcom — miniature officielle liée au trailer Mega Man: Dual Override dans l'article du 16 décembre 2026"
+    },
     {
       "id": "onimusha-2m-sales-free-dlc-20261215",
       "topics": [
