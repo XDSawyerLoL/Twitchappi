@@ -2,8 +2,56 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-17T12:26:31+01:00",
+  "updatedAt": "2026-12-19T00:26:30+01:00",
   "items": [
+    {
+      "id": "falcom-trails-sky-third-trails-zero-full-remakes-20261217",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Falcom confirme deux remakes complets en 3D : Trails in the Sky the 3rd et Trails from Zero",
+      "fact": "Nihon Falcom confirme le 17 décembre 2026 le développement de remakes complets en 3D de The Legend of Heroes: Trails in the Sky the 3rd et Trails from Zero. Il s'agit des troisième et quatrième projets de remake après Trails in the Sky the 1st et the 2nd.",
+      "impact": "Deux épisodes majeurs de la saga Trails sont officiellement relancés en reconstruction complète 3D, ce qui prolonge le chantier de modernisation de la série.",
+      "caveat": "Falcom ne communique à ce stade ni date de sortie, ni plateformes, ni prix. Les visuels officiels sont des images d'annonce et non des séquences de gameplay ; aucun trailer dédié n'a été trouvé. Article long à différer jusqu'à l'existence d'une vidéo officielle pertinente.",
+      "sourceName": "Nihon Falcom — communiqué officiel du 17 décembre 2026",
+      "sourceUrl": "https://www.falcom.co.jp/ir-data/20261217_2",
+      "sourceDate": "2026-12-17",
+      "reviewedAt": "2026-12-19T00:26:30+01:00",
+      "imageUrl": "https://www.falcom.co.jp/page/wp-content/uploads/2026/12/2612_FRP_01.webp",
+      "imageCredit": "Nihon Falcom — visuel officiel du communiqué sur les remakes de Trails in the Sky the 3rd et Trails from Zero"
+    },
+    {
+      "id": "falcom-trails-beyond-horizon-ii-2027-platforms-20261217",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Trails Beyond the Horizon II : Falcom annonce la conclusion de l’arc de Calvard pour 2027",
+      "fact": "Nihon Falcom annonce le 17 décembre 2026 The Legend of Heroes: Kai no Kiseki II — Welcome to NO WORLD, présenté comme la conclusion de l'arc de la République de Calvard. Le jeu est prévu en 2027 sur Nintendo Switch 2, PlayStation 5 et Steam ; le prix reste non communiqué.",
+      "impact": "Le prochain RPG principal de la série Trails est confirmé sur trois plateformes et dispose d'une fenêtre de sortie annuelle, avec la dernière histoire de Van Arkride annoncée.",
+      "caveat": "Aucune date précise, aucun prix et aucun détail de lancement régional ne sont annoncés. Le communiqué ne fournit pas de bande-annonce dédiée vérifiée ; ne pas extrapoler la disponibilité européenne.",
+      "sourceName": "Nihon Falcom — communiqué officiel du 17 décembre 2026",
+      "sourceUrl": "https://www.falcom.co.jp/archives/252410",
+      "sourceDate": "2026-12-17",
+      "reviewedAt": "2026-12-19T00:26:30+01:00",
+      "imageUrl": "https://www.falcom.co.jp/page/wp-content/uploads/2026/12/2612_Kai2_01.webp",
+      "imageCredit": "Nihon Falcom — visuel officiel de The Legend of Heroes: Kai no Kiseki II"
+    },
+    {
+      "id": "dark-machine-technical-beta-live-extended-20261218",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "DARK MACHINE THE GAME : le test technique est lancé sur Steam et prolongé jusqu’au 30 décembre au Japon",
+      "fact": "Le test technique de DARK MACHINE THE GAME a commencé le 18 décembre 2026 à 12 h JST. Le site officiel indique désormais une fin le 30 décembre à 12 h JST ; le communiqué du 15 décembre confirme l'extension de la période. Le test porte sur le shooter de mechas en équipes jusqu'à 7 contre 7. Les serveurs annoncés sont au Japon et en Amérique du Nord, et les langues prises en charge pendant le test sont le japonais et l'anglais.",
+      "impact": "Les joueurs admis peuvent tester le matchmaking, les commandes et les performances avant la sortie PC prévue en 2027 ; une participation à au moins un match est nécessaire pour obtenir les récompenses annoncées.",
+      "caveat": "L'accès passe par une demande sur Steam et n'est pas garanti pour tous. Les serveurs sont limités au Japon et à l'Amérique du Nord, ce qui peut dégrader la latence depuis l'Europe. La page officielle précise que la progression du test sera effacée et ne sera pas transférée au jeu final.",
+      "sourceName": "DARK MACHINE PROJECT / LIONA — communiqué officiel distribué via GamesPress et site officiel",
+      "sourceUrl": "https://www.gamespress.com/Anime-Mech-Team-Shooter-DARK-MACHINE-THE-GAME-Launches-Technical-Beta-",
+      "sourceDate": "2026-12-15",
+      "reviewedAt": "2026-12-19T00:26:30+01:00",
+      "imageUrl": "https://img.youtube.com/vi/hS8RA7DOsVA/maxresdefault.jpg",
+      "imageCredit": "DARK MACHINE THE GAME / LIONA — miniature de la bande-annonce officielle présentée sur le site du jeu"
+    },
     {
       "id": "falcom-kai-no-kiseki-ii-welcome-to-no-world-20261217",
       "topics": [
