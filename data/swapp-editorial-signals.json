@@ -2,8 +2,40 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-19T00:26:30+01:00",
+  "updatedAt": "2026-12-19T12:26:30+01:00",
   "items": [
+    {
+      "id": "007-first-light-sequel-announced-20261218",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "007 First Light aura une suite : IO Interactive confirme le développement d’un nouvel épisode",
+      "fact": "IO Interactive et Amazon MGM Studios ont annoncé le 18 décembre 2026 qu’une suite de 007 First Light est en développement. Le communiqué confirme le retour de James Bond dans une nouvelle aventure conçue et publiée par IO Interactive, sans donner de titre, de date de sortie ni de plateformes pour cette suite.",
+      "impact": "Le studio prolonge sa nouvelle interprétation vidéoludique de James Bond. Le succès du premier jeu — plus de cinq millions d’exemplaires annoncés au 15 décembre — donne un contexte commercial à cette décision.",
+      "caveat": "Les cinq millions de ventes concernent le premier 007 First Light, pas la suite. Aucun calendrier, casting, plateforme, prix ni vidéo de présentation propre au nouvel épisode n’est annoncé dans le communiqué. Le visuel est le visuel officiel de l’annonce, pas une image de gameplay.",
+      "sourceName": "IO Interactive et Amazon MGM Studios — communiqué officiel du 18 décembre 2026",
+      "sourceUrl": "https://ioi.dk/es-419/007firstlightgame/news/2026/007-first-light-sequel-announced",
+      "sourceDate": "2026-12-18",
+      "reviewedAt": "2026-12-19T12:26:30+01:00",
+      "imageUrl": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?hmac=2727fa78acbd18e659a3f4ce93ccfe4e816070aff9b3bbfd24692d0c6e4b486b&quality=78",
+      "imageCredit": "IO Interactive / Amazon MGM Studios — visuel officiel de l’annonce de la suite de 007 First Light"
+    },
+    {
+      "id": "xbox-halo-film-warcraft-tv-skydance-20261218",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Xbox confirme un film Halo et une série télévisée Warcraft avec Skydance",
+      "fact": "Dans un communiqué publié le 18 décembre 2026, Xbox annonce que Halo sera adapté en premier long métrage et que Warcraft fera l’objet d’une série télévisée. La série Warcraft sera produite par Jonathan Nolan, Lisa Joy et Athena Wickham de Kilter Films.",
+      "impact": "Deux grandes licences vidéoludiques sont engagées dans de nouvelles adaptations audiovisuelles, ce qui élargit leur présence au-delà du jeu et peut attirer de nouveaux publics.",
+      "caveat": "Xbox ne donne ni date de sortie, ni casting, ni diffuseur ou distributeur détaillé pour les projets. Le visuel joint à l’article est une image de partenariat Xbox–Skydance, pas une affiche de film ni une illustration de gameplay. Aucun trailer officiel des adaptations n’est fourni.",
+      "sourceName": "Xbox Wire — communiqué officiel du 18 décembre 2026",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+      "sourceDate": "2026-12-18",
+      "reviewedAt": "2026-12-19T12:26:30+01:00",
+      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c-1600x900.jpg",
+      "imageCredit": "Xbox Wire — visuel officiel de partenariat Xbox et Skydance accompagnant l’annonce Halo / Warcraft"
+    },
     {
       "id": "falcom-trails-sky-third-trails-zero-full-remakes-20261217",
       "topics": [
