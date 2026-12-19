@@ -5,6 +5,22 @@
   "updatedAt": "2026-12-19T12:26:30+01:00",
   "items": [
     {
+      "id": "google-gemini-helium-model-launch-20261218",
+      "topics": [
+        "AI"
+      ],
+      "title": "Google lance Gemini Helium, un modèle conçu pour les tâches à grand volume et les agents parallèles",
+      "fact": "Google DeepMind annonce le 18 décembre 2026 Gemini Helium. Google indique qu'à son réglage de réflexion par défaut, le modèle atteint le score d'intelligence de Gemini Hydrogen avec plus de 40 % de tokens de sortie en moins. Le lancement est annoncé dans Gemini API, AI Studio, Antigravity, Gemini app et certains services Google Workspace ; le modèle dispose d'une fenêtre de contexte d'un million de tokens.",
+      "impact": "Le positionnement vise les tâches répétitives et les agents qui multiplient les appels d'outils : moins de tokens et une latence réduite peuvent diminuer le coût des workflows fréquents. Google affiche pour l'API 1,50 $ par million de tokens en entrée et 7,50 $ en sortie.",
+      "caveat": "Les comparaisons de performances, de coûts et de fiabilité citées proviennent en grande partie de tests internes Google ou de benchmarks sélectionnés par l'entreprise. Les tarifs API ne sont pas le prix des offres grand public ; le déploiement des fonctions varie selon les produits et abonnements. Aucun trailer vidéo officiel pertinent n'a été identifié dans l'article : dossier long non publiable à ce stade.",
+      "sourceName": "Google — blog officiel, article de Koray Kavukcuoglu / Google DeepMind",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceDate": "2026-12-18",
+      "reviewedAt": "2026-12-19T12:26:30+01:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "imageCredit": "Google / Google DeepMind — image principale officielle de l’annonce Gemini Helium"
+    },
+    {
       "id": "jujutsu-kaisen-rumble-survivaton-panda-aoi-todo-20261219",
       "topics": [
         "GAMING"
