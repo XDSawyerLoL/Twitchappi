@@ -6,6 +6,61 @@
   "publicationPolicy": "INACTIF: ce fichier n'est PAS dans data/swapp-editorial-releases.json. Vérifier les sources, vidéo officielle intégrable, image, droits, absence de doublons Studio, déploiement Hostinger et rendu réel avant de publier. Ne pas inférer une publication du seul commit.",
   "articles": [
     {
+      "slug": "007-first-light-suite-io-interactive-amazon-mgm-annonce",
+      "title": "007 First Light : IO Interactive confirme une suite avec Amazon MGM Studios",
+      "summary": "IO Interactive et Amazon MGM Studios annoncent le 18 décembre 2026 le développement d'une suite à 007 First Light. Le projet est confirmé, mais son titre définitif, ses plateformes et sa fenêtre de sortie restent inconnus.",
+      "body": "IO Interactive et Amazon MGM Studios ont confirmé le 18 décembre 2026 qu'une suite à **007 First Light** était en développement. L'annonce engage officiellement les deux partenaires dans un nouvel épisode consacré à James Bond, mais elle reste volontairement peu détaillée : aucun titre définitif, aucune date, aucune plateforme et aucune séquence de gameplay de la suite ne sont communiqués.\\n\\n## Une suite confirmée, sans calendrier public\\n\\nLe communiqué d'IO Interactive présente le prochain jeu comme une nouvelle aventure développée et éditée par le studio danois, en collaboration avec Amazon MGM Studios. L'équipe entend prolonger les éléments mis en avant dans 007 First Light : une intrigue cinématographique à l'échelle internationale, des personnages marquants, des scènes d'action et des gadgets intégrés au gameplay. Ce sont des orientations annoncées par les partenaires, pas encore des détails de conception vérifiables en jeu.\\n\\n## Le premier épisode sert de contexte, pas de garantie technique\\n\\nIO Interactive indique que 007 First Light a dépassé cinq millions d'exemplaires vendus au 15 décembre 2026. Le jeu est disponible sur PlayStation 5, Xbox Series X|S, PC via Steam et Epic Games Store, ainsi que sur Amazon Luna ; sa version Nintendo Switch 2 est annoncée pour le 18 mars 2027. Ces informations concernent le premier épisode et ne doivent pas être attribuées automatiquement à sa suite.\\n\\n## Ce qui reste inconnu\\n\\nAucune plateforme n'est confirmée pour le nouvel épisode. Le communiqué ne donne ni fenêtre de sortie, ni prix, ni nom de projet, ni casting, ni premier aperçu des environnements ou des systèmes de jeu. Il ne faut donc pas déduire que le calendrier ou les supports du premier titre seront reconduits.\\n\\n## Analyse SWAPP\\n\\nLa portée de l'annonce est stratégique : IO Interactive confirme que sa réinterprétation de James Bond doit devenir une série de jeux, et non une aventure isolée. Le succès commercial revendiqué du premier épisode fournit le contexte de cette décision. En revanche, l'absence de calendrier et de matériau de jeu signifie qu'il est encore trop tôt pour évaluer l'ambition réelle de la suite ou son évolution mécanique.\\n\\n**Statut éditorial : candidat en attente.** Le communiqué primaire et son visuel officiel sont vérifiés, mais aucune bande-annonce YouTube officielle propre à la suite ni miniature vidéo correspondante n'a été trouvée lors de ce contrôle. Ne pas publier avant l'apparition et la vérification de ces médias.",
+      "game": "007 First Light (suite annoncée)",
+      "games": [
+        "007 First Light"
+      ],
+      "tags": [
+        "GAMING",
+        "007 First Light",
+        "IO Interactive",
+        "Amazon MGM Studios",
+        "James Bond",
+        "suite"
+      ],
+      "seo": {
+        "title": "007 First Light : une suite confirmée par IO Interactive",
+        "description": "IO Interactive et Amazon MGM Studios confirment une suite à 007 First Light. Annonce officielle, contexte commercial et informations encore inconnues."
+      },
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "draft",
+      "publishedAt": null,
+      "trailerUrl": "",
+      "thumbnail": null,
+      "image": {
+        "url": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
+        "credit": "IO Interactive — visuel officiel de l'annonce de la suite de 007 First Light",
+        "rights": "Visuel publié sur le communiqué officiel d'IO Interactive ; conservé en URL distante, sans réhébergement.",
+        "alt": "Visuel officiel annonçant la suite de 007 First Light"
+      },
+      "commercialLinks": [],
+      "sources": [
+        {
+          "label": "IO Interactive / Amazon MGM Studios — annonce officielle de la suite, 18 décembre 2026",
+          "url": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced"
+        },
+        {
+          "label": "IO Interactive — site officiel de 007 First Light et informations sur le premier jeu",
+          "url": "https://ioi.dk/007firstlightgame"
+        }
+      ],
+      "qualityGate": {
+        "officialVideoIdentified": false,
+        "videoEmbeddabilityVerified": false,
+        "thumbnailVisualChecked": false,
+        "productionVerified": false,
+        "studioDedupVerified": false,
+        "readyForPublish": false
+      },
+      "notes": "CANDIDAT NON PUBLIABLE. Source primaire consultée et visuel officiel vérifié. Aucun trailer YouTube officiel de la suite ni miniature de vidéo exacte identifié. Le premier jeu dispose de médias officiels, mais ils ne doivent pas être présentés comme une bande-annonce de la suite. Reprendre le contrôle dès publication d'un média vidéo propre au nouvel épisode."
+    },
+    {
       "slug": "silver-palace-lancement-mondial-plateformes-serveurs-crossplay-decembre-2026",
       "title": "Silver Palace : le lancement mondial est fixé au 14 décembre, avec progression cross-plateforme",
       "summary": "Elementa a fixé l’ouverture mondiale de son RPG d’enquête au 14 décembre sur PC, PS5, iOS et Android. L’éditeur détaille quatre serveurs, dont l’Europe, et la synchronisation de progression entre plateformes sur un même serveur.",
