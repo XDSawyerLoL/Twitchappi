@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-19T18:26:30+01:00",
+  "updatedAt": "2026-12-20T06:26:30+01:00",
   "items": [
     {
       "id": "google-gemini-helium-model-launch-20261218",
@@ -49,7 +49,7 @@
       "sourceName": "IO Interactive et Amazon MGM Studios — communiqué officiel du 18 décembre 2026",
       "sourceUrl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced",
       "sourceDate": "2026-12-18",
-      "reviewedAt": "2026-12-19T18:26:30+01:00",
+      "reviewedAt": "2026-12-20T06:26:30+01:00",
       "imageUrl": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
       "imageCredit": "IO Interactive / Amazon MGM Studios — image OG officielle de l’annonce de la suite de 007 First Light"
     },
@@ -65,7 +65,7 @@
       "sourceName": "Xbox Wire — communiqué officiel du 18 décembre 2026",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
       "sourceDate": "2026-12-18",
-      "reviewedAt": "2026-12-19T12:26:30+01:00",
+      "reviewedAt": "2026-12-20T06:26:30+01:00",
       "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c-1600x900.jpg",
       "imageCredit": "Xbox Wire — visuel officiel de partenariat Xbox et Skydance accompagnant l’annonce Halo / Warcraft"
     },
