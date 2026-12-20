@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-20T06:26:30+01:00",
+  "updatedAt": "2026-12-20T12:26:29+01:00",
   "items": [
     {
       "id": "google-gemini-helium-model-launch-20261218",
@@ -16,7 +16,7 @@
       "sourceName": "Google — blog officiel, article de Koray Kavukcuoglu / Google DeepMind",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "sourceDate": "2026-12-18",
-      "reviewedAt": "2026-12-20T06:26:30+01:00",
+      "reviewedAt": "2026-12-20T12:26:29+01:00",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
       "imageCredit": "Google / Google DeepMind — image principale officielle de l’annonce Gemini Helium"
     },
@@ -49,7 +49,7 @@
       "sourceName": "IO Interactive et Amazon MGM Studios — communiqué officiel du 18 décembre 2026",
       "sourceUrl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced",
       "sourceDate": "2026-12-18",
-      "reviewedAt": "2026-12-20T06:26:30+01:00",
+      "reviewedAt": "2026-12-20T12:26:29+01:00",
       "imageUrl": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
       "imageCredit": "IO Interactive / Amazon MGM Studios — image OG officielle de l’annonce de la suite de 007 First Light"
     },
