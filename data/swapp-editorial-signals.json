@@ -5,6 +5,23 @@
   "updatedAt": "2026-12-21T12:26:30+01:00",
   "items": [
     {
+      "id": "google-antigravity-robotics-plugins-gemini-helium-20261218",
+      "topics": [
+        "ROBOTICS",
+        "AI"
+      ],
+      "title": "Google étend Antigravity à la robotique avec quatre nouveaux outils de conception et de simulation",
+      "fact": "Dans un billet officiel daté du 18 décembre 2026, Google présente quatre extensions pour Antigravity : Robotics Planning & Control, Robotics Simulation, Robotics Hardware Design et Human-Robot Interaction. Le billet décrit notamment l'intégration de MuJoCo Studio, la conception de pièces imprimables, l'étalonnage ChArUco et la transformation de courtes vidéos humaines en bibliothèques de gestes robotisés.",
+      "impact": "Les équipes peuvent relier génération de code, simulation physique, conception d'outils et contrôle réel dans un même environnement de développement. Google rapporte, sur un test de contrôle en direct, jusqu'à 55 % de temps gagné et 58 % de tokens en moins avec Gemini Helium et les nouveaux plugins.",
+      "caveat": "Les gains sont issus de tests décrits par Google, dont un seul cas de contrôle en direct pour ces pourcentages ; les mesures ChArUco et SysID portent sur un bras robotique. Elles ne démontrent ni une amélioration universelle, ni une autonomie sûre sans supervision, ni une compatibilité avec tous les robots.",
+      "sourceName": "Google Developers Blog — Google Antigravity et Gemini Helium",
+      "sourceUrl": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "sourceDate": "2026-12-18",
+      "reviewedAt": "2026-12-21T12:26:30+01:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/robotics_hardware_engineering_shelf.original.png",
+      "imageCredit": "Google Developers Blog — visuel officiel « Robotics & Hardware Engineering shelf »"
+    },
+    {
       "id": "google-gemini-helium-model-launch-20261218",
       "topics": [
         "AI"
