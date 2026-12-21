@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-21T12:26:30+01:00",
+  "updatedAt": "2026-12-21T18:26:34+01:00",
   "items": [
+    {
+      "id": "avatar-legends-tagah-patch-5-0-ps5-20261221",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Avatar Legends : Tagah rejoint le roster PS5 avec la mise à jour 5.0",
+      "fact": "Dans un article officiel daté du 21 décembre 2026, Gameplay Group International confirme l'arrivée de Tagah dans Avatar Legends: The Fighting Game sur PS5 avec le patch 5.0, disponible le jour même. Le personnage est gratuit jusqu'au 27 décembre ; l'article américain indique ensuite un tarif de 6,99 $.",
+      "impact": "Le patch ajoute un combattant jouable et trois personnages de soutien, ainsi que le stage Jharana Temple. Les joueurs PS5 peuvent récupérer Tagah sans paiement pendant la fenêtre annoncée.",
+      "caveat": "Le tarif de 6,99 $ est celui affiché dans l'article PlayStation anglophone ; le prix local en euros n'a pas été vérifié. Les informations consultées concernent PS5. Le trailer repéré est publié par la chaîne AvatarFighters, mais son rattachement juridique au détenteur des droits n'a pas pu être confirmé indépendamment : aucun article long n'est prêt à publier.",
+      "sourceName": "PlayStation.Blog — Gameplay Group International",
+      "sourceUrl": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "sourceDate": "2026-12-21",
+      "reviewedAt": "2026-12-21T18:26:34+01:00",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/12/d1cc5da3fe793d81eb2d406ed87e2dee7a7ff8de-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
+      "imageCredit": "Gameplay Group International / PlayStation.Blog — illustration officielle de Tagah"
+    },
     {
       "id": "google-antigravity-robotics-plugins-gemini-helium-20261218",
       "topics": [
