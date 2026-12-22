@@ -60,16 +60,15 @@ test('Top and Discover contain different real games, without fake ranks',()=>{
 test('theme beam is painted behind all game art and reactivates on other SPA views',()=>{
  const css=read('assets/swapp-nav-utility.css');
  const js=read('assets/swapp-catalogue-lab.js');
- assert.match(css,/html\.swapp-catalogue-spotlight::after\{display:none!important\}/);
- assert.match(css,/\.scl-main::before\{/);
- assert.match(css,/z-index:0;pointer-events:none/);
+ assert.match(css,/\.scl-main>\.swapp-spot-halo\{/);
+ assert.match(css,/position:fixed;z-index:0/);
  assert.match(css,/\.scl-main>\*\{/);
  assert.match(css,/position:relative;z-index:1/);
  assert.match(css,/--swapp-page-accent/);
  assert.match(js,/syncCatalogueLight/);
  assert.match(js,/homeView\.classList\.contains\('active'\)/);
- assert.match(read('index.html'),/swapp-nav-utility\.css\?v=20261115-light-behind-v4/);
- assert.match(read('modules/swapp-page-shell.js'),/swapp-nav-utility\.css\?v=20261115-light-behind-v4/);
+ assert.match(read('index.html'),/swapp-nav-utility\.css\?v=20261222-halo-layer-v5/);
+ assert.match(read('modules/swapp-page-shell.js'),/swapp-nav-utility\.css\?v=20261222-halo-layer-v5/);
 });
 
 test('genre carousel arrow scrolls by actual card width, with keyboard support',()=>{
@@ -81,5 +80,5 @@ test('genre carousel arrow scrolls by actual card width, with keyboard support',
  assert.match(js,/getComputedStyle\(target\)\.columnGap/);
  assert.match(js,/direction\*count\*step/);
  assert.match(js,/genreRail\?\.addEventListener\('keydown'/);
- assert.match(read('modules/swapp-catalogue-spa.js'),/swapp-catalogue-lab\.js\?v=20261115-game-banners-v32/);
+ assert.match(read('modules/swapp-catalogue-spa.js'),/swapp-catalogue-lab\.js\?v=20261222-smooth-rails-v33/);
 });

@@ -79,8 +79,11 @@ test('global cursor halo tracks the mouse over the whole document and follows Ap
    contains(k){return classes.has(k)}
   }
  };
+ const halo={style:{},setAttribute(){},parentNode:null};
+ const body={appendChild(el){el.parentNode=body}};
  const doc={
-  documentElement:root,visibilityState:'visible',
+  documentElement:root,visibilityState:'visible',body,
+  createElement(){return halo},
   addEventListener(name,handler){listeners.set(name,handler)},
   querySelector(){return null}
  };
@@ -92,8 +95,9 @@ test('global cursor halo tracks the mouse over the whole document and follows Ap
  install(win);
  assert.equal(typeof listeners.get('pointermove'),'function');
  listeners.get('pointermove')({clientX:347,clientY:223,pointerType:'mouse'});
- assert.equal(values.get('--swapp-spot-x'),'347px');
- assert.equal(values.get('--swapp-spot-y'),'223px');
+ assert.equal(halo.parentNode,body);
+ assert.equal(halo.style.transform,'translate3d(-93px,-167px,0)');
+ assert.equal(values.size,0,'moving the mouse must not restyle the whole document');
  assert.equal(classes.has('swapp-global-spotlight'),true);
  listeners.get('pointerleave')();
  assert.equal(classes.has('swapp-global-spotlight-hidden'),true);
@@ -102,8 +106,8 @@ test('global cursor halo tracks the mouse over the whole document and follows Ap
  assert.match(css,/--swapp-page-accent/);
  assert.match(css,/pointer-events:none/);
  assert.match(css,/prefers-reduced-motion:no-preference/);
- assert.match(read('index.html'),/swapp-nav-utility\.js\?v=20261115-light-behind-v4/);
- assert.match(read('modules/swapp-page-shell.js'),/swapp-nav-utility\.js\?v=20261115-light-behind-v4/);
+ assert.match(read('index.html'),/swapp-nav-utility\.js\?v=20261222-halo-layer-v5/);
+ assert.match(read('modules/swapp-page-shell.js'),/swapp-nav-utility\.js\?v=20261222-halo-layer-v5/);
  const limited=new Map();
  install({document:{documentElement:root,addEventListener:(event,callback)=>limited.set(event,callback),querySelector:()=>null},
   matchMedia:q=>({matches:q.includes('prefers-reduced-motion: reduce')})});

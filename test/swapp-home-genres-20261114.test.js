@@ -90,7 +90,7 @@ test('le spot suit la souris dans la couleur Apparence, sans l’imposer aux mob
  assert.match(css,/--swapp-page-accent/);
  assert.match(css,/prefers-reduced-motion:no-preference/);
  assert.match(css,/hover:hover/);
- assert.match(js,/--swapp-spot-x/);
+ assert.match(js,/swapp-spot-halo/);
  assert.match(js,/doc\.addEventListener\('pointermove'/);
  assert.match(catalogue,/genreApi\.rankGenres\(state\.games,state\.lives\)/);
  assert.match(catalogue,/state\.genre/);

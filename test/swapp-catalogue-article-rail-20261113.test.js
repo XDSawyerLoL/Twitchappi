@@ -31,7 +31,7 @@ test('native ACTUS rail is distinct from the full magazine and absent from site 
  assert.ok(html.indexOf('id="scl-favorites"')<html.indexOf('id="scl-top-games"'),'favorites before trending');
  assert.ok(html.indexOf('id="scl-top-games"')<html.indexOf('id="scl-live"'),'trending games before live channels');
  assert.match(html,/swapp-article-extras\.js\?v=20261113-actus-rail-v3/);
- assert.match(html,/swapp-catalogue-lab\.js\?v=20261115-game-banners-v32/);
+ assert.match(html,/swapp-catalogue-lab\.js\?v=20261222-smooth-rails-v33/);
  assert.match(html,/swapp-catalogue-lab\.css\?v=20261115-magazine-first-v29/);
  assert.match(html,/noindex,nofollow,noarchive/);
  assert.doesNotMatch(read('assets/swapp-navigation.js'),/catalogue-test/);

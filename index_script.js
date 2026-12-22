@@ -1,3 +1,13 @@
+/* Regroupe les nettoyages déclenchés par les mutations du DOM : le premier passe à l'image
+ * suivante, puis au plus un tous les 250 ms. Sans cela, chaque survol relançait un parcours
+ * complet de la page et faisait saccader la souris. */
+window.swappCoalesce=function(fn){
+  let timer=0,last=-1e9;
+  return function(){
+    if(timer)return;
+    timer=setTimeout(()=>{timer=0;last=performance.now();fn();},Math.max(16,250-(performance.now()-last)));
+  };
+};
 /* Swapp Product Clarity v2 — navigation viewer + menu créateur à droite */
 const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
@@ -6163,7 +6173,7 @@ if(matchMedia('(max-width: 760px)').matches){document.body.classList.add('chatCo
     }
   });
 
-  const mo=new MutationObserver(()=>cleanupOryonBazar());
+  const mo=new MutationObserver(window.swappCoalesce(cleanupOryonBazar));
   mo.observe(document.documentElement,{childList:true,subtree:true});
   document.addEventListener('DOMContentLoaded',()=>setTimeout(cleanupOryonBazar,80));
   setTimeout(cleanupOryonBazar,120);
@@ -6377,7 +6387,7 @@ if(matchMedia('(max-width: 760px)').matches){document.body.classList.add('chatCo
       wrapped.__oryonFinalAuditWrapped=true;window[name]=wrapped;
     }
   });
-  const mo=new MutationObserver(()=>finalClean());
+  const mo=new MutationObserver(window.swappCoalesce(finalClean));
   mo.observe(document.documentElement,{childList:true,subtree:true});
   setTimeout(()=>{finalClean(); if(['home','discover','studio'].includes(state.view)) setView(state.view);},80);
 })();
@@ -7096,7 +7106,7 @@ if(matchMedia('(max-width: 760px)').matches){document.body.classList.add('chatCo
   window.oryonOpenCurrentUrl=()=>false;
   window.oryonDeckUrlV2=()=>false;
   window.oryonDeckUrl=()=>false;
-  const obs=new MutationObserver(()=>clean());
+  const obs=new MutationObserver(window.swappCoalesce(clean));
   obs.observe(document.documentElement,{childList:true,subtree:true});
   setTimeout(clean,30); setInterval(clean,1200);
 })();
@@ -8940,6 +8950,9 @@ if(matchMedia('(max-width: 760px)').matches){document.body.classList.add('chatCo
   }
   function removeHomeArtifacts(){
     document.querySelectorAll('#home #swappHistoryPrompt,#home #homeSwappChannels,#home .homeSwappChannels,#home .deckLurkerWrap,#home [data-deck-lurker-slot],#home #multiWatchDock,#home .deckMount').forEach(el=>el.remove());
+    // Un seul test sur le texte global avant de parcourir chaque élément de l'accueil.
+    const homeText=document.getElementById('home')?.textContent||'';
+    if(!/Chaînes Swapp publiques|Chaque compte possède une chaîne persistante/i.test(homeText))return;
     document.querySelectorAll('#home *').forEach(el=>{const txt=(el.textContent||'').trim();if(/^Chaînes Swapp publiques/i.test(txt)||/Chaque compte possède une chaîne persistante/i.test(txt)){(el.closest('section,article,.panel,.card,div[id]')||el).remove();}});
   }
   async function getHistoryState(){
@@ -8973,7 +8986,7 @@ if(matchMedia('(max-width: 760px)').matches){document.body.classList.add('chatCo
   window.loadPublicChannelsIntoHome=function(){removeHomeArtifacts();};
   try{loadPublicChannelsIntoHome=window.loadPublicChannelsIntoHome;}catch(_e){}
 
-  const observer=new MutationObserver(()=>{removeHomeArtifacts();});
+  const observer=new MutationObserver(window.swappCoalesce(removeHomeArtifacts));
   observer.observe(document.documentElement,{childList:true,subtree:true});
 
   const oldRenderSettings=window.renderSettings || (typeof renderSettings==='function'?renderSettings:null);

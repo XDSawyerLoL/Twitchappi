@@ -5,27 +5,20 @@
 /* ---------- canvas plein écran (traînée, étincelles, éclats) ---------- */
 .sxp-fx-canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483000}
 
-/* ---------- curseur ---------- */
-html.sxp-cursor,html.sxp-cursor *{cursor:none!important}
-html.sxp-cursor input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),
-html.sxp-cursor textarea,html.sxp-cursor [contenteditable=""],html.sxp-cursor [contenteditable="true"]{cursor:text!important}
-html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
-.sxp-dot,.sxp-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483001;will-change:transform;opacity:0;transition:opacity .25s}
-.sxp-dot{width:8px;height:8px;border-radius:50%;background:#e9fbff;box-shadow:0 0 0 2px rgba(34,211,238,.55),0 0 14px 3px rgba(34,211,238,.55)}
-.sxp-ring{display:flex;align-items:center;justify-content:center;box-sizing:border-box;border:1.5px solid rgba(34,211,238,.7);border-radius:999px;background:rgba(34,211,238,0);transition:opacity .25s,background-color .25s,border-color .25s}
-.sxp-ring span{font:700 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#eafcff;opacity:0;transition:opacity .2s;white-space:nowrap}
-.sxp-cur-on .sxp-dot,.sxp-cur-on .sxp-ring{opacity:1}
-.sxp-s-link .sxp-ring{background:rgba(34,211,238,.13);border-color:rgba(34,211,238,.95)}
-.sxp-s-link .sxp-dot{opacity:0}
-.sxp-s-card .sxp-ring{background:rgba(3,10,20,.62);border-color:rgba(34,211,238,.95)}
-.sxp-s-card .sxp-ring span{opacity:1}
-.sxp-s-card .sxp-dot{opacity:0}
-.sxp-s-mag .sxp-ring{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.9)}
-.sxp-s-mag .sxp-dot{opacity:0}
-.sxp-s-text .sxp-ring,.sxp-s-text .sxp-dot,.sxp-s-frame .sxp-ring,.sxp-s-frame .sxp-dot{opacity:0!important}
+/* ---------- curseur ----------
+ * Le curseur du système n'est jamais masqué : c'est lui qui suit la main, sans délai.
+ * L'anneau est un simple accompagnement. */
+.sxp-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483001;will-change:transform;contain:layout style;opacity:0;display:flex;align-items:center;justify-content:center;box-sizing:border-box;border:1.5px solid rgba(34,211,238,.55);border-radius:999px;background:rgba(34,211,238,0);transition:opacity .2s,background-color .2s,border-color .2s}
+.sxp-ring span{font:700 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#eafcff;opacity:0;transition:opacity .2s;white-space:nowrap;translate:0 24px}
+.sxp-ring.sxp-cur-on{opacity:1}
+.sxp-ring.sxp-s-link{background:rgba(34,211,238,.13);border-color:rgba(34,211,238,.95)}
+.sxp-ring.sxp-s-card{background:rgba(3,10,20,.5);border-color:rgba(34,211,238,.95)}
+.sxp-ring.sxp-s-card span{opacity:1}
+.sxp-ring.sxp-s-mag{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.9)}
+.sxp-ring.sxp-s-text,.sxp-ring.sxp-s-frame{opacity:0!important}
 
 /* ---------- cartes 3D ---------- */
-.sxp-tilting{transition-duration:.12s!important;will-change:transform}
+.sxp-tilting{transition-duration:.06s!important;will-change:transform}
 .sxp-glare::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;background:radial-gradient(260px circle at var(--sxp-gx,50%) var(--sxp-gy,0%),rgba(255,255,255,.17),rgba(34,211,238,.06) 38%,transparent 64%);opacity:0;transition:opacity .25s}
 .sxp-glare.sxp-tilting::after{opacity:1}
 
@@ -65,7 +58,7 @@ html.sxp-cursor select,html.sxp-cursor iframe{cursor:auto!important}
 }
 
 @media (prefers-reduced-motion:reduce){
-  .sxp-fx-canvas,.sxp-dot,.sxp-ring{display:none}
+  .sxp-fx-canvas,.sxp-ring{display:none}
   .sxp-pre{opacity:1;translate:none}
   .sxp-in .sxp-card-in,.sxp-swap,.sxp-swap .sxp-card-in,.sxp-view-in{animation:none}
 }

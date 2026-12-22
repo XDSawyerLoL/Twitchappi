@@ -306,7 +306,7 @@ async function verify(){
  check(labHome.body.includes('id="swapp-catalogue-lab"')&&
    labHome.body.includes('noindex,nofollow,noarchive'),
    'Unindexed /catalogue-test laboratory missing');
- const publicCatalogueJs=await request(origin,'/assets/swapp-catalogue-lab.js?v=20261115-game-banners-v32');
+ const publicCatalogueJs=await request(origin,'/assets/swapp-catalogue-lab.js?v=20261222-smooth-rails-v33');
  check(publicCatalogueJs.body.includes('function chooseSmallCommunities(')&&
   publicCatalogueJs.body.includes('/api/oryon/discover/find-live?mood=petite-commu'),
   'Public homepage small-community discovery missing');
@@ -600,7 +600,7 @@ async function verify(){
  const discover=await request(origin,'/decouvrir');
  check(discover.body.includes('swapp-discover-comfort.js?v=20261019-fair-discovery-v27'),
   'Discover has an old mobile UI release');
- check(discover.body.includes('index_script.js?v=20261113-catalogue-heading-v1'),
+ check(discover.body.includes('index_script.js?v=20261222-coalesce-v1'),
   'Discover still references an old V4 player script');
  const comfort=await request(origin,'/assets/swapp-discover-comfort.js');
  check(comfort.body.includes('swapp-discover-no-image')&&comfort.body.includes('v4SwipeCard')&&

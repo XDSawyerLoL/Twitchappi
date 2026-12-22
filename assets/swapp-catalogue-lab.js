@@ -4,7 +4,7 @@
  */
 (function(){
 'use strict';
-const LAB_VERSION='20261115-game-banners-v32';
+const LAB_VERSION='20261222-smooth-rails-v33';
 const API=Object.freeze({
  home:'/api/discovery/home-lives?limit=24&lang=fr',
  top:'/api/twitch/streams/top?limit=100&lang=fr',
@@ -1513,7 +1513,7 @@ function installDynamicRailHoverScroll(){
  window.addEventListener('pagehide',stop);
 }
 /* Disabled buttons accurately indicate an empty or non-overflowing rail. */
-let railArrowFrame=0;
+let railArrowTimer=0;
 function syncRailArrowState(){
  root.querySelectorAll('.scl-rail').forEach(section=>{
   const track=section.querySelector(':scope > .scl-cards');
@@ -1532,8 +1532,8 @@ function syncRailArrowState(){
  }
 }
 function scheduleRailArrowState(){
- if(railArrowFrame)return;
- railArrowFrame=requestAnimationFrame(()=>{railArrowFrame=0;syncRailArrowState()});
+ if(railArrowTimer)return;
+ railArrowTimer=setTimeout(()=>{railArrowTimer=0;syncRailArrowState()},120);
 }
 function installRailArrowState(){
  root.addEventListener('scroll',scheduleRailArrowState,true);

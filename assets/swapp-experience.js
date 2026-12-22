@@ -1,5 +1,6 @@
 /* SWAPP Experience v2 — couche d'effets posée sur le site existant.
- * - Curseur personnalisé : point + anneau à inertie, traînée « comète », étincelles,
+ * - Le curseur du système reste visible (aucune latence possible) ; un anneau, une traînée
+ *   « comète » et des étincelles l'accompagnent,
  *   états selon ce qui est survolé (lien, carte « Lire / Voir », bouton aimanté, texte)
  * - Boutons aimantés qui suivent légèrement la souris
  * - Cartes en 3D avec reflet lumineux, rails qui apparaissent au défilement
@@ -24,7 +25,7 @@ const SAVE=!!(navigator.connection&&navigator.connection.saveData);
 const BOT=!!navigator.webdriver||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent||'');
 let FRAMED=false;try{FRAMED=window.top!==window}catch(_){FRAMED=true}
 const ACTIVE=!(off||RM||SAVE||BOT||FRAMED);
-window.SwappExperience={version:'4',active:ACTIVE,
+window.SwappExperience={version:'5',active:ACTIVE,
   disable(){try{localStorage.setItem('swapp-fx','off')}catch(_){}location.reload()},
   enable(){try{localStorage.removeItem('swapp-fx')}catch(_){}location.reload()}};
 
@@ -44,7 +45,7 @@ if(!ACTIVE)return;
 
 const FINE=mm('(pointer: fine)')&&mm('(hover: hover)');
 const SMALL=mm('(max-width: 760px)');
-const DPR=Math.min(window.devicePixelRatio||1,1.5);
+const DPR=1; // traînée floue par nature : inutile de redessiner un canvas plein écran en haute densité
 const html=document.documentElement;
 const safe=fn=>function(){try{return fn.apply(this,arguments)}catch(e){if(window.console)console.debug('[swapp-fx]',e)}};
 const TILT='.scl-card,.scl-story-card,.scl-game-poster';
@@ -53,8 +54,8 @@ const TEXT='input:not([type=button]):not([type=submit]):not([type=checkbox]):not
 const LINK='a[href],button,[role=button],label,summary,select,[tabindex]:not([tabindex="-1"])';
 
 /* =============== canvas plein écran partagé : traînée, étincelles, éclats =============== */
-const fx={cv:null,ctx:null,parts:[],trail:[],run:false};
-const TRAIL_MS=230;
+const fx={cv:null,ctx:null,parts:[],trail:[],run:false,dirty:false,last:0};
+const TRAIL_MS=150;
 function fxEnsure(){
   if(fx.cv&&fx.cv.isConnected)return true;
   if(!document.body)return false;
@@ -62,7 +63,7 @@ function fxEnsure(){
   fx.ctx=fx.cv.getContext('2d');document.body.appendChild(fx.cv);fxSize();return true;
 }
 function fxSize(){if(!fx.cv)return;fx.cv.width=Math.round(innerWidth*DPR);fx.cv.height=Math.round(innerHeight*DPR)}
-function fxKick(){if(!fx.run&&fxEnsure()){fx.run=true;requestAnimationFrame(fxFrame)}}
+function fxKick(){if(!fx.run&&fxEnsure()){fx.run=true;fx.last=0;requestAnimationFrame(fxFrame)}}
 function spark(x,y,vx,vy,life,w,col,grav){if(fx.parts.length<520)fx.parts.push({x,y,px:x,py:y,vx,vy,life,d:.016+Math.random()*.024,w,col,g:grav})}
 const burst=safe(function(x,y,n,power){
   for(let i=0;i<n;i++){
@@ -85,7 +86,9 @@ function drawTrail(c,now){
   }
 }
 const fxFrame=safe(function(now){
-  const c=fx.ctx;c.clearRect(0,0,fx.cv.width,fx.cv.height);
+  const c=fx.ctx;if(fx.dirty)c.clearRect(0,0,fx.cv.width,fx.cv.height);
+  fx.dirty=fx.trail.length>2||fx.parts.length>0;
+  const dt=fx.last?Math.min(50,now-fx.last):16.7;fx.last=now;
   c.globalCompositeOperation='lighter';c.lineCap='round';c.lineJoin='round';
   drawTrail(c,now);
   for(let i=fx.parts.length-1;i>=0;i--){
@@ -94,32 +97,36 @@ const fxFrame=safe(function(now){
     c.strokeStyle='rgba('+p.col+','+(p.life*.95).toFixed(3)+')';c.lineWidth=p.w*(.4+p.life*.6);
     c.beginPath();c.moveTo(p.x-(p.x-p.px)*3,p.y-(p.y-p.py)*3);c.lineTo(p.x+.01,p.y);c.stroke();
   }
-  const busy=cursorStep();
+  const busy=cursorStep(dt);
   if(fx.trail.length>2||fx.parts.length||busy)requestAnimationFrame(fxFrame);
-  else{fx.run=false;c.clearRect(0,0,fx.cv.width,fx.cv.height)}
+  else{fx.run=false;if(fx.dirty){c.clearRect(0,0,fx.cv.width,fx.cv.height);fx.dirty=false}}
 });
 addEventListener('resize',fxSize);
 
 /* =============== curseur personnalisé =============== */
 const cur={on:false,x:-200,y:-200,rx:-200,ry:-200,rw:34,rh:34,tw:34,th:34,trad:999,rad:999,tx:-200,ty:-200,
-  state:'idle',target:null,down:false,dot:null,ring:null,label:null,lastT:0,lastX:0,lastY:0};
+  state:'idle',target:null,radius:8,down:false,ring:null,label:null,text:'',lastT:0,lastX:0,lastY:0};
 const magnets=new Map();
 let cursorBroken=false;
 function cursorBuild(){
-  if(cur.dot||!document.body)return !!cur.dot;
-  cur.dot=document.createElement('div');cur.dot.className='sxp-dot';cur.dot.setAttribute('aria-hidden','true');
+  if(cur.ring||!document.body)return !!cur.ring;
   cur.ring=document.createElement('div');cur.ring.className='sxp-ring';cur.ring.setAttribute('aria-hidden','true');
   cur.label=document.createElement('span');cur.ring.appendChild(cur.label);
-  document.body.append(cur.ring,cur.dot);return true;
+  document.body.append(cur.ring);return true;
 }
 function cursorKill(){
-  cursorBroken=true;html.classList.remove('sxp-cursor','sxp-cur-on');
-  if(cur.dot)cur.dot.remove();if(cur.ring)cur.ring.remove();
+  cursorBroken=true;
+  if(cur.ring)cur.ring.remove();
   magnets.forEach((m,el)=>{el.style.translate=''});magnets.clear();
 }
+function hideRing(){cur.shown=false;if(cur.ring)cur.ring.classList.remove('sxp-cur-on')}
 function setState(s,el,label){
-  if(cur.state!==s){html.classList.remove('sxp-s-'+cur.state);html.classList.add('sxp-s-'+s);cur.state=s}
-  cur.target=el||null;if(cur.label)cur.label.textContent=label||'';
+  // Classes posées sur l'anneau seul : les poser sur <html> recalculait les styles de toute la page.
+  if(cur.state!==s){if(cur.ring){cur.ring.classList.remove('sxp-s-'+cur.state);cur.ring.classList.add('sxp-s-'+s)}cur.state=s}
+  if(s==='mag'&&el!==cur.target)cur.radius=parseFloat(getComputedStyle(el).borderTopLeftRadius)||8;
+  cur.target=el||null;
+  // Le texte n'est réécrit que s'il change : chaque écriture réveille les observateurs du DOM.
+  if(cur.label&&label&&cur.text!==label){cur.text=label;cur.label.textContent=label}
 }
 function classify(t){
   if(!t||!t.closest)return setState('idle');
@@ -132,7 +139,7 @@ function classify(t){
   if(t.closest(LINK))return setState('link');
   setState('idle');
 }
-const cursorStep=function(){
+const cursorStep=function(dt){
   if(!cur.on||cursorBroken)return magnetStep();
   try{
     let tx=cur.x,ty=cur.y,tw=34,th=34,rad=999;
@@ -141,19 +148,19 @@ const cursorStep=function(){
     else if(cur.state==='mag'&&cur.target&&cur.target.isConnected){
       const r=cur.target.getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height/2;
       tw=r.width+14;th=r.height+14;tx=cx+(cur.x-cx)*.12;ty=cy+(cur.y-cy)*.12;
-      const br=parseFloat(getComputedStyle(cur.target).borderTopLeftRadius)||8;rad=Math.min(999,br+6);
+      rad=Math.min(999,cur.radius+6);
       const m=magnets.get(cur.target)||{x:0,y:0};
       m.tx=Math.max(-10,Math.min(10,(cur.x-cx)*.28));m.ty=Math.max(-8,Math.min(8,(cur.y-cy)*.32));m.hold=true;
       magnets.set(cur.target,m);
     }
     if(cur.down){tw*=.82;th*=.82}
-    const L=.2;
-    cur.rx+=(tx-cur.rx)*L;cur.ry+=(ty-cur.ry)*L;cur.rw+=(tw-cur.rw)*.22;cur.rh+=(th-cur.rh)*.22;
+    // Inertie en millisecondes : même vitesse à 60, 120 ou 144 Hz.
+    const L=1-Math.exp(-dt/22),S=1-Math.exp(-dt/45);
+    cur.rx+=(tx-cur.rx)*L;cur.ry+=(ty-cur.ry)*L;cur.rw+=(tw-cur.rw)*S;cur.rh+=(th-cur.rh)*S;
     cur.rad=rad;
     cur.ring.style.width=cur.rw.toFixed(1)+'px';cur.ring.style.height=cur.rh.toFixed(1)+'px';
     cur.ring.style.borderRadius=rad>=999?'999px':rad.toFixed(1)+'px';
     cur.ring.style.transform='translate3d('+(cur.rx-cur.rw/2).toFixed(1)+'px,'+(cur.ry-cur.rh/2).toFixed(1)+'px,0)';
-    cur.dot.style.transform='translate3d('+(cur.x-4)+'px,'+(cur.y-4)+'px,0)';
     const moving=Math.abs(tx-cur.rx)>.3||Math.abs(ty-cur.ry)>.3||Math.abs(tw-cur.rw)>.3||Math.abs(th-cur.rh)>.3;
     return magnetStep()||moving;
   }catch(e){cursorKill();return false}
@@ -171,8 +178,8 @@ function magnetStep(){
 if(FINE){
   document.addEventListener('pointermove',safe(e=>{
     if(e.pointerType!=='mouse'||cursorBroken)return;
-    if(!cur.on){if(!cursorBuild())return;cur.on=true;cur.rx=e.clientX;cur.ry=e.clientY;html.classList.add('sxp-cursor')}
-    html.classList.add('sxp-cur-on');
+    if(!cur.on){if(!cursorBuild())return;cur.on=true;cur.rx=e.clientX;cur.ry=e.clientY}
+    if(!cur.shown){cur.shown=true;cur.ring.classList.add('sxp-cur-on')}
     const now=performance.now();
     const evs=e.getCoalescedEvents?e.getCoalescedEvents():[];
     (evs.length?evs:[e]).forEach(ev=>fx.trail.push({x:ev.clientX*DPR,y:ev.clientY*DPR,t:now}));
@@ -187,7 +194,7 @@ if(FINE){
     fxKick();
   }),{passive:true});
   document.addEventListener('pointerover',safe(e=>{if(e.pointerType==='mouse')classify(e.target)}),{passive:true});
-  document.addEventListener('mouseout',e=>{if(!e.relatedTarget){html.classList.remove('sxp-cur-on');fx.trail.length=0}});
+  document.addEventListener('mouseout',e=>{if(!e.relatedTarget){hideRing();fx.trail.length=0}});
   document.addEventListener('pointerdown',safe(e=>{
     if(e.pointerType!=='mouse')return;cur.down=true;fxKick();
     if(!e.target.closest||!e.target.closest(TEXT)){
@@ -195,7 +202,7 @@ if(FINE){
     }
   }),{passive:true});
   addEventListener('pointerup',()=>{cur.down=false;fxKick()},{passive:true});
-  addEventListener('blur',()=>{html.classList.remove('sxp-cur-on');cur.down=false});
+  addEventListener('blur',()=>{hideRing();cur.down=false});
 }
 
 /* =============== cartes 3D + reflet (souris) =============== */

@@ -8,7 +8,7 @@ const STYLE='<link rel="stylesheet" href="/assets/swapp-catalogue-lab.css?v=2026
  '<link rel="stylesheet" href="/assets/swapp-genre-discovery.css?v=20261115-hidpi-genre-v8">';
 const SCRIPT='<script src="/assets/swapp-genre-discovery.js?v=20261115-hidpi-genre-v8" defer></script>'+
  '<script src="/assets/swapp-live-surprise.js?v=20261115-obsession-v1" defer></script>'+ 
- '<script src="/assets/swapp-catalogue-lab.js?v=20261115-game-banners-v32" defer></script>'+
+ '<script src="/assets/swapp-catalogue-lab.js?v=20261222-smooth-rails-v33" defer></script>'+
  '<script src="/assets/swapp-catalogue-spa.js?v=20261114-home-all-spa-v18" defer></script>';
 function renderIntoSpa(html){
  const source=String(html||'');

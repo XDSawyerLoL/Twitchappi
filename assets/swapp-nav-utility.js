@@ -34,7 +34,25 @@
   const doc=win.document,root=doc?.documentElement;
   if(!root||!win.matchMedia?.('(hover: hover) and (pointer: fine)')?.matches||
     win.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)return;
-  let queued=false,x=0,y=0;
+  // The halo is one composited layer moved by transform. Writing custom properties on
+  // <html> at each mouse move restyled and repainted the entire page.
+  let queued=false,x=0,y=0,halo=null,main=null,shown=null;
+  const place=()=>{
+   if(!halo){
+    halo=doc.createElement('i');halo.className='swapp-spot-halo';halo.setAttribute('aria-hidden','true');
+   }
+   const catalogue=root.classList.contains('swapp-catalogue-spotlight');
+   if(catalogue&&!main?.isConnected)main=doc.querySelector('#swapp-catalogue-lab .scl-main');
+   const host=catalogue&&main?main:doc.body;
+   if(host&&halo.parentNode!==host)host.appendChild(halo);
+   halo.style.transform='translate3d('+(x-440)+'px,'+(y-390)+'px,0)';
+  };
+  const show=on=>{
+   if(shown===on)return;
+   shown=on;
+   root.classList.add('swapp-global-spotlight');
+   root.classList.toggle('swapp-global-spotlight-hidden',!on);
+  };
   const move=event=>{
    if(event.pointerType&&event.pointerType!=='mouse')return;
    x=event.clientX;y=event.clientY;
@@ -44,19 +62,13 @@
     win.requestAnimationFrame.bind(win):(callback=>callback());
    frame(()=>{
     queued=false;
-    root.style?.setProperty('--swapp-spot-x',x+'px');
-    root.style?.setProperty('--swapp-spot-y',y+'px');
-    root.classList?.add('swapp-global-spotlight');
-    root.classList?.toggle('swapp-global-spotlight-hidden',false);
+    place();show(true);
    });
   };
   doc.addEventListener('pointermove',move,{passive:true});
-  doc.addEventListener('pointerleave',()=>{
-   root.classList?.toggle('swapp-global-spotlight-hidden',true);
-  });
+  doc.addEventListener('pointerleave',()=>show(false));
   doc.addEventListener('visibilitychange',()=>{
-   if(doc.visibilityState==='hidden')
-    root.classList?.toggle('swapp-global-spotlight-hidden',true);
+   if(doc.visibilityState==='hidden')show(false);
   });
  }
  function install(win){
