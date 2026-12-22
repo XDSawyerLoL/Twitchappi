@@ -7252,11 +7252,14 @@ app.get('/api/twitch/channels/search', heavyLimiter, async (req, res) => {
 // 2) Twitch user-token followed streams, if the viewer connected Twitch.
 // 3) Oryon native lives.
 // The endpoint always returns JSON and never breaks the page with a hard 500.
+const swappSmallPool=require('./modules/swapp-small-pool').createSmallPool({
+  fetchPage:async(lang,cursor)=>twitchAPI(`streams?first=100&language=${encodeURIComponent(lang)}${cursor?`&after=${encodeURIComponent(cursor)}`:''}`,await getTwitchToken())
+});
 app.get('/api/twitch/streams/small', heavyLimiter, async (req, res) => {
   const lang = String(req.query.lang || 'fr').trim().toLowerCase();
   const min = Math.max(0, Math.min(10000, Number(req.query.min || 0)));
   const max = Math.max(1, Math.min(10000, Number(req.query.max || 300)));
-  const first = Math.max(1, Math.min(100, Number(req.query.first || 100)));
+  const limit = Math.max(1, Math.min(60, Number(req.query.limit) || 24));
   const out = [];
   const seen = new Set();
 
@@ -7286,11 +7289,7 @@ app.get('/api/twitch/streams/small', heavyLimiter, async (req, res) => {
     // Public Twitch pool, when app credentials exist.
     if(TWITCH_CLIENT_ID && TWITCH_CLIENT_SECRET){
       try{
-        const token = await getTwitchToken();
-        if(token){
-          const data = await twitchAPI(`streams?first=${first}&language=${encodeURIComponent(lang)}`, token);
-          (data.data || []).forEach(s => pushStream(s, 'twitch'));
-        }
+        (await swappSmallPool(lang)).forEach(s => pushStream(s, 'twitch'));
       }catch(e){
         console.warn('⚠️ /api/twitch/streams/small public pool failed:', e.message);
       }
@@ -7329,7 +7328,7 @@ app.get('/api/twitch/streams/small', heavyLimiter, async (req, res) => {
       return aBand-bBand || bv-av;
     });
 
-    return res.json({ success:true, items: out.slice(0,24), source: out.length ? 'live' : 'empty' });
+    return res.json({ success:true, items: out.slice(0,limit), source: out.length ? 'live' : 'empty' });
   }catch(e){
     console.warn('⚠️ /api/twitch/streams/small fatal', e.message);
     return res.json({ success:false, error:e.message, items:[] });

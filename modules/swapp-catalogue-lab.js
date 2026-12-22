@@ -34,6 +34,12 @@ function catalogueContent({publicHome=false}={}){
     '<button type="button" data-scl-filter="fav" aria-pressed="false">Favoris</button></div>'+
    '<a class="scl-explorer-shortcut" href="/explorer">Explorer les univers</a></div>'+
    '<div id="scl-status" class="scl-status" role="status" aria-live="polite">Chargement des directs et des jeux…</div>'+
+   '<section class="sdj-band" id="swapp-du-jour" data-scl-section="live" aria-labelledby="sdj-title" hidden>'+
+    '<div class="sdj-band-copy"><span class="sdj-kicker" id="sdj-date">SWAPP DU JOUR</span>'+
+    '<h2 id="sdj-title">5 petits streamers. 30 secondes chacun.</h2>'+
+    '<p id="sdj-lead">Garde ceux qui te plaisent : tu pourras dire que tu étais là avant.</p></div>'+
+    '<div class="sdj-slots" id="sdj-slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>'+
+    '<button type="button" class="sdj-start" id="sdj-start">Lancer mon Swapp</button></section>'+
    '<section class="scl-surprise" id="scl-surprise" data-scl-section="live" aria-labelledby="scl-surprise-title">'+
     '<div class="scl-surprise-art" aria-hidden="true"><img id="scl-surprise-cover" alt="" loading="lazy" decoding="async"></div>'+
     '<div class="scl-surprise-shade" aria-hidden="true"></div>'+
