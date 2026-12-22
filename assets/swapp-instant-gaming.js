@@ -12,7 +12,11 @@
   Object.freeze({id:'valor-mortis',game:'Valor Mortis',aliases:['valor mortis'],path:'20157-acheter-valor-mortis-pc-steam/',platform:'PC · Steam'}),
   Object.freeze({id:'planet-zoo-2',game:'Planet Zoo 2',aliases:['planet zoo 2'],path:'21064-acheter-planet-zoo-2-pc-steam/',platform:'PC · Steam'}),
   Object.freeze({id:'007-first-light',game:'007 First Light',aliases:['007 first light'],path:'22735-acheter-007-first-light-pc-steam/',platform:'PC · Steam'}),
-  Object.freeze({id:'code-vein-ii',game:'CODE VEIN II',aliases:['code vein ii','code vein 2'],path:'19500-acheter-code-vein-ii-pc-steam/',platform:'PC · Steam · Europe'})
+  Object.freeze({id:'code-vein-ii',game:'CODE VEIN II',aliases:['code vein ii','code vein 2'],path:'19500-acheter-code-vein-ii-pc-steam/',platform:'PC · Steam · Europe'}),
+  Object.freeze({id:'onimusha-way-of-the-sword',game:'Onimusha: Way of the Sword',aliases:['onimusha way of the sword'],path:'7913-acheter-onimusha-way-of-the-sword-pc-steam/',platform:'PC · Steam · Europe'}),
+  Object.freeze({id:'helldivers-2',game:'Helldivers 2',aliases:['helldivers 2'],path:'9575-acheter-helldivers-2-pc-jeu-steam-europe-us-canada/',platform:'PC · Steam · Europe'}),
+  Object.freeze({id:'halo-campaign-evolved',game:'Halo: Campaign Evolved',aliases:['halo campaign evolved'],path:'20731-acheter-halo-campaign-evolved-pc-xbox-series-x-s-microsoft-store/',platform:'PC et Xbox Series · Microsoft Store'}),
+  Object.freeze({id:'surviving-mars-relaunched',game:'Surviving Mars: Relaunched',aliases:['surviving mars relaunched'],path:'20185-acheter-surviving-mars-relaunched-pc-steam/',platform:'PC · Steam · Europe'})
  ]);
  const normalize=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
    .toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');

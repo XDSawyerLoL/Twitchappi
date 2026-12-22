@@ -4,7 +4,7 @@
  */
 (function(){
 'use strict';
-const LAB_VERSION='20261222-smooth-rails-v33';
+const LAB_VERSION='20261222-vitrine-v34';
 const API=Object.freeze({
  home:'/api/discovery/home-lives?limit=24&lang=fr',
  top:'/api/twitch/streams/top?limit=100&lang=fr',
@@ -67,6 +67,8 @@ const GAME_COPY=Object.freeze({
  'just chatting':'Diffusions centrées sur les échanges et la discussion avec la communauté.'
 });
 const NOT_GAMES=new Set(['just chatting','music','asmr','irl','sports','art','talk shows & podcasts','food & drink','pools, hot tubs, and beaches','special events','always on','software and game development']);
+/* Jeux d'argent : jamais mis en avant sur la vitrine SWAPP. */
+const GAMBLING=new Set(['slots','casino','virtual casino','online casino','poker','blackjack','roulette','sports betting','gambling']);
 const escapeName=value=>String(value??'').replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,140);
 const latin=value=>escapeName(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const gameSlug=value=>latin(value).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,90).replace(/-+$/,'');
@@ -122,6 +124,7 @@ function normalizeLive(item,defaultPlatform='twitch'){
  const valid=platform==='twitch'?/^[a-z0-9_]{2,25}$/:/^[a-z0-9_][a-z0-9_-]{1,39}$/;
  if(!valid.test(login))return null;
  const game=escapeName(item.game_name||item.category||item.game||'').slice(0,90);
+ if(GAMBLING.has(latin(game)))return null;
  const title=escapeName(item.title||('En direct avec '+login)).slice(0,140);
  const audience=parseAudience(item.viewer_count??item.viewers);
  // Only trustworthy integer counts qualify for small-community discovery.
@@ -138,7 +141,7 @@ function normalizeLive(item,defaultPlatform='twitch'){
 function normalizeGame(item){
  if(!item||typeof item!=='object')return null;
  const game=escapeName(item.name||item.game_name||'').slice(0,90);
- if(!game||NOT_GAMES.has(latin(game)))return null;
+ if(!game||NOT_GAMES.has(latin(game))||GAMBLING.has(latin(game)))return null;
  const slug=gameSlug(game);
  if(!isValidSlug(slug))return null;
  return {id:'game:'+slug,kind:'game',name:game,game,gameSlug:slug,

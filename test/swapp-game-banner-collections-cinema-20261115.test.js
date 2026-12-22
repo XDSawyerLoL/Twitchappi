@@ -90,10 +90,10 @@ test('new presentation is bundled via existing Hostinger release, not a paid API
  const native=read('modules/swapp-catalogue-lab.js');
  const packageText=read('tools/swapp-hostinger-package.js');
  for(const html of [spa,native]){
-  assert.match(html,/20261222-smooth-rails-v33/);
+  assert.match(html,/20261222-vitrine-v34/);
   assert.match(html,/20261115-magazine-first-v29/);
  }
  for(const asset of ['assets/swapp-catalogue-lab.js','assets/swapp-catalogue-lab.css',
   'assets/swapp-explorer.js','assets/swapp-explorer.css'])assert.ok(packageText.includes(asset),asset);
- assert.match(read('tools/swapp-deploy-smoke.js'),/20261222-smooth-rails-v33/);
+ assert.match(read('tools/swapp-deploy-smoke.js'),/20261222-vitrine-v34/);
 });

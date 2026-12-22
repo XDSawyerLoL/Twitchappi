@@ -37,7 +37,7 @@ test('all static and newly generated game rails have visible arrows and keyboard
  assert.match(js,/installDynamicRailHoverScroll\(\)/);
  assert.match(js,/installRailArrowState\(\)/);
  assert.match(css,/\.scl-genre-cards\.scl-is-edge-scrolling\{/);
- assert.match(read('modules/swapp-catalogue-spa.js'),/20261222-smooth-rails-v33/);
+ assert.match(read('modules/swapp-catalogue-spa.js'),/20261222-vitrine-v34/);
  assert.match(read('modules/swapp-catalogue-spa.js'),/20261115-magazine-first-v29/);
 });
 

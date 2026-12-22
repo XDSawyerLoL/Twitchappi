@@ -14,7 +14,7 @@ test('only verified game matches receive a product-specific SANSAHD referral lin
   '007 First Light':'22735-acheter-007-first-light-pc-steam/',
   'CODE VEIN II':'19500-acheter-code-vein-ii-pc-steam/'
  };
- assert.equal(catalog.length,4);
+ assert.equal(catalog.length,8);
  for(const [game,path] of Object.entries(expected)){
   const offer=findByGame(game);
   assert.equal(offer.game.toLocaleLowerCase('fr'),game.toLocaleLowerCase('fr'));
@@ -66,7 +66,7 @@ test('SPA and native reader have the same affiliate disclosure and no tracking s
  assert.match(spa,/OFFRE INSTANT GAMING · LIEN AFFILIÉ/);
  assert.match(spa,/shopLink\.rel='sponsored nofollow noopener noreferrer'/);
  assert.match(native,/instantGaming\.forArticle\(article\)/);
- assert.match(shell,/swapp-instant-gaming\.js\?v=20261016-ig-offers-1/);
+ assert.match(shell,/swapp-instant-gaming\.js\?v=20261222-ig-offers-2/);
  assert.match(read('assets/swapp-article-immersive.css'),/swapp-affiliate-offer/);
  assert.doesNotMatch(read('assets/swapp-instant-gaming.js'),/fetch\(|sendBeacon\(|localStorage\./);
 });

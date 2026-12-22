@@ -99,7 +99,7 @@ test('magazine-first home keeps game posters, live rails, 25 genre controls and 
  assert.match(spa,/id="scl-top-games-cards"/);
  assert.match(spa,/id="scl-genre-shelves"/);
  assert.match(spa,/swapp-genre-discovery\.css\?v=20261115-hidpi-genre-v8/);
- assert.match(spa,/swapp-catalogue-lab\.js\?v=20261222-smooth-rails-v33/);
+ assert.match(spa,/swapp-catalogue-lab\.js\?v=20261222-vitrine-v34/);
 });
 
 test('poster rails show valid game artwork, linked real creator discovery and no fake ranks',()=>{

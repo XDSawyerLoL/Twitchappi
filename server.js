@@ -1918,6 +1918,7 @@ try{
 // Dedicated Explorer routes precede generic creator routes and share the
 // original SWAPP shell, verified live feeds and existing genre classifier.
 require('./modules/swapp-explorer').register(app);
+require('./modules/swapp-mairy-live').register(app);
 
 // The old Découvrir entry now leads to the integrated genres on Accueil.
 // Keep /categories as a reversible bookmark alias; do not touch /decouvrir
@@ -9234,6 +9235,8 @@ const io = new Server(server, {
   pingInterval: 25000,
   pingTimeout: 60000
 });
+
+require('./modules/swapp-mairy-live').attach(io);
 
 // Partage la session Express avec Socket.IO (multi-user)
 

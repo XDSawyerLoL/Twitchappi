@@ -10,6 +10,7 @@
 const KEY='swapp:du-jour:v1',FOUND='swapp:pepites:v1',LIKES='oryon_v4_likes';
 const COUNT=5,SECONDS=30,MAX_VIEWERS=150;
 const API='/api/twitch/streams/small?lang=fr&min=1&max='+MAX_VIEWERS+'&discover=1&limit=60';
+const GAMBLING=new Set(['slots','casino','virtual casino','online casino','poker','blackjack','roulette','sports betting','gambling']);
 const text=(v,n)=>String(v??'').replace(/[\u0000-\u001f<>]/g,' ').replace(/\s+/g,' ').trim().slice(0,n);
 const norm=v=>String(v||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
 const dayKey=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -19,6 +20,7 @@ function clean(raw){
  if(!raw||raw.platform!=='twitch')return null;
  const login=String(raw.login||'').toLowerCase(),viewers=Number(raw.viewer_count??raw.viewers);
  if(!/^[a-z0-9_]{2,25}$/.test(login)||!Number.isInteger(viewers)||viewers<0||viewers>MAX_VIEWERS)return null;
+ if(GAMBLING.has(norm(raw.game_name||raw.game)))return null;
  let image='';
  try{const u=new URL(raw.thumbnail_url||raw.image||'');if(u.protocol==='https:'&&u.hostname.endsWith('.jtvnw.net'))image=u.href}catch{}
  return {platform:'twitch',login,name:text(raw.display_name||raw.name||login,40),title:text(raw.title,120),

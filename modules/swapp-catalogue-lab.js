@@ -50,6 +50,11 @@ function catalogueContent({publicHome=false}={}){
      '<div class="scl-surprise-actions"><button type="button" class="scl-surprise-shuffle" id="scl-surprise-pick">↻ Surprends-moi</button>'+
      '<button type="button" class="scl-surprise-watch" id="scl-surprise-watch" disabled>Regarder ce live</button></div>'+
     '</div></section>'+
+   '<section class="sdj-band sdj-mairy" data-scl-section="live" aria-labelledby="sdj-mairy-title">'+
+    '<div class="sdj-band-copy"><h2 id="sdj-mairy-title">Mairy joue. Tu décides.</h2>'+
+    '<p>Le personnage virtuel de SWAPP grimpe une tour et le public choisit ses portes. La partie reprend dès que quelqu’un arrive.</p></div>'+
+    '<div class="sdj-mairy-face" aria-hidden="true"><i></i><i></i></div>'+
+    '<a class="sdj-start" href="/mairy-live">Rejoindre la partie</a></section>'+
    '<section class="scl-rail scl-article-rail" id="scl-articles" data-scl-section="article" aria-labelledby="scl-articles-title"><div class="scl-rail-head"><div><span class="scl-rail-eyebrow">LE MAGAZINE SWAPP</span><h2 id="scl-articles-title">À la une sur SWAPP</h2></div><div class="scl-rail-head-actions"><a class="scl-all-news" href="/actus">Toutes les actualités</a><div class="scl-rail-nav"><button type="button" data-scroll-left="scl-article-cards" aria-label="Défiler les articles vers la gauche">‹</button><button type="button" data-scroll-right="scl-article-cards" aria-label="Défiler les articles vers la droite">›</button></div></div></div><div class="scl-cards scl-article-cards" id="scl-article-cards" aria-live="polite"></div></section>'+ 
    '<section class="scl-rail" id="scl-favorites" data-scl-section="fav" aria-labelledby="scl-favorites-title"><div class="scl-rail-head"><div><span class="scl-rail-eyebrow">TA SÉLECTION</span><h2 id="scl-favorites-title">Ma liste</h2></div><a href="/mes-jeux" class="scl-library-link">Ma bibliothèque</a></div><div class="scl-cards scl-cards-favorites" id="scl-favorite-cards"></div></section>'+
    '<section class="scl-rail scl-top-games" id="scl-top-games" data-scl-section="game" aria-labelledby="scl-top-games-title">'+
@@ -89,7 +94,7 @@ function page({publicHome=false}={}){
   scripts:'<script src="/assets/swapp-article-extras.js?v=20261113-actus-rail-v3" defer></script>'+
   '<script src="/assets/swapp-genre-discovery.js?v=20261115-hidpi-genre-v8" defer></script>'+ 
   '<script src="/assets/swapp-live-surprise.js?v=20261115-obsession-v1" defer></script>'+ 
-  '<script src="/assets/swapp-catalogue-lab.js?v=20261222-smooth-rails-v33" defer></script>'+
+  '<script src="/assets/swapp-catalogue-lab.js?v=20261222-vitrine-v34" defer></script>'+
   '<script src="/assets/swapp-my-games.js?v=20261021-account-hub-v1" defer></script>'+
   '<script src="/assets/swapp-navigation.js?v=20261115-servers-menu-v5" defer></script>'+
   '<script src="/assets/swapp-nav-session.js?v=20261114-native-account-v1" defer></script>'
