@@ -1,0 +1,69 @@
+{
+  "kind": "swapp-editorial-release",
+  "release": "swapp-veille-native-20261223-mistral-discovery.json",
+  "articles": [
+    {
+      "author": "Rédaction SWAPP",
+      "category": "Actualités IA",
+      "contentType": "article",
+      "status": "published",
+      "revision": 1,
+      "publishedAt": "2026-12-23T18:26:35+01:00",
+      "image": {
+        "url": "https://mistral.ai/images/heros/mistral-discovery/mistral-discovery-people.svg?dpl=6b2ae72195e85d85847dd53f",
+        "credit": "Mistral AI — visuel officiel de Mistral Discovery",
+        "rights": "Visuel référencé directement par la page officielle Mistral Discovery ; aucun réhébergement.",
+        "alt": "Équipe et chercheurs associés à Mistral Discovery",
+        "position": "center"
+      },
+      "commercialLinks": [],
+      "title": "Mistral Discovery : le laboratoire veut rapprocher IA avancée et recherche scientifique",
+      "slug": "mistral-discovery-ia-science-recherche-ouverte-cern-cnrs-2026",
+      "summary": "Annoncée le 22 décembre 2026, Mistral Discovery réunit une douzaine de scientifiques, chercheurs en IA et ingénieurs. Le projet mise sur des modèles ouverts, des simulations physiques et des collaborations avec le CNRS, l’INRIA, le CERN et des industriels.",
+      "game": null,
+      "games": [],
+      "tags": [
+        "AI",
+        "Mistral AI",
+        "Mistral Discovery",
+        "recherche scientifique",
+        "CNRS",
+        "INRIA",
+        "CERN",
+        "simulation physique",
+        "IA européenne"
+      ],
+      "seo": {
+        "title": "Mistral Discovery : l’IA au service de la recherche scientifique",
+        "description": "Mistral lance Discovery, une équipe de recherche en IA scientifique. Missions, partenariats CERN et CNRS, simulations physiques et limites des annonces."
+      },
+      "body": "**Mistral AI annonce le 22 décembre 2026 la création de Mistral Discovery**, une équipe de recherche consacrée à l’utilisation de l’intelligence artificielle dans les sciences. Le groupe rassemble une douzaine de scientifiques, de chercheurs en IA et d’ingénieurs. Il travaille déjà depuis plusieurs mois et doit grandir au cours de l’année prochaine, selon l’entreprise.\n\nL’annonce ne correspond pas à la sortie d’un nouveau modèle grand public. Elle formalise plutôt une structure de recherche destinée à faire travailler ensemble spécialistes scientifiques et équipes qui développent les modèles de Mistral. L’ambition affichée est de produire des outils que les chercheurs puissent examiner, reproduire et prolonger, plutôt que de limiter l’IA scientifique à une interface propriétaire.\n\n## Des outils pour simuler le monde physique\n\nMistral Discovery veut dépasser l’automatisation de tâches documentaires ou répétitives. Le programme annoncé porte notamment sur des méthodes de simulation du monde physique : matière quantique, molécules, matériaux et systèmes allant de l’échelle microscopique à des comportements macroscopiques.\n\nCes travaux pourraient concerner la recherche sur les matériaux, l’énergie propre, le génie chimique et la découverte de médicaments. Mistral présente ces domaines comme des axes de recherche ; l’annonce ne livre pas encore de produit commercial, de calendrier de disponibilité ni de résultats industriels validés pour ces applications.\n\nL’équipe cite également des travaux sur des architectures de réseaux neuronaux dites « physics-aware », développées avec l’École polytechnique. Deux prépublications sont mentionnées : elles proposent des méthodes pour prédire des propriétés dynamiques de matériaux ou de gaz d’atomes utilisés dans des simulateurs quantiques. Il s’agit de travaux de recherche accessibles sous forme de prépublications, et non d’une validation indépendante de leur utilité dans des applications réelles.\n\n## Des collaborations avec la recherche publique et l’industrie\n\nMistral cite des collaborations avec le CNRS, l’INRIA, des universités, le CERN, ASML et Samsung. Le cas du CERN est particulièrement concret : les deux organisations ont signé une déclaration d’intention autour d’un modèle physique spécialisé, entraîné sur des milliards de collisions simulées du LHC, pour soutenir la physique des particules et la conception du prochain détecteur.\n\nAvec ASML, Mistral évoque un modèle de type transformer destiné à prévoir des champs de pression et de vitesse à partir des propriétés de matériaux. L’entreprise affirme que cette approche réduit le coût de calcul. Elle mentionne aussi Crashtral, un modèle physique appliqué à la déformation des véhicules lors de collisions. Ces exemples montrent l’étendue des travaux revendiqués, mais leurs performances doivent être appréciées à partir des publications et des protocoles propres à chaque projet.\n\n## Des modèles plus petits et des méthodes reproductibles\n\nL’autre axe de Mistral Discovery concerne le raisonnement scientifique. Mistral affirme vouloir rendre des modèles performants suffisamment accessibles pour fonctionner sur du matériel académique, jusqu’à un ordinateur portable dans certains cas. L’entreprise met en avant Mistral 5 Flash et Mistral 5 Nano, ainsi que des résultats sur des évaluations de physique et de mathématiques.\n\nLes comparaisons et chiffres de performance cités dans l’annonce sont ceux de Mistral ou de classements qu’elle référence. Ils ne constituent pas, à eux seuls, une mesure universelle de la qualité scientifique. Pour être utiles aux laboratoires, les résultats devront être reproductibles, documentés et comparés sur des tâches représentatives. Mistral dit vouloir publier des méthodologies, des jeux de données et des traces de raisonnement afin de permettre cette vérification.\n\n## Ce que l’annonce change — et ce qu’elle ne prouve pas\n\n**Fait confirmé :** Mistral crée une équipe dédiée à la recherche scientifique, déjà active, et annonce des coopérations avec plusieurs organismes de recherche et industriels. La société prévoit d’augmenter ses effectifs et de faire remonter les problèmes scientifiques difficiles vers le développement de ses modèles et de ses outils.\n\n**Analyse SWAPP :** le positionnement est intéressant parce qu’il traite la recherche scientifique comme un travail d’instrumentation : simulation, calcul, reproductibilité et interaction avec des spécialistes. La valeur ne se mesurera donc pas uniquement à la capacité d’un modèle à répondre à une question, mais à sa faculté d’aider à construire une expérience, explorer une hypothèse ou rendre un calcul vérifiable.\n\nLa limite est tout aussi importante : une équipe de recherche, des partenariats et des démonstrations ne garantissent ni une découverte scientifique, ni une adoption dans les laboratoires, ni un accès ouvert à toutes les technologies évoquées. Les modalités de publication, les licences, les coûts de calcul et les résultats évalués par des pairs devront être suivis au fil des prochains travaux.\n\n## Une feuille de route, pas un produit disponible\n\nMistral Discovery est donc à considérer comme une nouvelle orientation de recherche, pas comme un service déjà accessible à tous. Aucun tarif, calendrier de commercialisation ou ensemble de plateformes n’est annoncé pour un produit autonome. Le premier indicateur à suivre sera la publication effective des méthodes, des jeux de données et des résultats associés aux collaborations annoncées.",
+      "trailerUrl": "https://www.youtube.com/embed/L2WrBNLPl4s",
+      "thumbnail": {
+        "url": "https://mistral.ai/images/heros/mistral-discovery/mistral-discovery-people.svg?dpl=6b2ae72195e85d85847dd53f",
+        "credit": "Mistral AI — visuel officiel de Mistral Discovery ; vidéo de présentation intégrée par Mistral",
+        "rights": "Image et vidéo référencées par la page officielle Mistral Discovery ; aucun média réhébergé.",
+        "alt": "Présentation officielle de Mistral Discovery par Mistral AI",
+        "position": "center"
+      },
+      "sources": [
+        {
+          "label": "Mistral AI — Mistral Discovery: Frontier AI in the hands of scientists, 22 décembre 2026",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        },
+        {
+          "label": "CERN — annonce du projet de modèle physique spécialisé avec Mistral",
+          "url": "https://home.cern/news"
+        },
+        {
+          "label": "Mistral AI — vidéo de présentation de Mistral Discovery, intégrée dans l’annonce officielle",
+          "url": "https://www.youtube.com/embed/L2WrBNLPl4s"
+        },
+        {
+          "label": "École polytechnique / arXiv — prépublications citées par Mistral : arXiv:2612.08449 et arXiv:2612.15105",
+          "url": "https://arxiv.org/abs/2612.08449"
+        }
+      ]
+    }
+  ]
+}
