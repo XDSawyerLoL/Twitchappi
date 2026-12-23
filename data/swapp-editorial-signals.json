@@ -1823,6 +1823,24 @@
   ],
   "signals": [
     {
+      "id": "deepmind-agent-security-oversight-20261221",
+      "topics": [
+        "AI",
+        "FUTURE"
+      ],
+      "title": "Google DeepMind détaille un agent qui contrôle les actions des IA avant leur exécution",
+      "fact": "Dans un billet publié le 21 décembre 2026, Google DeepMind présente une couche de supervision qui inspecte les actions d'agents autonomes avant leur exécution. Le système combine règles déterministes, outils de sécurité Google et raisonnement IA sélectif ; Google indique l'utiliser sur des actions internes et commencer un déploiement limité dans Antigravity Auto et Gemini.",
+      "impact": "Cette approche déplace une partie du contrôle de sécurité du prompt vers les opérations concrètes : exécution de commandes, ouverture de liens et accès aux ressources. Elle peut réduire les risques d'injection indirecte sans imposer une validation humaine à chaque action.",
+      "caveat": "Les chiffres d'efficacité sont des résultats communiqués par Google, issus de ses déploiements et d'évaluations identifiées. DeepMind précise qu'aucune protection unique ne bloque toutes les attaques ; le déploiement externe reste progressif.",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceDate": "2026-12-21",
+      "reviewedAt": "2026-12-23T18:26:35+01:00",
+      "articleSlug": null,
+      "imageUrl": "https://lh3.googleusercontent.com/kUVpw55Dm7-iES1xhx5BoQ51vs8v6ElJzMcknYCQSeLqk2XEhX9gf6dfgutvrTdFu0DAj5RfVpC3-KAruhlGx10blRmFWYAxJO9kdz3q8yMql=w1440-h810-n-nu",
+      "imageCredit": "Google DeepMind — visuel officiel « Security Oversight » accompagnant l'annonce du 21 décembre 2026"
+    },
+    {
       "id": "007-first-light-sequel-20261218",
       "topics": [
         "GAMING"
