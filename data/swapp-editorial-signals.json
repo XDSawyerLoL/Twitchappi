@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-21T18:26:34+01:00",
+  "updatedAt": "2026-12-24T00:26:32+01:00",
   "items": [
+    {
+      "id": "gemini-helium-cyber-fairwind-20261223",
+      "topics": [
+        "AI"
+      ],
+      "title": "Google ouvre Gemini Helium for cyber aux comptes Fairwind approuvés",
+      "fact": "Dans une note de mise à jour datée du 23 décembre 2026, Google indique que Gemini Helium for cyber est désormais accessible aux comptes approuvés du programme Fairwind. Le modèle est configuré pour des travaux défensifs autorisés et des tâches de cybersécurité à fort volume ; CodeMender et Wiz Red Agent sont annoncés comme intégrations à venir.",
+      "impact": "Les équipes de sécurité sélectionnées peuvent mobiliser un modèle rapide pour des tâches défensives parallélisées, notamment l'analyse de vulnérabilités et la génération de correctifs, dans le cadre du programme d'accès contrôlé de Google.",
+      "caveat": "L'accès n'est pas général : il est réservé aux comptes Fairwind approuvés. Les scores de benchmark cités proviennent d'évaluations communiquées par Google et ne démontrent pas à eux seuls une efficacité équivalente dans tous les environnements réels.",
+      "sourceName": "Google — Gemini",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceDate": "2026-12-23",
+      "reviewedAt": "2026-12-24T00:26:32+01:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__cyber__table.gif",
+      "imageCredit": "Google — graphique officiel d’évaluation Gemini Helium for cyber"
+    },
     {
       "id": "avatar-legends-tagah-patch-5-0-ps5-20261221",
       "topics": [
