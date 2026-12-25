@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-24T00:26:32+01:00",
+  "updatedAt": "2026-12-25T06:26:33+01:00",
   "items": [
     {
       "id": "gemini-helium-cyber-fairwind-20261223",
@@ -94,11 +94,11 @@
       "title": "007 First Light aura une suite : IO Interactive confirme le développement d’un nouvel épisode",
       "fact": "IO Interactive et Amazon MGM Studios ont annoncé le 18 décembre 2026 qu’une suite de 007 First Light est en développement. Le communiqué confirme le retour de James Bond dans une nouvelle aventure conçue et publiée par IO Interactive, sans donner de titre, de date de sortie ni de plateformes pour cette suite.",
       "impact": "Le studio prolonge sa nouvelle interprétation vidéoludique de James Bond. Le succès du premier jeu — plus de cinq millions d’exemplaires annoncés au 15 décembre — donne un contexte commercial à cette décision.",
-      "caveat": "Les cinq millions de ventes concernent le premier 007 First Light, pas la suite. Aucun calendrier, casting, plateforme, prix ni vidéo de présentation propre au nouvel épisode n’est annoncé dans le communiqué. Le visuel est le visuel officiel de l’annonce, pas une image de gameplay.",
+      "caveat": "Les cinq millions de ventes concernent le premier 007 First Light, pas la suite. Le communiqué du 18 décembre ne donne ni calendrier, casting, plateformes ni prix pour le nouvel épisode. La page primaire a été reconsultée le 25 décembre et son visuel OG officiel a été ouvert : il s'agit du carton 007 / IO Interactive / Amazon MGM Studios, pas d'une image de gameplay. Aucune vidéo officielle dédiée à la suite n'a été trouvée ; le dossier long reste donc bloqué en candidat.",
       "sourceName": "IO Interactive et Amazon MGM Studios — communiqué officiel du 18 décembre 2026",
       "sourceUrl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced",
       "sourceDate": "2026-12-18",
-      "reviewedAt": "2026-12-21T12:26:30+01:00",
+      "reviewedAt": "2026-12-25T06:26:33+01:00",
       "imageUrl": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?hmac=2727fa78acbd18e659a3f4ce93ccfe4e816070aff9b3bbfd24692d0c6e4b486b&quality=78",
       "imageCredit": "IO Interactive / Amazon MGM Studios — image OG officielle de l’annonce de la suite de 007 First Light"
     },
