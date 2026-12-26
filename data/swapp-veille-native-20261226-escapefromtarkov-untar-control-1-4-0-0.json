@@ -1,0 +1,69 @@
+{
+  "kind": "swapp-editorial-release",
+  "release": "swapp-veille-native-20261226-escapefromtarkov-untar-control-1-4-0-0.json",
+  "articles": [
+    {
+      "author": "Rédaction SWAPP",
+      "category": "Actualités JV",
+      "contentType": "article",
+      "status": "published",
+      "revision": 1,
+      "publishedAt": "2026-12-26T12:26:30+01:00",
+      "image": {
+        "url": "https://pbs.twimg.com/media/HadAJygXgAAZsuN.jpg",
+        "credit": "Battlestate Games / Escape from Tarkov — visuel officiel UNTAR Control publié par @tarkov",
+        "rights": "Visuel officiel publié par le compte Escape from Tarkov ; affichage distant, sans réhébergement.",
+        "alt": "Visuel officiel de la saison UNTAR Control d’Escape from Tarkov",
+        "position": "center"
+      },
+      "commercialLinks": [],
+      "title": "Escape from Tarkov lance UNTAR Control : la saison 2 transforme les règles de survie",
+      "slug": "escape-from-tarkov-untar-control-saison-2-mise-a-jour-1-4-0-0",
+      "summary": "La mise à jour 1.4.0.0 ouvre la deuxième saison d’Escape from Tarkov. Présence de l’UNTAR, nouvelles règles d’extraction, bunker End of the Line, boss Povodyr et Battle Pass partagé : voici ce que Battlestate Games a réellement livré le 26 décembre.",
+      "game": "Escape from Tarkov",
+      "games": [
+        "Escape from Tarkov"
+      ],
+      "tags": [
+        "GAMING",
+        "Escape from Tarkov",
+        "Battlestate Games",
+        "UNTAR Control",
+        "mise à jour 1.4.0.0",
+        "FPS",
+        "saison 2"
+      ],
+      "seo": {
+        "title": "Escape from Tarkov 1.4.0.0 : saison 2 UNTAR Control et nouveautés",
+        "description": "Escape from Tarkov lance UNTAR Control avec la mise à jour 1.4.0.0 : six modificateurs, bunker End of the Line, boss Povodyr, Battle Pass et nouvelles règles PvP."
+      },
+      "body": "**Battlestate Games a publié le 26 décembre 2026 la mise à jour 1.4.0.0 d’Escape from Tarkov et lancé la deuxième saison, UNTAR Control.** Le changement ne se limite pas à un nouveau passe de récompenses : la présence de l’UNTAR modifie les déplacements, les extractions et les risques pendant les raids. Le patch ajoute également une vaste installation souterraine, une nouvelle ligne de tâches et un boss inédit.\n\nLe studio a annoncé le début de l’installation à 07 h 01 UTC. Il prévoyait une interruption de sept à neuf heures, susceptible d’être prolongée. Au moment de notre vérification, aucune confirmation officielle de fin de maintenance n’avait été consultée : la publication des notes ne doit donc pas être confondue avec la confirmation que tous les joueurs peuvent déjà se connecter.\n\n## UNTAR Control : une saison qui change les règles des raids\n\nLa saison place le contingent des Nations unies au centre de la crise de Norvinsk. Les joueurs participent à la préparation d’une opération destinée à évacuer les civils de Tarkov. Dans les faits, cette présence devient un système de contraintes : les soldats UNTAR contrôlent certains secteurs, protègent des caches et peuvent organiser des largages de ravitaillement.\n\nBattlestate détaille six modificateurs globaux : UNTAR Control, Tough Times, Supply Shortage, Peace Market, No Insurance et Smart PMCs. Ils touchent notamment l’accès aux sorties, la disponibilité de certains objets, l’assurance de l’équipement et la progression des compétences. Le bonus Smart PMCs accélère de 25 % l’expérience de compétences, tandis que les fournitures médicales, les provisions, les grands sacs et les explosifs deviennent plus rares auprès de la plupart des marchands.\n\nLa règle Peace Market mérite une attention particulière. Dans le mode saisonnier, le marché entre joueurs ne s’ouvre qu’après une tâche collective confiée par Peacekeeper. Les transactions s’effectuent alors exclusivement en euros et les restrictions de niveau sur les objets proposés sont supprimées. Peacekeeper adopte également l’euro pour ses échanges dans les autres modes.\n\n**Limite importante :** les tâches spécifiques à UNTAR Control sont réservées au mode PvP Season. Il ne faut donc pas présenter toute la progression saisonnière comme une campagne identique en PvP, PvE et Arena.\n\n## Des extractions moins prévisibles\n\nLa présence de l’UNTAR transforme plusieurs points de sortie sur Ground Zero, Interchange, Customs, Woods, Shoreline, Lighthouse et Streets of Tarkov. Certaines extractions peuvent être contrôlées par les soldats, indisponibles pour un joueur considéré comme hostile, accessibles seulement plus tard dans le raid ou soumises à des conditions d’équipement et de niveau.\n\nLe comportement du joueur compte désormais davantage dans ces zones. Entrer dans un secteur scellé, ignorer un avertissement ou attaquer un soldat peut faire basculer le statut du PMC pour le reste du raid. Les caches marquées par l’UNTAR sont elles aussi risquées : leur ouverture peut rendre le joueur hostile à la faction.\n\nLe système ajoute une radio UNTAR au parcours de tâches. Elle permet aux soldats d’enquêter sur les éliminations au lieu de considérer automatiquement chaque victime comme une cible légitime. Cette mécanique ne garantit pas l’absence de sanction : elle donne un moyen de faire examiner les circonstances d’un affrontement.\n\nÀ nos yeux, le changement le plus intéressant n’est pas simplement l’ajout de patrouilles. C’est la manière dont une décision locale — entrer dans une pièce, ouvrir une caisse ou tirer sur une cible — peut modifier les options de déplacement pour la suite du raid. L’effet réel dépendra toutefois de la lisibilité des avertissements et de la cohérence du comportement des soldats en partie.\n\n## End of the Line : un nouveau complexe souterrain\n\nLe patch ajoute End of the Line, un vaste bunker à plusieurs niveaux construit à l’époque soviétique. Le complexe rassemble une jonction ferroviaire, des zones de stockage et plusieurs installations liées à la logistique, à l’énergie, au contrôle médical et à la recherche. Une partie du site est alimentée par un réacteur nucléaire expérimental dont l’accès reste fermé dans la description officielle.\n\nUne nouvelle série de tâches, The Guiding Hand, permet d’enquêter sur le bunker et ses liens avec TerraGroup. Son lancement demande de contacter la garnison portuaire pendant le chapitre Tour et d’atteindre le niveau de loyauté 2 auprès de Jaeger. La progression mène notamment à la découverte de Povodyr, un ancien membre des forces spéciales du GRU devenu chef d’un groupe de PMC.\n\nBattlestate indique que cette ligne de tâches et End of the Line sont disponibles dans tous les modes de jeu. C’est une distinction notable par rapport aux missions propres à la saison UNTAR Control, limitées au PvP Season.\n\n## Un Battle Pass commun, mais une progression à comprendre\n\nLe nouveau Battle Pass UNTAR Control comporte onze pages de récompenses : vêtements tactiques, éléments de personnalisation du Hideout, apparences de PMC, offres de marchands, caisses de ravitaillement et TarCoins. Pour débloquer les récompenses, il faut récupérer puis remettre des documents de TerraGroup.\n\nLa progression du passe est partagée entre PvP Season, PvP Zone et PvE Zone. Les documents trouvés en raid sont instanciés pour chaque joueur et ne peuvent pas être récupérés par un autre joueur à sa place. Une limite quotidienne encadre leur collecte. Les Classified Documents, eux, peuvent remplacer n’importe quel autre document, mais sont obtenus par l’Expansion Hub.\n\nLe précédent passe KORD BREACH est archivé avec sa progression conservée. Les joueurs peuvent donc revenir sur ses récompenses non débloquées lorsque plusieurs passes sont disponibles.\n\n## Des ajouts concrets au confort de jeu\n\nLa mise à jour apporte aussi plusieurs améliorations pratiques. Un GPS permet d’afficher la direction et la distance vers une extraction ou certains objectifs, même si le signal est brouillé sur certaines cartes. Hors raid, les objets peuvent être sélectionnés en groupe et déplacés ensemble dans le stash. Les animations de chargement des chargeurs sont enrichies, et les modes de tir, de viseur ou d’équipement tactique deviennent accessibles depuis un menu contextuel.\n\nLe patch ajoute également les fusils HK G3, FAMAS G2 et HK 417A2, avec leurs accessoires, ainsi que plusieurs lunettes, silencieux et équipements. Battlestate annonce enfin des optimisations ciblées des performances du client, des améliorations de brouillard et des corrections touchant notamment les écrans noirs après raid, les chargements en groupe et plusieurs problèmes de géométrie ou d’interface.\n\n## Ce que cette saison peut changer — analyse SWAPP\n\nUNTAR Control donne à Tarkov un cadre systémique plus fort : l’environnement n’est plus seulement un terrain à fouiller, mais un espace soumis à des règles de contrôle qui peuvent évoluer selon les actions du joueur. Les extractions conditionnelles, les secteurs interdits et la radio peuvent rendre les raids moins prévisibles sans nécessairement augmenter la taille des cartes.\n\nLe risque est celui d’une accumulation de contraintes. Si les avertissements sont peu lisibles ou si les règles d’hostilité semblent arbitraires, la tension peut se transformer en frustration. La valeur de la saison se mesurera donc à la clarté des signaux en jeu, à la fiabilité de l’IA et à la capacité des joueurs à comprendre pourquoi une route devient dangereuse.\n\nAutre point à surveiller : la séparation entre les tâches saisonnières PvP et les contenus permanents accessibles dans tous les modes. Elle permet de conserver une progression plus large autour d’End of the Line, mais peut aussi rendre l’expérience différente selon le mode choisi.\n\n**Faits confirmés :** la version 1.4.0.0 est publiée, la saison UNTAR Control est lancée selon Battlestate, et les notes décrivent les nouvelles règles, le bunker, le boss, le Battle Pass et les améliorations. **Ce qui reste à mesurer :** l’équilibrage réel des modificateurs, la stabilité des serveurs après maintenance et l’impact de l’UNTAR sur la durée et la variété des raids. La bande-annonce officielle présente le thème de la saison ; elle ne remplace pas un test de la version déployée.\n\n## Sources et médias officiels\n\nLes informations de cet article reposent sur les notes de patch publiées par Battlestate Games le 26 décembre, les annonces du canal officiel Escape from Tarkov et la bande-annonce UNTAR Control publiée par la chaîne officielle Battlestate. Les détails de disponibilité ont été volontairement limités à ce que les sources permettent d’affirmer.",
+      "trailerUrl": "https://www.youtube.com/embed/hfADvpJeGmQ",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/hfADvpJeGmQ/maxresdefault.jpg",
+        "credit": "Battlestate Games — miniature de la bande-annonce officielle UNTAR Control",
+        "rights": "Miniature distante de la vidéo officielle publiée par la chaîne YouTube vérifiée Battlestate ; aucun réhébergement.",
+        "alt": "Bande-annonce officielle Escape from Tarkov — saison UNTAR Control",
+        "position": "center"
+      },
+      "sources": [
+        {
+          "label": "Battlestate Games — notes officielles du patch 1.4.0.0, 26 décembre 2026",
+          "url": "https://www.escapefromtarkov.com/news/id/428"
+        },
+        {
+          "label": "Escape from Tarkov — canal officiel, annonce de lancement et vidéo UNTAR Control, 26 décembre 2026",
+          "url": "https://t.me/s/escapefromtarkovEN"
+        },
+        {
+          "label": "Battlestate — Escape from Tarkov: UNTAR Control Trailer, chaîne YouTube officielle, 26 décembre 2026",
+          "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ"
+        },
+        {
+          "label": "Battlestate Games — annonce Steam TarkovTV du 26 décembre 2026",
+          "url": "https://store.steampowered.com/news/app/3932890"
+        }
+      ]
+    }
+  ]
+}
