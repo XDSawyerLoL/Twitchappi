@@ -2,6 +2,7 @@
   "schema": 1,
   "description": "Manifestes éditoriaux SWAPP. Chaque nouveau lot doit être publié dans data/ puis ajouté à cette liste ; les slugs sont uniques. Le CMS conserve priorité après adoption.",
   "releases": [
+    "swapp-veille-native-20261226-escapefromtarkov-untar-control-1-4-0-0.json",
     "swapp-veille-native-20261223-mistral-discovery.json",
     "swapp-veille-native-20261219-jujutsu-kaisen-rumble-survivaton-panda-todo.json",
     "swapp-veille-native-20261218-fate-extra-record-demo.json",
