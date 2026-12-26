@@ -26,13 +26,13 @@
         "GAMING"
       ],
       "title": "Escape from Tarkov lance la saison 2 UNTAR Control avec le patch 1.4.0.0",
-      "fact": "Battlestate Games a publié le 26 décembre 2026 le patch 1.4.0.0 et annoncé le lancement de la saison UNTAR Control. Les notes détaillent six modificateurs globaux, des règles d’extraction revues, le bunker End of the Line, le boss Povodyr et un Battle Pass dont la progression est partagée entre plusieurs modes. Les tâches spécifiques UNTAR Control restent limitées au PvP Season.",
-      "impact": "Les raids PvP saisonniers doivent composer avec des secteurs contrôlés par l’UNTAR, des extractions conditionnelles et de nouvelles ressources. End of the Line et sa ligne de tâches sont annoncés accessibles dans tous les modes.",
-      "caveat": "Battlestate avait annoncé une maintenance de sept à neuf heures à partir de 07:01 UTC. La fin de maintenance et la disponibilité effective pour toutes les régions n’ont pas été confirmées dans les sources consultées au moment du contrôle. Les règles de saison et les tâches permanentes ne s’appliquent pas de façon identique à tous les modes.",
+      "fact": "Battlestate Games a publié le patch 1.4.0.0 le 26 décembre 2026. Son canal officiel confirme ensuite que l’installation est terminée et que la saison UNTAR Control a commencé. Les notes détaillent six modificateurs globaux, des règles d’extraction revues, le bunker End of the Line, le boss Povodyr et un Battle Pass partagé entre plusieurs modes.",
+      "impact": "La mise à jour est désormais téléchargeable via le launcher officiel. Les raids PvP saisonniers appliquent les règles UNTAR Control ; End of the Line et sa ligne de tâches sont annoncés accessibles dans tous les modes.",
+      "caveat": "Le message de fin d’installation confirme la disponibilité du patch côté service, mais ne garantit pas une connexion sans incident pour chaque région ou joueur. Les tâches spécifiques à UNTAR Control restent réservées au PvP Season ; les contenus permanents n’ont pas les mêmes règles selon les modes.",
       "sourceName": "Battlestate Games — Escape from Tarkov, canal officiel",
       "sourceUrl": "https://t.me/s/escapefromtarkovEN",
       "sourceDate": "2026-12-26",
-      "reviewedAt": "2026-12-26T12:26:30+01:00",
+      "reviewedAt": "2026-12-27T00:26:30+01:00",
       "imageUrl": "https://pbs.twimg.com/media/HadAJygXgAAZsuN.jpg",
       "imageCredit": "Battlestate Games / Escape from Tarkov — visuel officiel UNTAR Control publié par @tarkov",
       "articleSlug": "escape-from-tarkov-untar-control-saison-2-mise-a-jour-1-4-0-0"
