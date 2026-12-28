@@ -6,6 +6,54 @@
   "publicationPolicy": "INACTIF: ce fichier n'est PAS dans data/swapp-editorial-releases.json. Vérifier les sources, vidéo officielle intégrable, image, droits, absence de doublons Studio, déploiement Hostinger et rendu réel avant de publier. Ne pas inférer une publication du seul commit.",
   "articles": [
     {
+      "slug": "google-deepmind-garde-fous-cryptanalyse-gemini-carbon-neon-20261227",
+      "title": "Google DeepMind ajoute des garde-fous de cryptanalyse à Gemini : sécurité renforcée, usages défensifs maintenus",
+      "summary": "Le 27 décembre 2026, Google DeepMind annonce le déploiement progressif de garde-fous sur Gemini Carbon et Neon contre les demandes visant à affaiblir le chiffrement. La recherche académique et la cybersécurité défensive restent explicitement autorisées.",
+      "body": "Google DeepMind a annoncé le **27 décembre 2026** avoir commencé à déployer des garde-fous dédiés à la cryptanalyse sur ses modèles Gemini les plus récents, identifiés dans son billet comme **Carbon et Neon**. L’objectif déclaré est d’empêcher leur utilisation pour casser des schémas cryptographiques largement employés, affaiblir les hypothèses mathématiques qui protègent ces systèmes ou réduire certains écarts de complexité lorsque cela aurait un effet sur la cryptographie.\n\nCette annonce ne signifie pas que Gemini cesse d’aider les chercheurs en sécurité ou les développeurs qui travaillent sur le chiffrement. Google distingue explicitement les usages offensifs visant à diminuer la sécurité des systèmes cryptographiques des travaux défensifs qui cherchent à les renforcer.\n\n## Ce que Google dit avoir commencé à déployer\n\nLe billet officiel indique que les protections sont en cours de déploiement sur les modèles Carbon et Neon. Elles ciblent trois catégories de demandes : la rupture de schémas cryptographiques largement utilisés, l’affaiblissement des hypothèses de difficulté sur lesquelles repose leur sécurité et la réduction d’écarts entre classes de complexité lorsque cela affecte la cryptographie.\n\nGoogle ne décrit pas le fonctionnement technique des filtres. Il ne fournit pas non plus de calendrier d’achèvement ni de mesure indépendante de leur efficacité. Le terme important est donc « commencé » : la publication ne dit pas que le déploiement est achevé sur tous les comptes ou toutes les surfaces de Gemini.\n\n## Les usages défensifs restent annoncés comme permis\n\nDeepMind précise que les équipes de cybersécurité peuvent toujours utiliser Gemini pour migrer du code vers la cryptographie post-quantique, sécuriser des logiciels à l’aide de bibliothèques cryptographiques, réaliser des revues de sécurité et conduire des opérations défensives. L’étude pédagogique de la cryptographie et de la cryptanalyse ainsi que la génération et la vérification de preuves mathématiques restent également citées parmi les usages autorisés.\n\nCette distinction est centrale pour les développeurs : l’annonce ne présente pas une interdiction générale de travailler sur la cryptographie. Elle vise les usages qui réduiraient la sécurité de systèmes largement déployés, tout en affirmant préserver les travaux de protection et de migration.\n\n## Un contexte de transition vers le post-quantique\n\nGoogle rattache sa décision aux progrès récents de la cryptanalyse assistée par IA ou par ordinateur quantique. Le billet fait référence à un avis publié le 2 décembre par la NSA, la CISA et l’Office of the National Cyber Director américain, qui appelait à accélérer la migration vers le chiffrement post-quantique. DeepMind indique également avoir rejoint sept autres laboratoires d’IA et entreprises technologiques dans un engagement en faveur de cette transition.\n\nLe message de fond est que la sécurité cryptographique doit être anticipée avant qu’une faiblesse théorique ou pratique ne devienne une vulnérabilité exploitable à grande échelle. Les modèles généralistes ajoutent une nouvelle capacité d’assistance à la recherche, mais aussi un risque d’accélération de travaux offensifs.\n\n## Analyse SWAPP : le contrôle du risque ne doit pas bloquer la défense\n\nLa décision illustre un arbitrage difficile pour les fournisseurs de modèles avancés. Un assistant capable d’aider à raisonner sur des systèmes complexes peut être utile pour auditer des implémentations, migrer des infrastructures et vérifier des preuves ; les mêmes capacités peuvent aussi faciliter des recherches destinées à fragiliser des protections utilisées dans le monde réel.\n\nLa ligne annoncée par Google repose donc sur l’intention et l’effet de la demande : limiter les travaux qui diminuent la sécurité de la cryptographie courante, sans fermer les tâches défensives ni l’étude académique. Cette séparation est nécessaire, mais son application concrète sera déterminante. Un filtre trop large pourrait gêner des chercheurs qui cherchent précisément à découvrir et corriger des faiblesses ; un filtre trop permissif ne réduirait pas le risque annoncé.\n\nGoogle reconnaît lui-même que des garde-fous appliqués à des usages à double finalité peuvent provoquer des refus injustifiés. L’entreprise dit travailler à réduire ces faux positifs, sans publier à ce stade de taux d’erreur ou de méthode d’évaluation.\n\n## Faits confirmés et limites à garder en tête\n\n**Faits confirmés par Google DeepMind :** l’annonce est datée du 27 décembre 2026 ; le déploiement a commencé sur les modèles Carbon et Neon ; les demandes visant à casser ou affaiblir des schémas cryptographiques largement utilisés sont ciblées ; plusieurs usages défensifs et académiques restent autorisés.\n\n**Ce qui n’est pas établi :** la couverture complète du déploiement, les détails techniques des mécanismes, leur efficacité mesurée, leur taux de faux positifs et la date de publication de la mise à jour annoncée de la politique d’usage. Le billet dit que cette politique sera mise à jour ; il ne dit pas que le texte révisé est déjà en vigueur.\n\n## Source primaire\n\nL’ensemble des faits de cet article provient du billet officiel de Google DeepMind publié le 27 décembre 2026. Aucun résultat technique indépendant ni aucune performance chiffrée ne sont ajoutés. Une vidéo officielle propre à cette annonce n’a pas été identifiée lors du contrôle : ce dossier reste donc un candidat et ne doit pas être publié avant validation d’un média vidéo officiel intégrable.",
+      "game": "",
+      "games": [],
+      "tags": [
+        "AI",
+        "Google DeepMind",
+        "cybersécurité",
+        "cryptographie",
+        "cryptographie post-quantique"
+      ],
+      "seo": {
+        "title": "Gemini : Google DeepMind déploie des garde-fous de cryptanalyse",
+        "description": "Google DeepMind annonce le 27 décembre des garde-fous sur Gemini Carbon et Neon contre les usages visant à casser le chiffrement, tout en maintenant les travaux défensifs."
+      },
+      "author": "Rédaction SWAPP",
+      "category": "Actualités IA",
+      "contentType": "article",
+      "status": "draft",
+      "publishedAt": null,
+      "trailerUrl": "",
+      "thumbnail": null,
+      "image": {
+        "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+        "credit": "Google DeepMind — image Open Graph officielle de l’annonce « Dedicated cryptanalysis safeguards for Gemini »",
+        "rights": "Image Open Graph directement référencée par la page primaire Google DeepMind ; URL distante, sans réhébergement.",
+        "alt": "Visuel officiel Google DeepMind de l’annonce sur les garde-fous de cryptanalyse de Gemini"
+      },
+      "commercialLinks": [],
+      "sources": [
+        {
+          "label": "Google DeepMind — Dedicated cryptanalysis safeguards for Gemini, 27 décembre 2026",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "qualityGate": {
+        "officialVideoIdentified": false,
+        "videoEmbeddabilityVerified": false,
+        "thumbnailVisualChecked": false,
+        "productionVerified": false,
+        "studioDedupVerified": true,
+        "readyForPublish": false
+      },
+      "notes": "CANDIDAT NON PUBLIABLE. Source primaire consultée, date originale confirmée et image Open Graph officielle inspectée. Aucun trailer vidéo officiel propre à cette annonce ni miniature correspondante identifié. Ne pas publier sans vidéo officielle intégrable. Les limites et les faux positifs reconnus par Google sont explicitement conservés dans le texte."
+    },
+    {
       "slug": "007-first-light-suite-io-interactive-amazon-mgm-annonce",
       "title": "007 First Light : IO Interactive confirme une suite avec Amazon MGM Studios",
       "summary": "IO Interactive et Amazon MGM Studios annoncent le 18 décembre 2026 le développement d'une suite à 007 First Light. Le projet est confirmé, mais son titre définitif, ses plateformes et sa fenêtre de sortie restent inconnus.",
