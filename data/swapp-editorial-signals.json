@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-28T12:26:30+01:00",
+  "updatedAt": "2026-12-29T00:26:30+01:00",
   "items": [
+    {
+      "id": "iride-six-nimbus-sar-satellites-launch-vega-c-20261228",
+      "topics": [
+        "FUTURE"
+      ],
+      "title": "Six satellites radar Nimbus SAR rejoignent la constellation européenne IRIDE",
+      "fact": "L’ESA confirme que six satellites Nimbus SAR ont été placés en orbite par Vega-C lors du vol VV31, le 28 décembre 2026 à 10 h 44 CET. Ils ajoutent à IRIDE une capacité d’imagerie radar à synthèse d’ouverture, complémentaire des capteurs optiques. La constellation compte désormais 45 satellites en orbite selon l’agence.",
+      "impact": "Les données radar peuvent contribuer au suivi des mouvements du sol, des zones côtières, des ressources en eau et des infrastructures, y compris de nuit et lorsque la couverture nuageuse limite l’observation optique.",
+      "caveat": "Le lancement réussi ne signifie pas que les six satellites ou tous les services associés sont déjà pleinement opérationnels. L’ESA indique que 18 services sont accessibles et vise jusqu’à 50 services à terme ; la qualité et l’adoption opérationnelles restent à suivre.",
+      "sourceName": "Agence spatiale européenne — compte rendu officiel de mission",
+      "sourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "sourceDate": "2026-12-28",
+      "reviewedAt": "2026-12-29T00:26:30+01:00",
+      "imageUrl": "https://i.ytimg.com/vi/Y4-I-_FLO8/maxresdefault.jpg",
+      "imageCredit": "European Space Agency (ESA) — miniature de la retransmission officielle du lancement IRIDE sur Vega-C",
+      "articleSlug": "esa-iride-six-satellites-nimbus-sar-lances-vega-c-20261228"
+    },
     {
       "id": "gemini-cryptanalysis-safeguards-carbon-neon-20261227",
       "topics": [
