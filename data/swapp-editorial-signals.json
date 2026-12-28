@@ -2,8 +2,24 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-27T00:26:30+01:00",
+  "updatedAt": "2026-12-28T12:26:30+01:00",
   "items": [
+    {
+      "id": "gemini-cryptanalysis-safeguards-carbon-neon-20261227",
+      "topics": [
+        "AI"
+      ],
+      "title": "Google DeepMind déploie des garde-fous contre l’usage de Gemini pour casser le chiffrement",
+      "fact": "Dans une publication officielle du 27 décembre 2026, Google DeepMind indique avoir commencé à déployer des garde-fous sur ses modèles Gemini les plus récents, actuellement Carbon et Neon. Ils visent les demandes destinées à casser des schémas cryptographiques largement utilisés, à affaiblir les hypothèses de sécurité qui les fondent ou à réduire des écarts de complexité pertinents pour la cryptographie. Google précise que la migration vers la cryptographie post-quantique, les audits défensifs, l’étude académique et la vérification de preuves mathématiques restent autorisés.",
+      "impact": "Cette mesure place la protection des systèmes cryptographiques au cœur des règles d’usage des modèles avancés. Pour les équipes sécurité, Google affirme maintenir les usages défensifs, notamment la migration du code vers des bibliothèques post-quantiques et les revues de sécurité.",
+      "caveat": "Le déploiement est annoncé comme commencé, pas achevé. Google ne publie ni détail technique des filtres, ni taux de faux positifs, ni calendrier de généralisation. L’entreprise reconnaît que des demandes légitimes peuvent être refusées à tort et indique continuer à réduire ces erreurs. La mise à jour de la politique d’usage est annoncée au futur dans ce billet.",
+      "sourceName": "Google DeepMind — annonce officielle",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceDate": "2026-12-27",
+      "reviewedAt": "2026-12-28T12:26:30+01:00",
+      "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "imageCredit": "Google DeepMind — image Open Graph officielle de l’annonce « Dedicated cryptanalysis safeguards for Gemini »"
+    },
     {
       "id": "mario-kart-world-open-december-2026-20261227",
       "topics": [
