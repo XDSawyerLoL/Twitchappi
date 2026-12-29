@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-29T00:26:30+01:00",
+  "updatedAt": "2026-12-30T00:26:30+01:00",
   "items": [
+    {
+      "id": "arknights-endfield-the-pallids-end-version-2-0-20261229",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "Arknights: Endfield date The Pallid’s End au 7 janvier",
+      "fact": "GRYPHLINE annonce le 29 décembre 2026 que la version 2.0 gratuite, The Pallid’s End, arrivera le 7 janvier 2027. Le communiqué cite quatre nouvelles cartes, Warfarin et Namtch comme opératrices jouables, la région de Gypsosia et une évolution de la gestion des usines vers les colonies.",
+      "impact": "La mise à jour élargit simultanément l’exploration, les possibilités de combat et les systèmes de production/gestion d’Endfield. Le Rhodes Island devient une base mobile en 3D à explorer, améliorer et défendre.",
+      "caveat": "L’annonce ne fixe pas d’heure universelle de déploiement et ne permet pas encore d’évaluer la profondeur de la gestion des colonies ni l’équilibrage des deux opératrices. Le jeu reste free-to-play avec achats intégrés ; aucun prix séparé pour la mise à jour n’est annoncé.",
+      "sourceName": "GRYPHLINE — communiqué officiel Arknights: Endfield",
+      "sourceUrl": "https://www.gamespress.com/en-US/Arknights-Endfield-Version-20-Takes-Players-Aboard-the-Iconic-Rhodes-I",
+      "sourceDate": "2026-12-29",
+      "reviewedAt": "2026-12-30T00:26:30+01:00",
+      "imageUrl": "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg",
+      "imageCredit": "GRYPHLINE — visuel officiel du guide de version The Pallid’s End, publié le 29 décembre 2026.",
+      "articleSlug": "arknights-endfield-the-pallids-end-version-2-0-7-janvier-2027"
+    },
     {
       "id": "iride-six-nimbus-sar-satellites-launch-vega-c-20261228",
       "topics": [
