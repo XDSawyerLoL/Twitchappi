@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-30T18:26:40+01:00",
+  "updatedAt": "2026-12-31T00:26:30+01:00",
   "items": [
+    {
+      "id": "psplus-january-2027-monthly-games-20261230",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "PlayStation Plus : quatre jeux mensuels annoncés pour janvier 2027",
+      "fact": "Sony a annoncé le 30 décembre 2026 Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals et Tails of Iron 2: Whiskers of Winter. Le blog français indique une disponibilité à partir du 5 janvier jusqu’au 4 février 2027 ; la page anglophone affiche une date de fin différente.",
+      "impact": "La sélection couvre PS5 pour les quatre jeux, avec Kena et Tails of Iron 2 également proposés sur PS4. Elle associe coop, aventure, party game et action-RPG.",
+      "caveat": "La fenêtre varie selon la région et les deux versions linguistiques de l’annonce ne donnent pas la même date de fin. Aucun prix individuel n’est annoncé ; l’accès nécessite un abonnement PlayStation Plus.",
+      "sourceName": "Sony Interactive Entertainment — PlayStation Blog France",
+      "sourceUrl": "https://blog.fr.playstation.com/2026/12/30/jeux-du-mois-playstation-plus-de-janvier-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-et-tails-of-iron-2/",
+      "sourceDate": "2026-12-30",
+      "reviewedAt": "2026-12-31T00:26:30+01:00",
+      "imageUrl": "https://blog.fr.playstation.com/tachyon/sites/10/2026/12/6fcdfbffdd8e9f7ab47a465343dc3b3a8a82e45e-scaled.png?crop_strategy=smart&resize=1088%2C612",
+      "imageCredit": "Sony Interactive Entertainment — visuel officiel des jeux du mois PlayStation Plus de janvier, PlayStation Blog France.",
+      "articleSlug": "playstation-plus-jeux-janvier-2027-yotei-kena-party-animals-tails-iron-2"
+    },
     {
       "id": "startou-phx-stargazer-cbt-20261230",
       "topics": [
