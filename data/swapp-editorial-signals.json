@@ -2,8 +2,25 @@
   "schema": 1,
   "kind": "swapp-editorial-signals",
   "method": "Brèves rédigées à partir de sources primaires, avec revendication, intérêt et limites distincts. Ne jamais convertir automatiquement un RSS en brève vérifiée.",
-  "updatedAt": "2026-12-30T00:26:30+01:00",
+  "updatedAt": "2026-12-30T18:26:40+01:00",
   "items": [
+    {
+      "id": "startou-phx-stargazer-cbt-20261230",
+      "topics": [
+        "GAMING"
+      ],
+      "title": "StarToU dévoile PH:X et annonce son premier test fermé en janvier",
+      "fact": "Elementa a dévoilé le 30 décembre 2026 PH:X, un groupe de cinq membres (Nox, Seojin, Moon, Ginn et Akira), et publié le premier aperçu de gameplay de StarToU. Le premier test fermé japonais, Stargazer, est annoncé pour le 12 janvier 2027 ; les inscriptions sont ouvertes selon les conditions régionales de l’éditeur.",
+      "impact": "Le projet passe de présentations de personnages à une démonstration des systèmes de rythme, de personnalisation, d’interactions quotidiennes et de narration. Le test fermé sera le premier moyen d’évaluer leur articulation en jeu.",
+      "caveat": "StarToU est encore en développement. La date de sortie commerciale, le prix, la disponibilité mondiale et les plateformes définitives ne sont pas confirmés. Le 11 janvier indiqué en heure du Pacifique et le 12 janvier au Japon correspondent à des fuseaux horaires différents ; l’éligibilité doit être vérifiée par région.",
+      "sourceName": "Elementa — communiqué officiel via PR TIMES",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000012.000187774.html",
+      "sourceDate": "2026-12-30",
+      "reviewedAt": "2026-12-30T18:26:40+01:00",
+      "imageUrl": "https://prcdn.freetls.fastly.net/release_image/187774/12/187774-12-68327781d8a84cfca9c91d15465a8d79-3840x2160.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "imageCredit": "Elementa — visuel officiel PH:X fourni dans le communiqué du 30 décembre 2026, via PR TIMES.",
+      "articleSlug": "startou-phx-premiere-gameplay-cbt-stargazer-janvier-2027"
+    },
     {
       "id": "arknights-endfield-the-pallids-end-version-2-0-20261229",
       "topics": [
